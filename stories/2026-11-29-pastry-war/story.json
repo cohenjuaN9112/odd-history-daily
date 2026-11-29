@@ -1,0 +1,572 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "A pastry shop started a war between France and Mexico.",
+  "A French cook near Mexico City said Mexican officers looted his pastry shop.",
+  "He wanted 60,000 pesos for a shop worth under 1,000.",
+  "France added other complaints and demanded 600,000 pesos.",
+  "In 1838, French warships attacked Veracruz, and Mexico declared war.",
+  "Mexican general Santa Anna lost a leg to French cannon fire.",
+  "Mexico agreed to pay, and Santa Anna later gave his leg a state funeral, all because..."
+ ],
+ "hook": [
+  "THE PASTRY",
+  "*WAR"
+ ],
+ "comment": "Was France's bill fair, or totally half-baked?",
+ "badge_line": 2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sources": [
+  "https://www.britannica.com/event/Pastry-War",
+  "https://www.history.com/articles/pastry-war-france-mexico",
+  "https://en.wikipedia.org/wiki/Pastry_War",
+  "https://www.historytoday.com/archive/months-past/end-pastry-war",
+  "https://www.history.com/articles/6-things-you-may-not-know-about-santa-anna",
+  "https://www.mentalfloss.com/history/military/pastries-cost-santa-anna-his-leg"
+ ],
+ "translation_es": "Una pastelería empezó una guerra entre Francia y México. Un pastelero francés de las afueras de Ciudad de México dijo que unos oficiales mexicanos le saquearon el local. Pidió 60.000 pesos por un local que valía menos de 1.000. Francia sumó otros reclamos y exigió 600.000 pesos. En 1838, barcos de guerra franceses atacaron Veracruz, y México declaró la guerra. El general mexicano Santa Anna perdió una pierna por un cañonazo francés. México aceptó pagar, y Santa Anna después le hizo a su pierna un funeral de Estado, todo porque… una pastelería empezó una guerra entre Francia y México.",
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-mexico",
+   "--zona",
+   "-111",
+   "30",
+   "-83",
+   "13",
+   "--grados-min",
+   "6.1",
+   "--paises",
+   "MEX=mexico"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--mischief-maker.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mexico",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -97.6,
+     "lat": 21.8,
+     "grados": 24
+    },
+    "hasta": {
+     "lon": -97.4,
+     "lat": 21.5,
+     "grados": 21
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "mexico",
+      "color": "naranja",
+      "cara": "enfado",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -99.5,
+       18.6
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -99.13,
+      "lat": 19.43,
+      "nombre": "Mexico City",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -95.4,
+      "lat": 22.6,
+      "cosa": "bandera_francia",
+      "tam": 1.1
+     }
+    ],
+    "barcos": [
+     {
+      "en": "war",
+      "de": [
+       -92.6,
+       24.2
+      ],
+      "a": [
+       -95.6,
+       20.1
+      ],
+      "d": 2.2,
+      "flota": 3,
+      "color": "#2c4a8a",
+      "vela": "#f4efe3"
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "A French",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "officer",
+      "traje": "casaca_roja_xix",
+      "colores": {
+       "color": "#2c4a8a",
+       "sombreroColor": "#2c4a8a"
+      },
+      "x": 840,
+      "mira": 1,
+      "lleva": "saco",
+      "acciones": [
+       {
+        "en": "officers",
+        "hace": "rie"
+       },
+       {
+        "en": "shop",
+        "hace": "sale",
+        "a": 420
+       }
+      ]
+     },
+     {
+      "q": "cook",
+      "traje": "mercader",
+      "colores": {
+       "color": "#f4efe3"
+      },
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "cook",
+        "hace": "saluda"
+       },
+       {
+        "en": "looted",
+        "hace": "enfada"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "said",
+      "a": "officer",
+      "texto": "Put it on my tab!",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mexico",
+    "encuadre": false,
+    "guia": false,
+    "en": "He wanted",
+    "cam": {
+     "lon": -99.0,
+     "lat": 20.6,
+     "grados": 12
+    },
+    "hasta": {
+     "lon": -99.0,
+     "lat": 20.5,
+     "grados": 11
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "mexico",
+      "color": "naranja",
+      "cara": "susto",
+      "cara_en": "pesos",
+      "cara_lugar": [
+       -99.9,
+       18.7
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -99.13,
+      "lat": 19.43,
+      "nombre": "Mexico City"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "pesos",
+      "lon": -98.1,
+      "lat": 20.3,
+      "cosa": "monton_monedas",
+      "tam": 1.0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "wanted",
+      "texto": "60,000 PESOS",
+      "x": 960,
+      "y": 428,
+      "tam": 76
+     },
+     {
+      "en": "under",
+      "texto": "UNDER 1,000",
+      "x": 960,
+      "y": 991,
+      "tam": 72
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "France added",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "paris",
+      "traje": "ministro",
+      "x": 960,
+      "mira": 0.3,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "added",
+        "hace": "piensa"
+       },
+       {
+        "en": "demanded",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "pesos",
+        "hace": "orgulloso"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "demanded",
+      "cosa": "monton_monedas",
+      "x": 1110,
+      "y": 950,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "complaints",
+      "a": "paris",
+      "texto": "Plus the croissants!",
+      "ancho": 270
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "demanded",
+      "tipo": "titular",
+      "texto": "600,000 PESOS",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mexico",
+    "encuadre": false,
+    "guia": false,
+    "en": "In 1838",
+    "cam": {
+     "lon": -95.6,
+     "lat": 21.3,
+     "grados": 22
+    },
+    "hasta": {
+     "lon": -95.7,
+     "lat": 21.0,
+     "grados": 20
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "mexico",
+      "color": "naranja",
+      "cara": "enfado",
+      "cara_en": "declared",
+      "cara_lugar": [
+       -97.6,
+       17.9
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "Veracruz",
+      "lon": -96.13,
+      "lat": 19.2,
+      "nombre": "Veracruz",
+      "aro": true
+     }
+    ],
+    "barcos": [
+     {
+      "en": "warships",
+      "de": [
+       -92.0,
+       24.3
+      ],
+      "a": [
+       -95.75,
+       19.45
+      ],
+      "d": 2.0,
+      "flota": 3,
+      "color": "#2c4a8a",
+      "vela": "#f4efe3"
+     }
+    ],
+    "fuegos": [
+     {
+      "en": "attacked",
+      "lon": -96.13,
+      "lat": 19.2
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "In",
+      "texto": "1838",
+      "x": 960,
+      "y": 1000,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Mexican general",
+    "decorado": "puerto",
+    "humo": true,
+    "actores": [
+     {
+      "q": "santa",
+      "traje": "general",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "general",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "lost",
+        "hace": "susto"
+       },
+       {
+        "en": "leg",
+        "hace": "cae"
+       }
+      ]
+     },
+     {
+      "q": "aide",
+      "traje": "casaca_roja_xix",
+      "colores": {
+       "color": "#2c4a8a",
+       "sombreroColor": "#2c4a8a"
+      },
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "leg",
+        "hace": "susto"
+       },
+       {
+        "en": "fire",
+        "hace": "se_tapa"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "cannon",
+      "a": "aide",
+      "texto": "MEDIC!",
+      "ancho": 200
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Santa",
+      "tipo": "titular",
+      "texto": "SANTA ANNA",
+      "x": 960,
+      "y": 200,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mexico",
+    "encuadre": false,
+    "guia": false,
+    "en": "Mexico agreed",
+    "cam": {
+     "lon": -98.0,
+     "lat": 21.2,
+     "grados": 20
+    },
+    "hasta": {
+     "lon": -97.6,
+     "lat": 21.2,
+     "grados": 22
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "mexico",
+      "color": "naranja",
+      "cara": "triste",
+      "cara_en": 0.1,
+      "cara_lugar": [
+       -99.5,
+       18.9
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": "agreed",
+      "lon": -97.6,
+      "lat": 21.9,
+      "cosa": "monton_monedas",
+      "tam": 1.0
+     }
+    ],
+    "barcos": [
+     {
+      "en": "pay",
+      "de": [
+       -95.8,
+       19.6
+      ],
+      "a": [
+       -92.0,
+       24.0
+      ],
+      "d": 1.8,
+      "flota": 3,
+      "color": "#2c4a8a",
+      "vela": "#f4efe3"
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "and Santa Anna later",
+    "decorado": "ciudad",
+    "actores": [
+     {
+      "q": "santa2",
+      "traje": "general",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "later",
+        "hace": "quita_sombrero"
+       },
+       {
+        "en": "funeral",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "guard",
+      "traje": "casaca_roja_xix",
+      "colores": {
+       "color": "#2c4a8a",
+       "sombreroColor": "#2c4a8a"
+      },
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "gave",
+        "hace": "saluda"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "funeral",
+      "a": "guard",
+      "texto": "Rest in peace, leg.",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "state",
+      "tipo": "titular",
+      "texto": "STATE FUNERAL",
+      "x": 960,
+      "y": 200,
+      "tam": 76
+     }
+    ]
+   }
+  ]
+ },
+ "youtube": {
+  "title": "France and Mexico went to war over a pastry shop",
+  "description": "In 1838, France went to war with Mexico over unpaid claims, including a French pastry cook's looted shop. It became the Pastry War, and it cost Santa Anna a leg.\n\nSources: Britannica, History.com, History Today\nMusic: \"Mischief Maker\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n#history #shorts #mexico",
+  "tags": [
+   "history",
+   "pastry war",
+   "mexico",
+   "france",
+   "santa anna",
+   "veracruz",
+   "1838",
+   "war",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}
