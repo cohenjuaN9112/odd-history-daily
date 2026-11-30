@@ -3,7 +3,7 @@ import sys, ssl, asyncio, json, subprocess, os
 import edge_tts, edge_tts.communicate as c
 import os as _os
 _ca = _os.environ.get("SSL_CERT_FILE") or ("/root/.ccr/ca-bundle.crt" if _os.path.exists("/root/.ccr/ca-bundle.crt") else None)
-if _ca: c._SSL_CTX = ssl.create_default_context(cafile=_ca)
+if _ca: c._SSL_CTX = c.SSL_CTX = ssl.create_default_context(cafile=_ca)  # edge-tts < 7.4 used _SSL_CTX, 7.4+ SSL_CTX
 lines = [l.strip() for l in open(sys.argv[1]) if l.strip()]
 voice, out, rate = sys.argv[2], sys.argv[3], sys.argv[4]
 gap = float(sys.argv[5]) if len(sys.argv) > 5 else 0.22

@@ -1,0 +1,720 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "She renamed herself after a water brand for $100.",
+  "In 1894, a Boston mother of three set out to bike around the world.",
+  "She had first ridden a bike just days before.",
+  "Londonderry Lithia spring water paid Annie Kopchovsky to carry its ad, and its name.",
+  "She biked across France and steamed through Asia.",
+  "Then she rode home across America.",
+  "After about 15 months, she came home bragging she'd hunted tigers in India.",
+  "Not bad for a woman who..."
+ ],
+ "hook": [
+  "$100 FOR",
+  "*A NEW NAME"
+ ],
+ "comment": "Would you change your name for a sponsor?",
+ "badge_line": 5,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Annie_Londonderry",
+  "https://jwa.org/thisweek/jun/25/1894/annie-cohen-kopchovsky",
+  "https://www.mentalfloss.com/article/72276/retrobituaries-annie-londonderry-first-woman-cycle-around-world",
+  "https://newenglandhistoricalsociety.com/annie-londonderry-cyclist-for-hire/",
+  "https://explorersweb.com/great-explorers-annie-londonderry/",
+  "https://en.wikipedia.org/wiki/Londonderry_Lithia"
+ ],
+ "translation_es": "Se cambió el nombre por el de una marca de agua a cambio de 100 dólares. En 1894, una mamá de Boston con tres hijos salió a dar la vuelta al mundo en bicicleta. Se había subido a una bici por primera vez apenas unos días antes. El agua mineral Londonderry Lithia le pagó a Annie Kopchovsky para que llevara su publicidad, y su nombre. Cruzó Francia en bici y atravesó Asia en barco a vapor. Después volvió a casa atravesando Estados Unidos. Después de unos 15 meses, volvió presumiendo que había cazado tigres en la India. Nada mal para una mujer que… se cambió el nombre por el de una marca de agua a cambio de 100 dólares.",
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-newengland",
+   "--zona",
+   "-78",
+   "46.5",
+   "-64.5",
+   "39",
+   "--grados-min",
+   "3.2",
+   "--regiones",
+   "USA:Massachusetts=massachusetts,New Hampshire=newhampshire"
+  ],
+  [
+   "--nombre",
+   "ohd-francia",
+   "--zona",
+   "-14",
+   "57",
+   "19",
+   "36",
+   "--grados-min",
+   "12",
+   "--paises",
+   "FRA=francia"
+  ],
+  [
+   "--nombre",
+   "ohd-asia-este",
+   "--zona",
+   "68",
+   "58",
+   "168",
+   "-22",
+   "--grados-min",
+   "33"
+  ],
+  [
+   "--nombre",
+   "ohd-usa-ancha2",
+   "--zona",
+   "-176",
+   "70",
+   "-34",
+   "4",
+   "--grados-min",
+   "66",
+   "--paises",
+   "USA=eeuu"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "epica--call-to-adventure.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-newengland",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -71.35,
+     "lat": 42.8,
+     "grados": 7
+    },
+    "hasta": {
+     "lon": -71.3,
+     "lat": 42.7,
+     "grados": 6.2
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "massachusetts",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": 0,
+      "cara_lugar": [
+       -71.75,
+       42.3
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -71.06,
+      "lat": 42.36,
+      "nombre": "Boston",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -70.75,
+      "lat": 42.95,
+      "cosa": "bicicleta",
+      "tam": 1.0
+     },
+     {
+      "en": "$100",
+      "lon": -71.9,
+      "lat": 43.3,
+      "cosa": "billete",
+      "tam": 1.0
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1894",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "annie",
+      "traje": "civil_mujer",
+      "x": 860,
+      "mira": 1,
+      "colores": {
+       "color": "#6b3d7a"
+      },
+      "acciones": [
+       {
+        "en": "set",
+        "hace": "saluda"
+       },
+       {
+        "en": "world",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "kid1",
+      "traje": "nino",
+      "s": 0.6,
+      "x": 1040,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "three",
+        "hace": "saluda"
+       }
+      ]
+     },
+     {
+      "q": "kid2",
+      "traje": "nino",
+      "s": 0.6,
+      "x": 1110,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "bike",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "kid3",
+      "traje": "nino",
+      "s": 0.6,
+      "x": 1180,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "around",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "bike",
+      "a": "kid1",
+      "texto": "Bring us souvenirs!",
+      "ancho": 270
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1894",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "She had first",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "annie",
+      "traje": "civil_mujer",
+      "x": 1060,
+      "mira": -1,
+      "colores": {
+       "color": "#6b3d7a"
+      },
+      "acciones": [
+       {
+        "en": "ridden",
+        "hace": "piensa"
+       },
+       {
+        "en": "days",
+        "hace": "cae"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "bike",
+      "cosa": "bicicleta",
+      "x": 880,
+      "y": 930,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "first",
+      "a": "annie",
+      "texto": "How hard can it be?",
+      "ancho": 280
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-newengland",
+    "encuadre": false,
+    "guia": false,
+    "en": "Londonderry Lithia",
+    "cam": {
+     "lon": -71.3,
+     "lat": 42.95,
+     "grados": 6.4
+    },
+    "hasta": {
+     "lon": -71.25,
+     "lat": 42.8,
+     "grados": 5.8
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "newhampshire",
+      "color": "verde",
+      "cara": "feliz",
+      "cara_en": "Lithia",
+      "cara_lugar": [
+       -71.7,
+       43.18
+      ]
+     },
+     {
+      "en": 0,
+      "id": "massachusetts",
+      "color": "naranja"
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -71.37,
+      "lat": 42.865,
+      "nombre": "Londonderry",
+      "aro": true
+     },
+     {
+      "en": 0,
+      "lon": -71.06,
+      "lat": 42.36,
+      "nombre": "Boston"
+     }
+    ],
+    "flechas": [
+     {
+      "en": "paid",
+      "de": [
+       -71.32,
+       42.82
+      ],
+      "a": [
+       -71.1,
+       42.42
+      ],
+      "color": "amarillo",
+      "curva": 0.2
+     }
+    ],
+    "iconos": [
+     {
+      "en": "paid",
+      "lon": -70.85,
+      "lat": 42.7,
+      "cosa": "billete",
+      "tam": 1.0
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "to carry",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "boss",
+      "traje": "banquero",
+      "x": 840,
+      "mira": 1,
+      "lleva": "billete",
+      "acciones": [
+       {
+        "en": "carry",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "annie",
+      "traje": "civil_mujer",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#6b3d7a"
+      },
+      "acciones": [
+       {
+        "en": "ad",
+        "hace": "asiente"
+       },
+       {
+        "en": "name",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "carry",
+      "a": "annie",
+      "texto": "Call me Londonderry!",
+      "ancho": 290
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-francia",
+    "encuadre": false,
+    "guia": false,
+    "en": "She biked",
+    "cam": {
+     "lon": 2.8,
+     "lat": 46.6,
+     "grados": 25
+    },
+    "hasta": {
+     "lon": 3.0,
+     "lat": 46.3,
+     "grados": 23
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "francia",
+      "color": "morado",
+      "cara": "feliz",
+      "cara_en": "biked",
+      "cara_lugar": [
+       1.2,
+       45.2
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": 0.11,
+      "lat": 49.49,
+      "nombre": "Le Havre"
+     },
+     {
+      "en": "France",
+      "lon": 5.37,
+      "lat": 43.3,
+      "nombre": "Marseille"
+     }
+    ],
+    "flechas": [
+     {
+      "en": "across",
+      "de": [
+       0.4,
+       49.3
+      ],
+      "a": [
+       5.2,
+       43.5
+      ],
+      "color": "amarillo",
+      "curva": 0.15
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-asia-este",
+    "encuadre": false,
+    "guia": false,
+    "en": "and steamed",
+    "cam": {
+     "lon": 109,
+     "lat": 13,
+     "grados": 62
+    },
+    "hasta": {
+     "lon": 124,
+     "lat": 26,
+     "grados": 66
+    },
+    "barcos": [
+     {
+      "en": "steamed",
+      "de": [
+       104.6,
+       1.8
+      ],
+      "a": [
+       114.0,
+       21.9
+      ],
+      "d": 0.9,
+      "flota": 1,
+      "color": "#3a3a3a",
+      "vela": "#f4efe3",
+      "curva": 0.12
+     },
+     {
+      "en": "Asia",
+      "de": [
+       114.4,
+       22.0
+      ],
+      "a": [
+       139.4,
+       34.8
+      ],
+      "d": 0.9,
+      "flota": 1,
+      "color": "#3a3a3a",
+      "vela": "#f4efe3",
+      "curva": -0.1
+     }
+    ],
+    "pins": [
+     {
+      "en": "steamed",
+      "lon": 103.82,
+      "lat": 1.35,
+      "nombre": "Singapore"
+     },
+     {
+      "en": "Asia",
+      "lon": 139.64,
+      "lat": 35.44,
+      "nombre": "Yokohama"
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-usa-ancha2",
+    "encuadre": false,
+    "guia": false,
+    "en": "Then she",
+    "cam": {
+     "lon": -105,
+     "lat": 40.5,
+     "grados": 134
+    },
+    "hasta": {
+     "lon": -104.5,
+     "lat": 40,
+     "grados": 128
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "eeuu",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "home",
+      "cara_lugar": [
+       -101,
+       36.5
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -122.42,
+      "lat": 37.77,
+      "nombre": "San Francisco"
+     },
+     {
+      "en": "America",
+      "lon": -87.63,
+      "lat": 41.88,
+      "nombre": "Chicago",
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "rode",
+      "de": [
+       -121.8,
+       38.2
+      ],
+      "a": [
+       -88.2,
+       42.0
+      ],
+      "color": "amarillo",
+      "curva": 0.12
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "After about",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "annie",
+      "traje": "civil_mujer",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#6b3d7a"
+      },
+      "acciones": [
+       {
+        "en": "bragging",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "tigers",
+        "hace": "ataca"
+       }
+      ]
+     },
+     {
+      "q": "reporter",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "libro",
+      "acciones": [
+       {
+        "en": "came",
+        "hace": "saluda"
+       },
+       {
+        "en": "India",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "hunted",
+      "a": "annie",
+      "texto": "It was THIS big!",
+      "ancho": 260
+     },
+     {
+      "en": "India",
+      "a": "reporter",
+      "texto": "Sure, Annie.",
+      "ancho": 220
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "15",
+      "texto": "15 MONTHS",
+      "x": 960,
+      "y": 200,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-newengland",
+    "encuadre": false,
+    "guia": false,
+    "en": "Not bad",
+    "cam": {
+     "lon": -71.3,
+     "lat": 42.7,
+     "grados": 6.2
+    },
+    "hasta": {
+     "lon": -71.35,
+     "lat": 42.8,
+     "grados": 7
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "massachusetts",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": 0.1,
+      "cara_lugar": [
+       -71.75,
+       42.3
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -71.06,
+      "lat": 42.36,
+      "nombre": "Boston",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -70.75,
+      "lat": 42.95,
+      "cosa": "bicicleta",
+      "tam": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ "youtube": {
+  "title": "She renamed herself for $100 and biked the world",
+  "description": "In 1894, Boston mother of three Annie Kopchovsky set out to circle the globe by bicycle, sponsored by Londonderry Lithia spring water, and came back about 15 months later as \"Annie Londonderry.\"\n\nSources: Wikipedia, Jewish Women's Archive, Mental Floss\nMusic: \"Call to Adventure\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n#history #shorts #cycling",
+  "tags": [
+   "history",
+   "annie londonderry",
+   "cycling",
+   "bicycle",
+   "around the world",
+   "boston",
+   "1894",
+   "women's history",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}

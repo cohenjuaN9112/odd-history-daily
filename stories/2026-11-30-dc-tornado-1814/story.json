@@ -1,0 +1,618 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Washington was burning, then a tornado showed up.",
+  "In August 1814, British troops marched into the American capital.",
+  "They set fire to the Capitol and the White House.",
+  "The next day, a violent storm hit, with a tornado right in the city.",
+  "It tore roofs off houses and tossed British cannons around.",
+  "The pouring rain helped put out the fires.",
+  "The British left that night, after just 26 hours in charge.",
+  "Imagine living there that week, when..."
+ ],
+ "hook": [
+  "FIRE, THEN",
+  "*A TORNADO"
+ ],
+ "comment": "Did the storm save D.C., or were the British leaving anyway?",
+ "badge_line": 5,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "sources": [
+  "https://www.smithsonianmag.com/science-nature/the-tornado-that-saved-washington-33901211/",
+  "https://constitutioncenter.org/blog/the-tornado-that-stopped-the-burning-of-washington/",
+  "https://prologue.blogs.archives.gov/2010/08/24/tornado-saves-capital-scares-british/",
+  "https://www.battlefields.org/learn/articles/burning-washington-dc"
+ ],
+ "translation_es": "Washington estaba en llamas, y entonces apareció un tornado. En agosto de 1814, tropas británicas entraron en la capital de Estados Unidos. Incendiaron el Capitolio y la Casa Blanca. Al día siguiente llegó una tormenta violenta, con un tornado en plena ciudad. Arrancó techos de casas y revoleó cañones británicos. La lluvia torrencial ayudó a apagar los incendios. Los británicos se fueron esa misma noche, después de apenas 26 horas al mando. Imaginate vivir ahí esa semana, cuando… Washington estaba en llamas, y entonces apareció un tornado.",
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-dc1814",
+   "--zona",
+   "-85",
+   "43.5",
+   "-68",
+   "33.5",
+   "--grados-min",
+   "3",
+   "--regiones",
+   "USA:District of Columbia=dc,Maryland=maryland,Virginia=virginia"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "guerra--impending-boom.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-dc1814",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -77.0,
+     "lat": 39.25,
+     "grados": 7
+    },
+    "hasta": {
+     "lon": -77.02,
+     "lat": 39.15,
+     "grados": 6
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "maryland",
+      "color": "amarillo",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "virginia",
+      "color": "verde",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "dc",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": 0,
+      "cara_lugar": [
+       -77.03,
+       38.8
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -77.03,
+      "lat": 38.9,
+      "nombre": "Washington",
+      "aro": true
+     }
+    ],
+    "fuegos": [
+     {
+      "en": 0,
+      "lon": -77.03,
+      "lat": 38.9
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-dc1814",
+    "encuadre": false,
+    "guia": false,
+    "en": "In August",
+    "cam": {
+     "lon": -76.55,
+     "lat": 38.55,
+     "grados": 11
+    },
+    "hasta": {
+     "lon": -76.7,
+     "lat": 38.65,
+     "grados": 10
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "maryland",
+      "color": "amarillo",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "virginia",
+      "color": "verde",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "dc",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "capital",
+      "cara_lugar": [
+       -77.03,
+       38.8
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -77.03,
+      "lat": 38.9,
+      "nombre": "Washington",
+      "aro": true
+     }
+    ],
+    "barcos": [
+     {
+      "en": "August",
+      "de": [
+       -75.9,
+       36.95
+      ],
+      "a": [
+       -76.42,
+       38.25
+      ],
+      "d": 1.8,
+      "flota": 3,
+      "color": "#8a2a22",
+      "vela": "#f4efe3"
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "troops",
+      "de": [
+       -76.68,
+       38.5
+      ],
+      "a": [
+       -76.98,
+       38.86
+      ],
+      "d": 1.8,
+      "color": "rojo"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "British",
+      "lon": -76.0,
+      "lat": 37.75,
+      "cosa": "bandera_uk",
+      "tam": 1.0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "August",
+      "texto": "AUG. 1814",
+      "x": 960,
+      "y": 780,
+      "tam": 72
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "They set",
+    "decorado": "ciudad",
+    "humo": true,
+    "actores": [
+     {
+      "q": "red1",
+      "traje": "casaca_roja_xix",
+      "x": 840,
+      "mira": 1,
+      "lleva": "antorcha",
+      "acciones": [
+       {
+        "en": "fire",
+        "hace": "rie"
+       },
+       {
+        "en": "House",
+        "hace": "orgulloso"
+       }
+      ]
+     },
+     {
+      "q": "red2",
+      "traje": "casaca_roja_xix",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "antorcha",
+      "acciones": [
+       {
+        "en": "set",
+        "hace": "celebra"
+       },
+       {
+        "en": "White",
+        "hace": "senala",
+        "lado": -1
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Capitol",
+      "a": "red2",
+      "texto": "Nice place. Shame...",
+      "ancho": 280
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "AUG. 24",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-dc1814",
+    "encuadre": false,
+    "guia": false,
+    "en": "The next day",
+    "cam": {
+     "lon": -77.0,
+     "lat": 39.2,
+     "grados": 6.5
+    },
+    "hasta": {
+     "lon": -77.02,
+     "lat": 39.1,
+     "grados": 5.4
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "maryland",
+      "color": "amarillo",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "virginia",
+      "color": "verde",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "dc",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "storm",
+      "cara_lugar": [
+       -77.03,
+       38.8
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -77.03,
+      "lat": 38.9,
+      "nombre": "Washington",
+      "aro": true
+     }
+    ],
+    "fuegos": [
+     {
+      "en": 0,
+      "lon": -77.03,
+      "lat": 38.9
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "next",
+      "texto": "AUG. 25",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     },
+     {
+      "en": "tornado",
+      "texto": "TORNADO!",
+      "x": 960,
+      "y": 780,
+      "tam": 100,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "It tore",
+    "decorado": "ciudad",
+    "humo": true,
+    "actores": [
+     {
+      "q": "red1",
+      "traje": "casaca_roja_xix",
+      "x": 788,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "tore",
+        "hace": "susto"
+       },
+       {
+        "en": "cannons",
+        "hace": "se_tapa"
+       }
+      ]
+     },
+     {
+      "q": "red2",
+      "traje": "casaca_roja_xix",
+      "x": 1132,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "roofs",
+        "hace": "susto"
+       },
+       {
+        "en": "around",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "tossed",
+      "cosa": "canon",
+      "x": 960,
+      "y": 880,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "cannons",
+      "a": "red1",
+      "texto": "Not the cannons!",
+      "ancho": 200
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-dc1814",
+    "encuadre": false,
+    "guia": false,
+    "en": "The pouring",
+    "cam": {
+     "lon": -77.02,
+     "lat": 39.15,
+     "grados": 5.6
+    },
+    "hasta": {
+     "lon": -77.0,
+     "lat": 39.2,
+     "grados": 6.4
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "maryland",
+      "color": "amarillo",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "virginia",
+      "color": "verde",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "dc",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "rain",
+      "cara_lugar": [
+       -77.03,
+       38.8
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -77.03,
+      "lat": 38.9,
+      "nombre": "Washington",
+      "aro": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-dc1814",
+    "encuadre": false,
+    "guia": false,
+    "en": "The British left",
+    "cam": {
+     "lon": -76.7,
+     "lat": 38.65,
+     "grados": 10
+    },
+    "hasta": {
+     "lon": -76.55,
+     "lat": 38.5,
+     "grados": 11
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "maryland",
+      "color": "amarillo",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "virginia",
+      "color": "verde",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "dc",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "left",
+      "cara_lugar": [
+       -77.03,
+       38.8
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -77.03,
+      "lat": 38.9,
+      "nombre": "Washington",
+      "aro": true
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "left",
+      "de": [
+       -76.98,
+       38.86
+      ],
+      "a": [
+       -76.68,
+       38.5
+      ],
+      "d": 1.6,
+      "color": "rojo"
+     }
+    ],
+    "barcos": [
+     {
+      "en": "after",
+      "de": [
+       -76.42,
+       38.25
+      ],
+      "a": [
+       -75.9,
+       36.95
+      ],
+      "d": 1.8,
+      "flota": 3,
+      "color": "#8a2a22",
+      "vela": "#f4efe3"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "26",
+      "texto": "26 HOURS",
+      "x": 960,
+      "y": 780,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Imagine",
+    "decorado": "ciudad",
+    "humo": true,
+    "actores": [
+     {
+      "q": "vecino",
+      "traje": "mercader",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "Imagine",
+        "hace": "encoge"
+       },
+       {
+        "en": "week",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "vecina",
+      "traje": "campesina",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "living",
+        "hace": "jarras"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "living",
+      "a": "vecina",
+      "texto": "Worst. Week. Ever.",
+      "ancho": 280
+     }
+    ]
+   }
+  ]
+ },
+ "youtube": {
+  "title": "The British burned Washington. Then a tornado hit",
+  "description": "In August 1814, British troops burned the Capitol and the White House. The next day, a violent storm with a tornado hit Washington, and the British left after about 26 hours.\n\nSources: Smithsonian, National Archives, National Constitution Center\nMusic: \"Impending Boom\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n#history #shorts #washingtondc",
+  "tags": [
+   "history",
+   "war of 1812",
+   "burning of washington",
+   "washington dc",
+   "tornado",
+   "1814",
+   "white house",
+   "capitol",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}
