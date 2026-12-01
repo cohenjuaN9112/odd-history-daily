@@ -1,0 +1,563 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "The U.S. owns islands because of bird poop.",
+  "In the 1850s, seabird droppings called guano were a prized fertilizer.",
+  "But Peru controlled the market.",
+  "So in 1856, Congress passed the Guano Islands Act.",
+  "Any American who found an unclaimed island covered in guano could claim it.",
+  "Dozens of islands were claimed, from the Caribbean to the Pacific.",
+  "Some, like Howland and Baker, are still U.S. territory.",
+  "And the law is still on the books, which means..."
+ ],
+ "hook": [
+  "ISLANDS FOR",
+  "*BIRD POOP"
+ ],
+ "comment": "What's the weirdest reason a country ever claimed land?",
+ "badge_line": 5,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Guano_Islands_Act",
+  "https://www.nationalgeographic.com/science/article/140926-pacific-island-guano-national-monument-history",
+  "https://www.mentalfloss.com/history/because-bird-poop-how-us-acquired-its-territories-arent-states",
+  "https://history.howstuffworks.com/historical-events/ridiculous-history-when-us-farmers-went-mad-bird-poop.htm",
+  "https://99percentinvisible.org/?p=16627",
+  "https://si.edu/object/smithsonian-and-19th-century-guano-trade-poop-crap%3Aposts_cf56ead47972f2eff63eab6d5dbc62cf"
+ ],
+ "translation_es": "Estados Unidos tiene islas gracias a la caca de pájaro. En la década de 1850, los excrementos de aves marinas, llamados guano, eran un fertilizante muy codiciado. Pero Perú controlaba el mercado. Así que en 1856 el Congreso aprobó la Ley de Islas Guaneras. Cualquier estadounidense que encontrara una isla sin dueño cubierta de guano podía reclamarla. Se reclamaron decenas de islas, desde el Caribe hasta el Pacífico. Algunas, como Howland y Baker, siguen siendo territorio de Estados Unidos. Y la ley sigue vigente, lo que significa que… Estados Unidos tiene islas gracias a la caca de pájaro.",
+ "youtube": {
+  "title": "The U.S. owns islands because of bird poop",
+  "category": "EDUCATION",
+  "tags": [
+   "history",
+   "guano islands act",
+   "guano",
+   "1856",
+   "howland island",
+   "baker island",
+   "us territories",
+   "geography",
+   "animated history",
+   "true story"
+  ],
+  "description": "The Guano Islands Act of 1856 let Americans claim unclaimed islands covered in seabird droppings, then a prized fertilizer. Some, like Howland and Baker Islands, are still U.S. territory.\n\nSources: Wikipedia, National Geographic, Mental Floss\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n#history #shorts #geography"
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-guano-pacifico",
+   "--zona",
+   "-179.9",
+   "4.5",
+   "-172",
+   "-3.5",
+   "--grados-min",
+   "3.2",
+   "--paises",
+   "USA=eeuu",
+   "--regiones",
+   "USA:Hawaii=baker"
+  ],
+  [
+   "--nombre",
+   "ohd-peru",
+   "--zona",
+   "-90",
+   "3",
+   "-60",
+   "-24",
+   "--grados-min",
+   "10.5",
+   "--paises",
+   "PER=peru"
+  ],
+  [
+   "--nombre",
+   "ohd-caribe",
+   "--zona",
+   "-94",
+   "28",
+   "-61",
+   "6",
+   "--grados-min",
+   "12.8"
+  ],
+  [
+   "--nombre",
+   "ohd-usa-guano",
+   "--zona",
+   "-135",
+   "55",
+   "-60",
+   "18",
+   "--grados-min",
+   "33",
+   "--paises",
+   "USA=eeuu"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--sneaky-snitch.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": 0,
+    "decorado": "desierto",
+    "actores": [
+     {
+      "q": "capitan",
+      "traje": "colono",
+      "x": 960,
+      "s": 0.95,
+      "mira": 0.3,
+      "lleva": "bandera_eeuu",
+      "acciones": [
+       {
+        "en": "owns",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "poop",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": 0,
+      "cosa": "saco",
+      "x": 1120,
+      "y": 880,
+      "salta": -90
+     },
+     {
+      "en": "islands",
+      "cosa": "saco",
+      "x": 800,
+      "y": 880,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "bird",
+      "a": "capitan",
+      "texto": "MY island!",
+      "ancho": 240
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In the 1850s",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "granjero",
+      "traje": "campesino",
+      "x": 840,
+      "mira": 1,
+      "lleva": "saco",
+      "acciones": [
+       {
+        "en": "guano",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "fertilizer",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "granjera",
+      "traje": "campesina",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "droppings",
+        "hace": "susto"
+       },
+       {
+        "en": "prized",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "fertilizer",
+      "cosa": "trigo",
+      "x": 960,
+      "y": 880,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "called",
+      "a": "granjera",
+      "texto": "Smells like money!",
+      "ancho": 280
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1850s",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-peru",
+    "en": "But Peru",
+    "cam": {
+     "lon": -75.5,
+     "lat": -10.3,
+     "grados": 22
+    },
+    "hasta": {
+     "lon": -75.6,
+     "lat": -10.6,
+     "grados": 19
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "peru",
+      "color": "rojo",
+      "cara": "malo",
+      "cara_en": "Peru",
+      "cara_lugar": [
+       -74.8,
+       -9.0
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "controlled",
+      "lon": -76.25,
+      "lat": -13.64,
+      "nombre": "Chincha Islands",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "market",
+      "lon": -73.6,
+      "lat": -11.8,
+      "cosa": "monton_monedas",
+      "tam": 1
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So in",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "sen1",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "Congress",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "Act",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "sen2",
+      "traje": "politico",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#6b3d2e"
+      },
+      "acciones": [
+       {
+        "en": "passed",
+        "hace": "asiente"
+       },
+       {
+        "en": "Islands",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Guano",
+      "a": "sen2",
+      "texto": "Poop is patriotic!",
+      "ancho": 280
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1856",
+      "texto": "1856",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Any American",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "cap2",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "lleva": "mapa_abierto",
+      "acciones": [
+       {
+        "en": "unclaimed",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "claim",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "socio",
+      "traje": "mercader",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "guano",
+        "hace": "susto"
+       },
+       {
+        "en": "claim",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "covered",
+      "a": "socio",
+      "texto": "Smelly? Who cares!",
+      "ancho": 280
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-caribe",
+    "en": "Dozens",
+    "cam": {
+     "lon": -77.3,
+     "lat": 17.0,
+     "grados": 26
+    },
+    "hasta": {
+     "lon": -77.3,
+     "lat": 16.8,
+     "grados": 23
+    },
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -75.03,
+      "lat": 18.4,
+      "cosa": "isla",
+      "tam": 0.8
+     },
+     {
+      "en": "islands",
+      "lon": -79.85,
+      "lat": 15.8,
+      "cosa": "isla",
+      "tam": 0.8
+     },
+     {
+      "en": "claimed",
+      "lon": -78.63,
+      "lat": 15.88,
+      "cosa": "isla",
+      "tam": 0.8
+     }
+    ],
+    "pins": [
+     {
+      "en": "of",
+      "lon": -75.03,
+      "lat": 18.4,
+      "nombre": "Navassa",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Dozens",
+      "texto": "DOZENS",
+      "x": 960,
+      "y": 840,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-guano-pacifico",
+    "en": "Pacific",
+    "cam": {
+     "lon": -176.5,
+     "lat": 0.5,
+     "grados": 5.6
+    },
+    "hasta": {
+     "lon": -176.55,
+     "lat": 0.5,
+     "grados": 5.0
+    },
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -176.618,
+      "lat": 0.807,
+      "cosa": "isla",
+      "tam": 1.0
+     },
+     {
+      "en": 0,
+      "lon": -176.479,
+      "lat": 0.195,
+      "cosa": "isla",
+      "tam": 1.0
+     },
+     {
+      "en": "still",
+      "lon": -176.45,
+      "lat": 0.95,
+      "cosa": "bandera_eeuu",
+      "tam": 0.8
+     },
+     {
+      "en": "still",
+      "lon": -176.32,
+      "lat": 0.33,
+      "cosa": "bandera_eeuu",
+      "tam": 0.8
+     }
+    ],
+    "pins": [
+     {
+      "en": "Howland",
+      "lon": -176.618,
+      "lat": 0.807,
+      "nombre": "Howland",
+      "aro": true,
+      "izquierda": true
+     },
+     {
+      "en": "Baker",
+      "lon": -176.479,
+      "lat": 0.195,
+      "nombre": "Baker",
+      "aro": true,
+      "izquierda": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-usa-guano",
+    "en": "And the law",
+    "cam": {
+     "lon": -97,
+     "lat": 38.5,
+     "grados": 70
+    },
+    "hasta": {
+     "lon": -97,
+     "lat": 38.5,
+     "grados": 63
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "eeuu",
+      "color": "azul",
+      "cara": "malo",
+      "cara_en": "law",
+      "cara_lugar": [
+       -98,
+       39.5
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": "books",
+      "lon": -91.0,
+      "lat": 33.5,
+      "cosa": "libro",
+      "tam": 1
+     },
+     {
+      "en": "still",
+      "lon": -103.0,
+      "lat": 36.0,
+      "cosa": "bandera_eeuu",
+      "tam": 1
+     }
+    ]
+   }
+  ]
+ }
+}

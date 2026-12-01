@@ -1,0 +1,550 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "In 1969, America turned off Niagara Falls.",
+  "Well, the American side.",
+  "Army engineers dumped tons of rock to build a 600-foot dam.",
+  "The water was sent over Canada's Horseshoe Falls instead.",
+  "For five months, the American Falls was just a dry cliff.",
+  "Engineers studied the fallen rock at its base, then turned the water back on.",
+  "Removing the rocks cost too much, so they're still there.",
+  "And most tourists have no idea that..."
+ ],
+ "hook": [
+  "NIAGARA",
+  "*TURNED OFF"
+ ],
+ "comment": "Should they have cleared the rocks, or left Niagara natural?",
+ "badge_line": 5,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "sources": [
+  "https://www.history.com/articles/niagara-falls-dewatering-1969",
+  "https://www.dvidshub.net/news/326866",
+  "https://lakeerieliving.com/articles/julyaugust-2014/niagara-falls-dewatered-in-1969/",
+  "https://gizmodo.com/the-year-the-army-stopped-niagara-falls-2-1599363360"
+ ],
+ "translation_es": "En 1969, Estados Unidos apagó las cataratas del Niágara. Bueno, el lado estadounidense. Ingenieros del Ejército tiraron toneladas de roca para construir una represa de 600 pies (unos 180 metros). El agua se mandó por la cascada canadiense de la Herradura. Durante cinco meses, las cataratas Americanas fueron solo un acantilado seco. Los ingenieros estudiaron las rocas caídas al pie y después volvieron a abrir el agua. Sacar las rocas costaba demasiado, así que siguen ahí. Y la mayoría de los turistas no tiene idea de que… En 1969, Estados Unidos apagó las cataratas del Niágara.",
+ "youtube": {
+  "title": "In 1969, America turned off Niagara Falls",
+  "category": "EDUCATION",
+  "tags": [
+   "history",
+   "niagara falls",
+   "american falls",
+   "1969",
+   "army corps of engineers",
+   "new york",
+   "canada",
+   "animated history",
+   "true story"
+  ],
+  "description": "In 1969, U.S. Army engineers built a rock dam that left the American Falls dry for five months, so they could study the rock pile at its base. The rocks are still there.\n\nSources: History.com, U.S. Army (DVIDS), Lake Erie Living\nMusic: \"Americana\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n#history #shorts #niagarafalls"
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-niagara-big",
+   "--zona",
+   "-86",
+   "47",
+   "-72",
+   "39",
+   "--grados-min",
+   "5.3",
+   "--regiones",
+   "USA:New York=nuevayork",
+   "--regiones",
+   "CAN:Ontario=ontario"
+  ],
+  [
+   "--nombre",
+   "ohd-niagara-close",
+   "--zona",
+   "-83.5",
+   "45.5",
+   "-74.5",
+   "40.5",
+   "--grados-min",
+   "2.8",
+   "--regiones",
+   "USA:New York=nuevayork",
+   "--regiones",
+   "CAN:Ontario=ontario"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "industrial--americana.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-niagara-big",
+    "en": 0,
+    "cam": {
+     "lon": -79.1,
+     "lat": 43.0,
+     "grados": 12
+    },
+    "hasta": {
+     "lon": -79.07,
+     "lat": 43.05,
+     "grados": 9.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "nuevayork",
+      "color": "morado",
+      "cara": "susto",
+      "cara_en": "1969",
+      "cara_lugar": [
+       -78.4,
+       42.55
+      ]
+     },
+     {
+      "en": 0,
+      "id": "ontario",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "Niagara",
+      "cara_lugar": [
+       -79.9,
+       43.45
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -79.07,
+      "lat": 43.08,
+      "nombre": "Niagara Falls",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1969",
+      "texto": "1969",
+      "x": 960,
+      "y": 860,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-niagara-close",
+    "en": "Well",
+    "cam": {
+     "lon": -79.08,
+     "lat": 43.1,
+     "grados": 6.5
+    },
+    "hasta": {
+     "lon": -79.07,
+     "lat": 43.09,
+     "grados": 5.8
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "nuevayork",
+      "color": "morado",
+      "cara": "enfado",
+      "cara_en": "American",
+      "cara_lugar": [
+       -78.55,
+       42.85
+      ]
+     },
+     {
+      "en": 0,
+      "id": "ontario",
+      "color": "rojo"
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -79.068,
+      "lat": 43.084,
+      "nombre": "American Falls",
+      "aro": true
+     }
+    ],
+    "foco": {
+     "en": "side",
+     "lon": -79.068,
+     "lat": 43.084,
+     "radio": 150
+    }
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Army",
+    "decorado": "rio",
+    "actores": [
+     {
+      "q": "ing",
+      "traje": "soldado_moderno",
+      "x": 840,
+      "mira": 1,
+      "lleva": "pico",
+      "acciones": [
+       {
+        "en": "dumped",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "dam",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "obr",
+      "traje": "obrero",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "saco",
+      "acciones": [
+       {
+        "en": "rock",
+        "hace": "levanta"
+       },
+       {
+        "en": "dam",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "build",
+      "a": "ing",
+      "texto": "Bigger! BIGGER!",
+      "ancho": 280
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "build",
+      "texto": "600 FT",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-niagara-close",
+    "en": "The water",
+    "cam": {
+     "lon": -79.05,
+     "lat": 43.05,
+     "grados": 6
+    },
+    "hasta": {
+     "lon": -79.07,
+     "lat": 43.07,
+     "grados": 5.2
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "ontario",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "over",
+      "cara_lugar": [
+       -79.42,
+       42.98
+      ]
+     },
+     {
+      "en": 0,
+      "id": "nuevayork",
+      "color": "morado",
+      "cara": "susto",
+      "cara_en": "water",
+      "cara_lugar": [
+       -78.72,
+       43.2
+      ]
+     }
+    ],
+    "flechas": [
+     {
+      "en": "sent",
+      "de": [
+       -78.93,
+       42.92
+      ],
+      "a": [
+       -79.07,
+       43.07
+      ],
+      "color": "amarillo"
+     }
+    ],
+    "pins": [
+     {
+      "en": "Horseshoe",
+      "lon": -79.0757,
+      "lat": 43.0772,
+      "nombre": "Horseshoe Falls",
+      "aro": true,
+      "izquierda": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-niagara-close",
+    "en": "For five",
+    "cam": {
+     "lon": -79.06,
+     "lat": 43.09,
+     "grados": 5.6
+    },
+    "hasta": {
+     "lon": -79.067,
+     "lat": 43.085,
+     "grados": 5.0
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "nuevayork",
+      "color": "morado",
+      "cara": "susto",
+      "cara_en": "five",
+      "cara_lugar": [
+       -78.55,
+       42.85
+      ]
+     },
+     {
+      "en": 0,
+      "id": "ontario",
+      "color": "rojo"
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -79.068,
+      "lat": 43.084,
+      "nombre": "American Falls",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "months",
+      "texto": "5 MONTHS",
+      "x": 960,
+      "y": 830,
+      "tam": 74
+     }
+    ],
+    "foco": {
+     "en": "dry",
+     "lon": -79.068,
+     "lat": 43.084,
+     "radio": 140
+    }
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Engineers studied",
+    "decorado": "rio",
+    "actores": [
+     {
+      "q": "ing",
+      "traje": "soldado_moderno",
+      "x": 840,
+      "mira": 1,
+      "lleva": "mapa_abierto",
+      "acciones": [
+       {
+        "en": "studied",
+        "hace": "piensa"
+       },
+       {
+        "en": "turned",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "obr",
+      "traje": "obrero",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "pico",
+      "acciones": [
+       {
+        "en": "fallen",
+        "hace": "senala",
+        "lado": -1
+       },
+       {
+        "en": "base",
+        "hace": "asiente"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "rock",
+      "a": "obr",
+      "texto": "Yep. That's rock.",
+      "ancho": 280
+     },
+     {
+      "en": "water",
+      "a": "ing",
+      "texto": "Faucet ON!",
+      "ancho": 240
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Removing",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "ban",
+      "traje": "banquero",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "cost",
+        "hace": "susto"
+       },
+       {
+        "en": "so",
+        "hace": "niega"
+       }
+      ]
+     },
+     {
+      "q": "pol",
+      "traje": "politico",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "much",
+        "hace": "encoge"
+       },
+       {
+        "en": "still",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "cost",
+      "cosa": "monton_monedas",
+      "x": 960,
+      "y": 880,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "much",
+      "a": "ban",
+      "texto": "HOW much?!",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-niagara-big",
+    "en": "And most",
+    "cam": {
+     "lon": -79.08,
+     "lat": 43.04,
+     "grados": 10
+    },
+    "hasta": {
+     "lon": -79.1,
+     "lat": 43.0,
+     "grados": 12
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "nuevayork",
+      "color": "morado",
+      "cara": "feliz",
+      "cara_en": "tourists",
+      "cara_lugar": [
+       -78.4,
+       42.55
+      ]
+     },
+     {
+      "en": 0,
+      "id": "ontario",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "most",
+      "cara_lugar": [
+       -79.9,
+       43.45
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -79.07,
+      "lat": 43.08,
+      "nombre": "Niagara Falls",
+      "aro": true
+     }
+    ]
+   }
+  ]
+ }
+}
