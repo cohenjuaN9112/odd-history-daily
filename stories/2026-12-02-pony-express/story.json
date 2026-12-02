@@ -1,0 +1,853 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "The Pony Express only lasted 18 months.",
+  "In 1860, riders carried mail from Missouri to California.",
+  "They covered nearly 2,000 miles in about 10 days.",
+  "Riders swapped horses every 10 to 15 miles.",
+  "Sending one letter could cost five dollars.",
+  "Then, in October 1861, a telegraph line finally crossed the country.",
+  "Two days later, the Pony Express shut down, deep in debt.",
+  "It's still a Western legend, even though..."
+ ],
+ "hook": [
+  "18 MONTHS.",
+  "*THAT'S ALL"
+ ],
+ "comment": "Would you have signed up to ride for the Pony Express?",
+ "badge_line": 2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "sources": [
+  "https://www.nps.gov/poex/learn/historyculture/index.htm",
+  "https://www.britannica.com/topic/Pony-Express",
+  "https://www.britannica.com/topic/Pony-Express/Final-days",
+  "https://postalmuseum.si.edu/moving-the-mail-the-pony-express",
+  "https://about.usps.com/who/profile/history/pdf/pony-express.pdf"
+ ],
+ "translation_es": "El Pony Express duró solo 18 meses. En 1860, unos jinetes llevaban el correo de Misuri a California. Recorrían casi 2.000 millas (unos 3.200 km) en unos 10 días. Los jinetes cambiaban de caballo cada 10 a 15 millas (16 a 24 km). Mandar una sola carta podía costar cinco dólares. Después, en octubre de 1861, una línea de telégrafo por fin cruzó el país. Dos días más tarde, el Pony Express cerró, hundido en deudas. Todavía es una leyenda del Lejano Oeste, aunque… el Pony Express duró solo 18 meses.",
+ "youtube": {
+  "title": "The Pony Express only lasted 18 months",
+  "category": "EDUCATION",
+  "tags": [
+   "history",
+   "pony express",
+   "wild west",
+   "1860",
+   "1861",
+   "telegraph",
+   "us mail",
+   "american history",
+   "animated history",
+   "true story"
+  ],
+  "description": "The Pony Express carried mail nearly 2,000 miles from Missouri to California in about 10 days. Two days after the telegraph crossed the country in 1861, it shut down.\n\nSources: National Park Service, Britannica, Smithsonian National Postal Museum\nMusic: \"Call to Adventure\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n#history #shorts #ponyexpress"
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-pony-wide",
+   "--zona",
+   "-161",
+   "71",
+   "-50",
+   "6",
+   "--grados-min",
+   "50",
+   "--regiones",
+   "USA:Missouri=missouri,California=california,Kansas=kansas,Nebraska=nebraska,Wyoming=wyoming,Utah=utah,Nevada=nevada"
+  ],
+  [
+   "--nombre",
+   "ohd-pony-route",
+   "--zona",
+   "-141",
+   "53",
+   "-74",
+   "26",
+   "--grados-min",
+   "21",
+   "--regiones",
+   "USA:Missouri=missouri,California=california,Kansas=kansas,Nebraska=nebraska,Wyoming=wyoming,Utah=utah,Nevada=nevada"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "epica--call-to-adventure.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-pony-wide",
+    "en": 0,
+    "cam": {
+     "lon": -105.6,
+     "lat": 39.6,
+     "grados": 104
+    },
+    "hasta": {
+     "lon": -105.6,
+     "lat": 39.6,
+     "grados": 98
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "kansas",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "nebraska",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "wyoming",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "utah",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "nevada",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "missouri",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": 0.2,
+      "cara_lugar": [
+       -94.2,
+       38.3
+      ]
+     },
+     {
+      "en": 0,
+      "id": "california",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "18",
+      "cara_lugar": [
+       -118.6,
+       36.6
+      ]
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       -94.85,
+       39.77
+      ],
+      "a": [
+       -104.56,
+       42.21
+      ],
+      "color": "amarillo",
+      "curva": 0.08
+     },
+     {
+      "en": "Express",
+      "de": [
+       -104.56,
+       42.21
+      ],
+      "a": [
+       -111.89,
+       40.76
+      ],
+      "color": "amarillo",
+      "curva": 0.08
+     },
+     {
+      "en": "only",
+      "de": [
+       -111.89,
+       40.76
+      ],
+      "a": [
+       -121.49,
+       38.58
+      ],
+      "color": "amarillo",
+      "curva": 0.08
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -94.85,
+      "lat": 39.77,
+      "nombre": "St. Joseph",
+      "izquierda": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1860",
+    "decorado": "estepa",
+    "corte": 1045,
+    "actores": [
+     {
+      "q": "rider",
+      "traje": "boer",
+      "colores": {
+       "color": "#a83a2a",
+       "ribete": "#6b231a",
+       "barba": "",
+       "pelo": "#3a2a1a"
+      },
+      "x": 1180,
+      "mira": -1,
+      "montado": true,
+      "lleva": "saco",
+      "s": 0.85,
+      "y": 1015,
+      "acciones": [
+       {
+        "en": "riders",
+        "hace": "camina",
+        "a": 940,
+        "d": 2.2
+       },
+       {
+        "en": "California",
+        "hace": "saluda"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "mail",
+      "a": "rider",
+      "texto": "Coming through!",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1860",
+      "texto": "1860",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-pony-route",
+    "en": "They covered",
+    "cam": {
+     "lon": -97.5,
+     "lat": 40.0,
+     "grados": 40
+    },
+    "hasta": {
+     "lon": -118.5,
+     "lat": 39.4,
+     "grados": 40
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "kansas",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "nebraska",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "wyoming",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "utah",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "nevada",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "missouri",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": 0.1,
+      "cara_lugar": [
+       -93.6,
+       38.6
+      ]
+     },
+     {
+      "en": 0,
+      "id": "california",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "days",
+      "cara_lugar": [
+       -119.9,
+       37.6
+      ]
+     }
+    ],
+    "flechas": [
+     {
+      "en": "covered",
+      "de": [
+       -94.85,
+       39.77
+      ],
+      "a": [
+       -104.56,
+       42.21
+      ],
+      "color": "amarillo",
+      "curva": 0.08
+     },
+     {
+      "en": "miles",
+      "de": [
+       -104.56,
+       42.21
+      ],
+      "a": [
+       -111.89,
+       40.76
+      ],
+      "color": "amarillo",
+      "curva": 0.08
+     },
+     {
+      "en": "in",
+      "de": [
+       -111.89,
+       40.76
+      ],
+      "a": [
+       -121.49,
+       38.58
+      ],
+      "color": "amarillo",
+      "curva": 0.08
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -94.85,
+      "lat": 39.77,
+      "nombre": "St. Joseph",
+      "izquierda": true
+     },
+     {
+      "en": "about",
+      "lon": -121.49,
+      "lat": 38.58,
+      "nombre": "Sacramento"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "miles",
+      "texto": "2,000 MILES",
+      "x": 960,
+      "y": 420,
+      "tam": 80
+     },
+     {
+      "en": "10",
+      "texto": "10 DAYS",
+      "x": 960,
+      "y": 780,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Riders swapped",
+    "decorado": "estepa",
+    "corte": 1045,
+    "actores": [
+     {
+      "q": "rider",
+      "traje": "boer",
+      "colores": {
+       "color": "#a83a2a",
+       "ribete": "#6b231a",
+       "barba": "",
+       "pelo": "#3a2a1a"
+      },
+      "x": 1170,
+      "mira": -1,
+      "montado": true,
+      "lleva": "saco",
+      "s": 0.85,
+      "y": 1015,
+      "acciones": [
+       {
+        "en": "swapped",
+        "hace": "senala",
+        "lado": -1
+       },
+       {
+        "en": "15",
+        "hace": "rie"
+       }
+      ]
+     },
+     {
+      "q": "hand",
+      "traje": "boer",
+      "x": 915,
+      "mira": 1,
+      "colores": {
+       "color": "#4f5f72",
+       "ribete": "#33404f"
+      },
+      "acciones": [
+       {
+        "en": "horses",
+        "hace": "susto"
+       },
+       {
+        "en": "miles",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "horses",
+      "a": "rider",
+      "texto": "Fresh horse, please!",
+      "ancho": 270
+     },
+     {
+      "en": "15",
+      "a": "hand",
+      "texto": "Again?! Already?!",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "every",
+      "texto": "10–15 MILES",
+      "x": 960,
+      "y": 200,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Sending",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "miner",
+      "traje": "minero",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "letter",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "cost",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "clerk",
+      "traje": "mercader",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "cost",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "dollars",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "could",
+      "cosa": "moneda",
+      "x": 960,
+      "y": 880,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "five",
+      "a": "miner",
+      "texto": "For ONE letter?!",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "cost",
+      "texto": "$5",
+      "x": 960,
+      "y": 200,
+      "tam": 120
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-pony-wide",
+    "en": "Then in October",
+    "cam": {
+     "lon": -105.8,
+     "lat": 39.8,
+     "grados": 98
+    },
+    "hasta": {
+     "lon": -106.2,
+     "lat": 40.0,
+     "grados": 94
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "missouri",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "country",
+      "cara_lugar": [
+       -94.2,
+       38.3
+      ]
+     },
+     {
+      "en": 0,
+      "id": "california",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "finally",
+      "cara_lugar": [
+       -118.6,
+       36.6
+      ]
+     },
+     {
+      "en": "crossed",
+      "id": "utah",
+      "color": "amarillo",
+      "cara": "susto",
+      "cara_en": "country",
+      "cara_lugar": [
+       -111.6,
+       39.0
+      ]
+     }
+    ],
+    "flechas": [
+     {
+      "en": "telegraph",
+      "de": [
+       -95.94,
+       41.26
+      ],
+      "a": [
+       -111.89,
+       40.76
+      ],
+      "color": "rojo",
+      "curva": 0.05
+     },
+     {
+      "en": "line",
+      "de": [
+       -119.77,
+       39.16
+      ],
+      "a": [
+       -111.89,
+       40.76
+      ],
+      "color": "rojo",
+      "curva": -0.05
+     }
+    ],
+    "pins": [
+     {
+      "en": "crossed",
+      "lon": -111.89,
+      "lat": 40.76,
+      "nombre": "Salt Lake City",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "October",
+      "texto": "OCT 1861",
+      "x": 960,
+      "y": 400,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Two days",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "rider",
+      "traje": "boer",
+      "colores": {
+       "color": "#a83a2a",
+       "ribete": "#6b231a",
+       "barba": "",
+       "pelo": "#3a2a1a"
+      },
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "later",
+        "hace": "piensa"
+       },
+       {
+        "en": "debt",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "boss",
+      "traje": "banquero",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "shut",
+        "hace": "niega"
+       },
+       {
+        "en": "deep",
+        "hace": "enfada"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "debt",
+      "cosa": "billete",
+      "x": 960,
+      "y": 900,
+      "salta": -80
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Express",
+      "a": "rider",
+      "texto": "So... no more pony?",
+      "ancho": 260
+     },
+     {
+      "en": "debt",
+      "a": "boss",
+      "texto": "We're BROKE.",
+      "ancho": 230
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Two",
+      "texto": "2 DAYS LATER",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-pony-wide",
+    "en": "still",
+    "cam": {
+     "lon": -105.6,
+     "lat": 39.6,
+     "grados": 98
+    },
+    "hasta": {
+     "lon": -105.6,
+     "lat": 39.6,
+     "grados": 104
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "kansas",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "nebraska",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "wyoming",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "utah",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "nevada",
+      "color": "marron",
+      "op": 0.62
+     },
+     {
+      "en": 0,
+      "id": "missouri",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "still",
+      "cara_lugar": [
+       -94.2,
+       38.3
+      ]
+     },
+     {
+      "en": 0,
+      "id": "california",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "Western",
+      "cara_lugar": [
+       -118.6,
+       36.6
+      ]
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       -94.85,
+       39.77
+      ],
+      "a": [
+       -104.56,
+       42.21
+      ],
+      "color": "amarillo",
+      "curva": 0.08
+     },
+     {
+      "en": 0,
+      "de": [
+       -104.56,
+       42.21
+      ],
+      "a": [
+       -111.89,
+       40.76
+      ],
+      "color": "amarillo",
+      "curva": 0.08
+     },
+     {
+      "en": 0,
+      "de": [
+       -111.89,
+       40.76
+      ],
+      "a": [
+       -121.49,
+       38.58
+      ],
+      "color": "amarillo",
+      "curva": 0.08
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -94.85,
+      "lat": 39.77,
+      "nombre": "St. Joseph",
+      "izquierda": true
+     }
+    ]
+   }
+  ]
+ }
+}
