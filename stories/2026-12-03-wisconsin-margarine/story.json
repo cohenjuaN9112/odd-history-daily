@@ -1,0 +1,558 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "lines": [
+  "Wisconsin banned yellow margarine for 72 years.",
+  "In 1895, the dairy state outlawed margarine dyed to look like butter.",
+  "So families bought it white and mixed in the dye by hand.",
+  "Others smuggled the yellow stuff home from Illinois.",
+  "By 1963, no other state still banned it.",
+  "The ban finally melted in 1967.",
+  "But restaurants there still can't serve margarine instead of butter unless you ask.",
+  "That's how much the dairy state loves its butter, and why..."
+ ],
+ "hook": [
+  "MARGARINE",
+  "*OUTLAWED"
+ ],
+ "comment": "Butter or margarine: which side are you on?",
+ "badge_line": 3,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--mischief-maker.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-marg-midwest",
+    "en": 0,
+    "cam": {
+     "lon": -89.3,
+     "lat": 44.0,
+     "grados": 20
+    },
+    "hasta": {
+     "lon": -89.3,
+     "lat": 43.9,
+     "grados": 18
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "wisconsin",
+      "color": "azul",
+      "cara": "enfado",
+      "cara_en": 0.2,
+      "cara_lugar": [
+       -89.9,
+       44.0
+      ]
+     },
+     {
+      "en": "yellow",
+      "id": "illinois",
+      "color": "amarillo"
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0.5,
+      "lon": -88.6,
+      "lat": 44.9,
+      "cosa": "vaca",
+      "tam": 1.1
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "72",
+      "texto": "72 YEARS",
+      "x": 960,
+      "y": 780,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1895",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "lawmaker",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "outlawed",
+        "hace": "enfada"
+       },
+       {
+        "en": "butter",
+        "hace": "orgulloso"
+       }
+      ]
+     },
+     {
+      "q": "grocer",
+      "traje": "mercader",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "dyed",
+        "hace": "susto"
+       },
+       {
+        "en": "butter",
+        "hace": "triste"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "outlawed",
+      "a": "lawmaker",
+      "texto": "Yellow is for BUTTER!",
+      "ancho": 280
+     },
+     {
+      "en": "look",
+      "a": "grocer",
+      "texto": "But it's so pretty...",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1895",
+      "texto": "1895",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So families",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "mom",
+      "traje": "civil_mujer",
+      "x": 840,
+      "mira": 1,
+      "lleva": "cuenco",
+      "acciones": [
+       {
+        "en": "mixed",
+        "hace": "agacha"
+       },
+       {
+        "en": "hand",
+        "hace": "levanta"
+       }
+      ]
+     },
+     {
+      "q": "kid",
+      "traje": "nino",
+      "s": 0.6,
+      "x": 1060,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "white",
+        "hace": "piensa"
+       },
+       {
+        "en": "dye",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "white",
+      "a": "kid",
+      "texto": "Ew, it's so pale!",
+      "ancho": 240
+     },
+     {
+      "en": "hand",
+      "a": "mom",
+      "texto": "Squish harder, kiddo!",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-marg-midwest",
+    "en": "Others smuggled",
+    "cam": {
+     "lon": -88.7,
+     "lat": 42.5,
+     "grados": 12
+    },
+    "hasta": {
+     "lon": -88.6,
+     "lat": 42.4,
+     "grados": 11
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "wisconsin",
+      "color": "azul",
+      "cara": "malo",
+      "cara_en": "smuggled",
+      "cara_lugar": [
+       -89.3,
+       43.0
+      ]
+     },
+     {
+      "en": 0,
+      "id": "illinois",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": "Illinois",
+      "cara_lugar": [
+       -88.9,
+       41.55
+      ]
+     }
+    ],
+    "flechas": [
+     {
+      "en": "yellow",
+      "de": [
+       -87.95,
+       41.95
+      ],
+      "a": [
+       -88.0,
+       42.95
+      ],
+      "color": "amarillo",
+      "curva": 0.1
+     },
+     {
+      "en": "home",
+      "de": [
+       -89.35,
+       41.95
+      ],
+      "a": [
+       -89.5,
+       42.95
+      ],
+      "color": "amarillo",
+      "curva": -0.1
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-marg-usa",
+    "en": "By 1963",
+    "cam": {
+     "lon": -91.5,
+     "lat": 44.0,
+     "grados": 56
+    },
+    "hasta": {
+     "lon": -91.5,
+     "lat": 43.6,
+     "grados": 60
+    },
+    "capas": [
+     {
+      "en": "other",
+      "id": "resto",
+      "color": "verde",
+      "modo": "crece",
+      "op": 0.7
+     },
+     {
+      "en": 0,
+      "id": "wisconsin",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "still",
+      "cara_lugar": [
+       -89.7,
+       44.4
+      ]
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1963",
+      "texto": "1963",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     },
+     {
+      "en": "banned",
+      "texto": "LAST STATE",
+      "x": 960,
+      "y": 800,
+      "tam": 90,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "The ban",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "mom",
+      "traje": "civil_mujer",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "melted",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "dad",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "finally",
+        "hace": "rie"
+       },
+       {
+        "en": "1967",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "melted",
+      "a": "mom",
+      "texto": "No more squishing!",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1967",
+      "texto": "1967",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "But restaurants",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "diner",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "serve",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "waiter",
+      "traje": "civil",
+      "colores": {
+       "color": "#f2f2f2"
+      },
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "still",
+        "hace": "niega"
+       },
+       {
+        "en": "ask",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "margarine",
+      "a": "diner",
+      "texto": "Psst... got oleo?",
+      "ancho": 240
+     },
+     {
+      "en": "unless",
+      "a": "waiter",
+      "texto": "Are you SURE?!",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "still",
+      "texto": "TODAY",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-marg-midwest",
+    "en": "how much",
+    "cam": {
+     "lon": -89.6,
+     "lat": 44.3,
+     "grados": 17
+    },
+    "hasta": {
+     "lon": -89.6,
+     "lat": 44.2,
+     "grados": 19
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "wisconsin",
+      "color": "azul",
+      "cara": "feliz",
+      "cara_en": 0.1,
+      "cara_lugar": [
+       -89.9,
+       44.2
+      ]
+     },
+     {
+      "en": 0,
+      "id": "illinois",
+      "color": "amarillo"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "dairy",
+      "lon": -88.6,
+      "lat": 45.0,
+      "cosa": "vaca",
+      "tam": 1.2
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "loves",
+      "texto": "LOVES BUTTER",
+      "x": 960,
+      "y": 790,
+      "tam": 80
+     }
+    ]
+   }
+  ]
+ },
+ "sin_lagos": true,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-marg-midwest",
+   "--zona",
+   "-104",
+   "52",
+   "-74",
+   "36",
+   "--grados-min",
+   "6",
+   "--regiones",
+   "USA:Wisconsin=wisconsin,Illinois=illinois"
+  ],
+  [
+   "--nombre",
+   "ohd-marg-usa",
+   "--zona",
+   "-128",
+   "58",
+   "-55",
+   "24",
+   "--grados-min",
+   "30",
+   "--regiones",
+   "USA:Wisconsin=wisconsin,*=resto"
+  ]
+ ],
+ "sources": [
+  "https://daily.jstor.org/when-margarine-was-contraband",
+  "https://www.wpr.org/justice/i-cant-believe-its-not-yellow-peek-wisconsins-quirky-margarine-laws",
+  "https://wisconsinwatch.org/2023/03/is-it-illegal-for-wisconsin-restaurants-to-replace-butter-with-margarine-unless-a-customer-requests-it/",
+  "https://www.nationalgeographic.com/culture/article/the-butter-wars-when-margarine-was-pink",
+  "https://urbanmilwaukee.com/2025/11/27/its-butter-vs-margarine-again/",
+  "https://legilist.com/states/wisconsin/bill/2025REG/sb-645"
+ ],
+ "translation_es": "Wisconsin prohibió la margarina amarilla durante 72 años. En 1895, el estado lechero prohibió la margarina teñida para parecer manteca. Así que las familias la compraban blanca y le mezclaban el colorante a mano. Otros la traían de contrabando desde Illinois. Para 1963, ningún otro estado la seguía prohibiendo. La prohibición por fin se derritió en 1967. Pero los restaurantes de ahí todavía no pueden servir margarina en lugar de manteca, salvo que la pidas. Así de mucho ama su manteca el estado lechero, y por eso… Wisconsin prohibió la margarina amarilla durante 72 años.",
+ "youtube": {
+  "title": "Wisconsin banned yellow margarine for 72 years",
+  "description": "From 1895 to 1967, Wisconsin banned butter-yellow margarine, so people dyed it at home or smuggled it from Illinois. Restaurants there still can't swap in margarine unless you ask.",
+  "tags": [
+   "history",
+   "wisconsin",
+   "margarine",
+   "butter",
+   "oleo",
+   "dairy",
+   "smuggling",
+   "illinois",
+   "american history",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}

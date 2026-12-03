@@ -1,0 +1,668 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "lines": [
+  "Russia once had a fort in California.",
+  "In 1812, fur traders from Russian Alaska built Fort Ross.",
+  "They came for sea otters and farmland to feed Alaska.",
+  "But they hunted the otters almost to extinction.",
+  "And the cold, foggy coast made farming a flop.",
+  "So in 1841, they sold it to John Sutter for $30,000.",
+  "He never paid it off, and in 1848, gold turned up at his mill.",
+  "Russia missed the Gold Rush by seven years, back when..."
+ ],
+ "hook": [
+  "RUSSIA IN",
+  "*CALIFORNIA"
+ ],
+ "comment": "What if Russia had kept Fort Ross until the Gold Rush?",
+ "badge_line": 4,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "antigua--teller-of-the-tales.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-ross-ca",
+    "en": 0,
+    "cam": {
+     "lon": -121.8,
+     "lat": 38.3,
+     "grados": 30
+    },
+    "hasta": {
+     "lon": -122.2,
+     "lat": 38.5,
+     "grados": 26
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "california",
+      "color": "amarillo",
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -119.6,
+       36.6
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0.4,
+      "lon": -123.24,
+      "lat": 38.51,
+      "cosa": "castillo",
+      "tam": 1.1
+     }
+    ],
+    "barcos": [
+     {
+      "en": 0,
+      "de": [
+       -124.2,
+       40.3
+      ],
+      "a": [
+       -123.5,
+       38.75
+      ],
+      "d": 2.0,
+      "flota": 2,
+      "color": "rojo"
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-ross-pacific",
+    "en": "In 1812",
+    "cam": {
+     "lon": -144.5,
+     "lat": 61.3,
+     "grados": 44
+    },
+    "hasta": {
+     "lon": -143.0,
+     "lat": 60.5,
+     "grados": 42
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "alaska",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "1812",
+      "cara_lugar": [
+       -146.5,
+       62.8
+      ]
+     }
+    ],
+    "barcos": [
+     {
+      "en": "traders",
+      "de": [
+       -139.5,
+       59.2
+      ],
+      "a": [
+       -134.0,
+       54.0
+      ],
+      "d": 1.8,
+      "flota": 3,
+      "color": "rojo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1812",
+      "texto": "1812",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     },
+     {
+      "en": "fur",
+      "texto": "RUSSIAN ALASKA",
+      "x": 960,
+      "y": 640,
+      "tam": 62
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-ross-ca",
+    "en": "built",
+    "cam": {
+     "lon": -123.0,
+     "lat": 39.3,
+     "grados": 13
+    },
+    "hasta": {
+     "lon": -123.1,
+     "lat": 39.1,
+     "grados": 11.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "california",
+      "color": "amarillo"
+     }
+    ],
+    "barcos": [
+     {
+      "en": 0,
+      "de": [
+       -124.2,
+       40.9
+      ],
+      "a": [
+       -123.45,
+       38.65
+      ],
+      "d": 1.3,
+      "flota": 3,
+      "color": "rojo"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "Fort",
+      "lon": -123.24,
+      "lat": 38.51,
+      "cosa": "castillo",
+      "tam": 1.0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Ross",
+      "texto": "FORT ROSS",
+      "x": 960,
+      "y": 820,
+      "tam": 72
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "They came",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "trader",
+      "traje": "mercader",
+      "colores": {
+       "color": "#7a4b2a",
+       "sombreroColor": "#3b2a1a"
+      },
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "otters",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "farmer",
+      "traje": "campesino",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "trigo",
+      "acciones": [
+       {
+        "en": "farmland",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "Alaska",
+        "hace": "asiente"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "otters",
+      "a": "trader",
+      "texto": "Furs, furs, FURS!",
+      "ancho": 260
+     },
+     {
+      "en": "feed",
+      "a": "farmer",
+      "texto": "And veggies!",
+      "ancho": 220
+     }
+    ],
+    "cosas": [
+     {
+      "en": "otters",
+      "cosa": "saco",
+      "x": 940,
+      "y": 890,
+      "salta": -90
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-ross-ca",
+    "en": "But they",
+    "cam": {
+     "lon": -123.4,
+     "lat": 39.0,
+     "grados": 18
+    },
+    "hasta": {
+     "lon": -123.3,
+     "lat": 38.8,
+     "grados": 15
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "california",
+      "color": "amarillo"
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -123.24,
+      "lat": 38.51,
+      "nombre": "Fort Ross",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "foco": {
+     "en": "hunted",
+     "lon": -123.24,
+     "lat": 38.51,
+     "radio": 340
+    },
+    "rotulos": [
+     {
+      "en": "otters",
+      "texto": "SEA OTTERS",
+      "x": 960,
+      "y": 700,
+      "tam": 72
+     },
+     {
+      "en": "extinction",
+      "texto": "ALMOST GONE",
+      "x": 960,
+      "y": 800,
+      "tam": 84,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "And the cold",
+    "decorado": "campo",
+    "tormenta": true,
+    "actores": [
+     {
+      "q": "farmer",
+      "traje": "campesino",
+      "x": 960,
+      "mira": 0,
+      "lleva": "trigo",
+      "acciones": [
+       {
+        "en": "cold",
+        "hace": "susto"
+       },
+       {
+        "en": "flop",
+        "hace": "triste"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "farming",
+      "cosa": "trigo",
+      "x": 1030,
+      "y": 900,
+      "salta": -80
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "foggy",
+      "a": "farmer",
+      "texto": "Is it EVER sunny?",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-ross-ca",
+    "en": "So in 1841",
+    "cam": {
+     "lon": -122.45,
+     "lat": 39.2,
+     "grados": 17
+    },
+    "hasta": {
+     "lon": -122.35,
+     "lat": 39.0,
+     "grados": 15.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "california",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": "Sutter",
+      "cara_lugar": [
+       -121.4,
+       36.6
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -123.24,
+      "lat": 38.51,
+      "nombre": "Fort Ross",
+      "izquierda": true
+     },
+     {
+      "en": "John",
+      "lon": -121.47,
+      "lat": 38.57,
+      "nombre": "Sutter",
+      "aro": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "sold",
+      "de": [
+       -123.08999999999999,
+       38.559999999999995
+      ],
+      "a": [
+       -121.59,
+       38.57
+      ],
+      "color": "rojo",
+      "curva": 0.15
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1841",
+      "texto": "1841",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     },
+     {
+      "en": "for",
+      "texto": "$30,000",
+      "x": 960,
+      "y": 700,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "He never",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "trader",
+      "traje": "mercader",
+      "colores": {
+       "color": "#7a4b2a",
+       "sombreroColor": "#3b2a1a"
+      },
+      "x": 840,
+      "mira": 1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "paid",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "off",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "sutter",
+      "traje": "colono",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "never",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "paid",
+      "a": "trader",
+      "texto": "Um... our money?",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1848",
+      "texto": "1848",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-ross-ca",
+    "en": "gold",
+    "cam": {
+     "lon": -121.0,
+     "lat": 39.1,
+     "grados": 13
+    },
+    "hasta": {
+     "lon": -120.95,
+     "lat": 39.0,
+     "grados": 11.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "california",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": "turned",
+      "cara_lugar": [
+       -120.3,
+       37.7
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -120.89,
+      "lat": 38.8,
+      "nombre": "Sutter's Mill",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0.3,
+      "lon": -120.75,
+      "lat": 38.45,
+      "cosa": "oro",
+      "tam": 1.3
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1848",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Russia missed",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "trader",
+      "traje": "mercader",
+      "colores": {
+       "color": "#7a4b2a",
+       "sombreroColor": "#3b2a1a"
+      },
+      "x": 960,
+      "mira": 0,
+      "acciones": [
+       {
+        "en": "missed",
+        "hace": "susto"
+       },
+       {
+        "en": "years",
+        "hace": "enfada"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "Gold",
+      "cosa": "oro",
+      "x": 1050,
+      "y": 880,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Rush",
+      "a": "trader",
+      "texto": "We left WHEN?!",
+      "ancho": 240
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-ross-ca",
+   "--zona",
+   "-138",
+   "46",
+   "-104",
+   "29",
+   "--grados-min",
+   "6.5",
+   "--regiones",
+   "USA:California=california"
+  ],
+  [
+   "--nombre",
+   "ohd-ross-pacific",
+   "--zona",
+   "-172",
+   "69",
+   "-112",
+   "49",
+   "--grados-min",
+   "23",
+   "--regiones",
+   "USA:Alaska=alaska"
+  ]
+ ],
+ "sources": [
+  "https://www.britannica.com/place/Fort-Ross",
+  "https://www.history.com/this-day-in-history/september-11/russians-establish-fort-ross",
+  "https://www.neh.gov/humanities/2012/marchapril/feature/russian-dreams-american-colony",
+  "https://www.mentalfloss.com/geography/states/forgotten-history-russias-california-colony",
+  "https://www.parks.ca.gov/pages/712/files/110304.pdf",
+  "https://programs.fortross.org/elp/fort_ross_bill_of_sale"
+ ],
+ "translation_es": "Rusia tuvo una vez un fuerte en California. En 1812, comerciantes de pieles de la Alaska rusa construyeron Fort Ross. Vinieron por las nutrias marinas y por tierras para cultivar comida para Alaska. Pero cazaron a las nutrias casi hasta extinguirlas. Y la costa fría y con niebla hizo que la agricultura fuera un fracaso. Así que en 1841 se lo vendieron a John Sutter por 30.000 dólares. Nunca terminó de pagarlo, y en 1848 apareció oro en su aserradero. Rusia se perdió la fiebre del oro por siete años, de cuando… Rusia tuvo una vez un fuerte en California.",
+ "youtube": {
+  "title": "Russia once had a fort in California",
+  "description": "In 1812, Russian fur traders from Alaska built Fort Ross in California. In 1841 they sold it to John Sutter, seven years before gold was found at his mill.",
+  "tags": [
+   "history",
+   "fort ross",
+   "russia",
+   "california",
+   "gold rush",
+   "john sutter",
+   "alaska",
+   "american history",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}
