@@ -1,0 +1,626 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "He flew to Ireland by mistake.",
+  "Douglas Corrigan wanted to fly the Atlantic, but officials called his old plane unfit.",
+  "So he filed a flight plan from New York back to California.",
+  "In July 1938, he took off and vanished into the clouds.",
+  "Twenty-eight hours later, he landed in Dublin and blamed his compass.",
+  "His license was suspended, but only until his ship got home.",
+  "New York threw him a ticker-tape parade, and he never changed his story:"
+ ],
+ "hook": [
+  "TO IRELAND",
+  "*BY MISTAKE"
+ ],
+ "comment": "Honest mistake or the best excuse ever?",
+ "badge_line": 5,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-corr-irl",
+   "--zona",
+   "-20",
+   "59.5",
+   "5",
+   "49.5",
+   "--grados-min",
+   "10.5",
+   "--paises",
+   "IRL=irlanda"
+  ],
+  [
+   "--nombre",
+   "ohd-corr-usa",
+   "--zona",
+   "-139",
+   "51",
+   "-55",
+   "25",
+   "--grados-min",
+   "20",
+   "--regiones",
+   "USA:California=california,New York=nuevayork"
+  ],
+  [
+   "--nombre",
+   "ohd-corr-atl",
+   "--zona",
+   "-94",
+   "61",
+   "11",
+   "30",
+   "--grados-min",
+   "18.5",
+   "--paises",
+   "USA=usa,IRL=irlanda"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--sneaky-snitch.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-corr-irl",
+    "en": 0,
+    "cam": {
+     "lon": -7.7,
+     "lat": 54.4,
+     "grados": 22
+    },
+    "hasta": {
+     "lon": -7.5,
+     "lat": 54.3,
+     "grados": 19
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "irlanda",
+      "color": "verde",
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -8.0,
+       53.0
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0.2,
+      "lon": -6.27,
+      "lat": 53.35,
+      "nombre": "Dublin",
+      "aro": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       -16.5,
+       52.2
+      ],
+      "a": [
+       -6.6,
+       53.3
+      ],
+      "color": "amarillo",
+      "curva": 0.12,
+      "puntos": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0.5,
+      "lon": -9.6,
+      "lat": 54.4,
+      "cosa": "avion",
+      "tam": 1.1
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Douglas",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "pilot",
+      "traje": "piloto",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "Atlantic",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "unfit",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "official",
+      "traje": "ministro",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "officials",
+        "hace": "piensa"
+       },
+       {
+        "en": "unfit",
+        "hace": "niega"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "plane",
+      "a": "official",
+      "texto": "THAT thing? Nope.",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Douglas",
+      "texto": "CORRIGAN",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-corr-usa",
+    "en": "So he filed",
+    "cam": {
+     "lon": -75.5,
+     "lat": 42.6,
+     "grados": 36
+    },
+    "hasta": {
+     "lon": -116,
+     "lat": 38.6,
+     "grados": 40
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "nuevayork",
+      "color": "azul"
+     },
+     {
+      "en": 0,
+      "id": "california",
+      "color": "amarillo",
+      "etiqueta": "CALIFORNIA",
+      "cara": "feliz",
+      "cara_en": "California",
+      "cara_lugar": [
+       -119.6,
+       37.2
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -73.9,
+      "lat": 40.65,
+      "nombre": "New York",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "flight",
+      "lon": -77.5,
+      "lat": 40.0,
+      "cosa": "avion",
+      "tam": 1.0
+     }
+    ],
+    "flechas": [
+     {
+      "en": "plan",
+      "de": [
+       -74.3,
+       40.6
+      ],
+      "a": [
+       -118.0,
+       34.1
+      ],
+      "color": "amarillo",
+      "curva": 0.12,
+      "puntos": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In July",
+    "decorado": "campo",
+    "tormenta": false,
+    "actores": [
+     {
+      "q": "mechanic",
+      "traje": "obrero",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "off",
+        "hace": "saluda"
+       },
+       {
+        "en": "clouds",
+        "hace": "senala",
+        "lado": -1
+       }
+      ]
+     },
+     {
+      "q": "pilot",
+      "traje": "piloto",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "took",
+        "hace": "saluda"
+       },
+       {
+        "en": "vanished",
+        "hace": "sale",
+        "a": 1900,
+        "d": 1.3
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "clouds",
+      "a": "mechanic",
+      "texto": "California's THAT way!",
+      "ancho": 290
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "July",
+      "texto": "JULY 1938",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-corr-atl",
+    "en": 14.65,
+    "cam": {
+     "lon": -15,
+     "lat": 54,
+     "grados": 40
+    },
+    "hasta": {
+     "lon": -9.5,
+     "lat": 54.8,
+     "grados": 34
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "irlanda",
+      "color": "verde",
+      "cara": "susto",
+      "cara_en": "Dublin",
+      "cara_lugar": [
+       -8.0,
+       53.0
+      ]
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       -73.6,
+       40.8
+      ],
+      "a": [
+       -6.6,
+       53.3
+      ],
+      "color": "amarillo",
+      "curva": 0.1,
+      "puntos": true
+     }
+    ],
+    "pins": [
+     {
+      "en": "Dublin",
+      "lon": -6.27,
+      "lat": 53.35,
+      "nombre": "Dublin",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "landed",
+      "lon": -10.6,
+      "lat": 54.2,
+      "cosa": "avion",
+      "tam": 1.0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0.1,
+      "texto": "28 HOURS",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "and blamed",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "pilot",
+      "traje": "piloto",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "compass",
+        "hace": "encoge"
+       },
+       {
+        "en": "suspended",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "farmer",
+      "traje": "irlandes",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "blamed",
+        "hace": "rie"
+       },
+       {
+        "en": "license",
+        "hace": "jarras"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "blamed",
+      "a": "farmer",
+      "texto": "California? This is Ireland.",
+      "ancho": 300
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-corr-atl",
+    "en": "but only",
+    "cam": {
+     "lon": -58,
+     "lat": 44.5,
+     "grados": 44
+    },
+    "hasta": {
+     "lon": -69,
+     "lat": 43.2,
+     "grados": 40
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "azul",
+      "cara": "feliz",
+      "cara_en": "home",
+      "cara_lugar": [
+       -72.3,
+       43.6
+      ]
+     }
+    ],
+    "flechas": [
+     {
+      "en": "only",
+      "de": [
+       -40,
+       47.5
+      ],
+      "a": [
+       -73.4,
+       40.7
+      ],
+      "color": "amarillo",
+      "curva": -0.08,
+      "puntos": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "ship",
+      "lon": -64.5,
+      "lat": 42.0,
+      "cosa": "barco_vapor",
+      "tam": 1.1
+     }
+    ],
+    "pins": [
+     {
+      "en": "home",
+      "lon": -73.9,
+      "lat": 40.65,
+      "nombre": "New York",
+      "aro": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "New York threw",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "pilot",
+      "traje": "piloto",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "threw",
+        "hace": "saluda"
+       },
+       {
+        "en": "parade",
+        "hace": "celebra"
+       },
+       {
+        "en": "never",
+        "hace": "encoge"
+       },
+       {
+        "en": "story",
+        "hace": "mira_camara"
+       }
+      ]
+     },
+     {
+      "q": "fan",
+      "traje": "civil_mujer",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "him a",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "him a",
+      "cosa": "pergamino",
+      "x": 760,
+      "y": 990,
+      "salta": -700,
+      "escala": 0.3
+     },
+     {
+      "en": "parade",
+      "cosa": "pergamino",
+      "x": 1150,
+      "y": 995,
+      "salta": -700,
+      "escala": 0.3
+     },
+     {
+      "en": "and he",
+      "cosa": "pergamino",
+      "x": 960,
+      "y": 1000,
+      "salta": -700,
+      "escala": 0.3
+     },
+     {
+      "en": "changed",
+      "cosa": "pergamino",
+      "x": 1060,
+      "y": 990,
+      "salta": -700,
+      "escala": 0.25
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "parade",
+      "a": "fan",
+      "texto": "Hooray, Wrong Way!",
+      "ancho": 260
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Douglas_Corrigan",
+  "https://www.nps.gov/gate/learn/historyculture/douglas-corrigan.htm",
+  "https://www.history.com/this-day-in-history/july-17/wrong-way-corrigan-crosses-the-atlantic",
+  "https://www.mentalfloss.com/history/douglas-corrigan-accidentally-flew-ireland-today-1938"
+ ],
+ "translation_es": "Voló a Irlanda por error. Douglas Corrigan quería cruzar el Atlántico, pero las autoridades dijeron que su avión viejo no servía. Así que presentó un plan de vuelo de Nueva York de vuelta a California. En julio de 1938 despegó y desapareció entre las nubes. Veintiocho horas después aterrizó en Dublín y le echó la culpa a su brújula. Le suspendieron la licencia, pero solo hasta que su barco llegó a casa. Nueva York le hizo un desfile con lluvia de papelitos, y él nunca cambió su versión: … voló a Irlanda por error.",
+ "youtube": {
+  "title": "He filed for California and flew to Ireland",
+  "description": "In 1938, Douglas Corrigan filed a flight plan from New York to California, then landed in Dublin 28 hours later. He blamed his compass and never changed his story.\n\nSources: Wikipedia, National Park Service, History.com\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n#history #shorts #aviation",
+  "tags": [
+   "history",
+   "wrong way corrigan",
+   "douglas corrigan",
+   "aviation",
+   "1938",
+   "ireland",
+   "dublin",
+   "transatlantic flight",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}

@@ -1,0 +1,636 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Two countries split the world with one line.",
+  "In 1494, Spain and Portugal drew it down the middle of the Atlantic.",
+  "Lands west of it went to Spain, and lands east to Portugal.",
+  "Portugal had insisted on pushing the line farther west.",
+  "In 1500, a Portuguese fleet sailing for India landed in Brazil, on their side.",
+  "That's why Brazil speaks Portuguese, while most of its neighbors speak Spanish.",
+  "England and France simply ignored it, because why should"
+ ],
+ "hook": [
+  "SPLITTING",
+  "*THE WORLD"
+ ],
+ "comment": "Fair deal or the boldest land grab in history?",
+ "badge_line": 5,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-tord-atl",
+   "--zona",
+   "-118",
+   "57",
+   "50",
+   "-45",
+   "--grados-min",
+   "33",
+   "--paises",
+   "ESP=espana,PRT=portugal,BRA=brasil,ARG+BOL+CHL+COL+ECU+PER+PRY+URY+VEN=hispano,GUY+SUR=guayanas,AGO+BDI+BEN+BFA+BWA+CAF+CIV+CMR+COD+COG+COM+CPV+DJI+DZA+EGY+ERI+ETH+GAB+GHA+GIN+GMB+GNB+GNQ+KEN+LBR+LBY+LSO+MAR+MDG+MLI+MOZ+MRT+MWI+NAM+NER+NGA+RWA+SAH+SDN+SDS+SEN+SLE+SOL+SOM+STP+SWZ+TCD+TGO+TUN+TZA+UGA+ZAF+ZMB+ZWE=africa"
+  ]
+ ],
+ "partir": {
+  "ohd-tord-atl": {
+   "brasil": {
+    "brasil_pt": {
+     "norte_de": [
+      [
+       -46.5,
+       -40
+      ],
+      [
+       -20,
+       -40
+      ]
+     ]
+    },
+    "brasil_es": {
+     "resto": true
+    }
+   }
+  }
+ },
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "epica--call-to-adventure.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-tord-atl",
+    "en": 0,
+    "cam": {
+     "lon": -40,
+     "lat": -8,
+     "grados": 150
+    },
+    "hasta": {
+     "lon": -40,
+     "lat": -7.5,
+     "grados": 142
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "hispano",
+      "color": "amarillo"
+     },
+     {
+      "en": 0,
+      "id": "brasil_es",
+      "color": "amarillo",
+      "cara": "malo",
+      "cara_en": 0.2,
+      "cara_lugar": [
+       -53,
+       -8
+      ]
+     },
+     {
+      "en": 0,
+      "id": "guayanas",
+      "color": "amarillo"
+     },
+     {
+      "en": 0,
+      "id": "brasil_pt",
+      "color": "verde",
+      "cara": "malo",
+      "cara_en": 0.5,
+      "cara_lugar": [
+       -40,
+       -9
+      ]
+     },
+     {
+      "en": 0,
+      "id": "africa",
+      "color": "verde"
+     }
+    ],
+    "flechas": [
+     {
+      "de": [
+       -46.5,
+       52
+      ],
+      "a": [
+       -46.5,
+       -38
+      ],
+      "color": "rojo",
+      "puntos": true,
+      "curva": 0,
+      "en": 0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0.7,
+      "texto": "SPAIN",
+      "x": 760,
+      "y": 860,
+      "tam": 56
+     },
+     {
+      "en": 1.0,
+      "texto": "PORTUGAL",
+      "x": 1080,
+      "y": 860,
+      "tam": 56
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1494",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "spain",
+      "traje": "noble",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#b8352a",
+       "ribete": "#e8b74a",
+       "pelo": "#2a1d14",
+       "barba": "#2a1d14",
+       "sombrero": "boina",
+       "sombreroColor": "#26201c"
+      },
+      "acciones": [
+       {
+        "en": "Spain",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "middle",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "portugal",
+      "traje": "noble",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#2f7a3a",
+       "ribete": "#e8b74a",
+       "pelo": "#6b4425",
+       "sombrero": "boina",
+       "sombreroColor": "#7a1f2b"
+      },
+      "acciones": [
+       {
+        "en": "Portugal",
+        "hace": "asiente"
+       },
+       {
+        "en": "Atlantic",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "drew",
+      "cosa": "mapa_abierto",
+      "x": 960,
+      "y": 860,
+      "salta": -80
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Spain",
+      "a": "spain",
+      "texto": "I call dibs!",
+      "ancho": 220
+     },
+     {
+      "en": "middle",
+      "a": "portugal",
+      "texto": "Dibs on the rest!",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1494",
+      "texto": "1494",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-tord-atl",
+    "en": "Lands west",
+    "cam": {
+     "lon": -6,
+     "lat": 44.5,
+     "grados": 60
+    },
+    "hasta": {
+     "lon": -6.5,
+     "lat": 44,
+     "grados": 54
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "espana",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": "Spain",
+      "cara_lugar": [
+       -3.6,
+       40.0
+      ]
+     },
+     {
+      "en": 0,
+      "id": "portugal",
+      "color": "verde",
+      "cara": "feliz",
+      "cara_en": "Portugal",
+      "cara_lugar": [
+       -8.1,
+       39.7
+      ]
+     }
+    ],
+    "flechas": [
+     {
+      "en": "west",
+      "de": [
+       -5.5,
+       41.8
+      ],
+      "a": [
+       -14.5,
+       42.6
+      ],
+      "color": "amarillo",
+      "curva": 0.15
+     },
+     {
+      "en": "east",
+      "de": [
+       -8.0,
+       37.6
+      ],
+      "a": [
+       -3.5,
+       31.8
+      ],
+      "color": "verde",
+      "curva": -0.15
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "west",
+      "texto": "WEST",
+      "x": 800,
+      "y": 560,
+      "tam": 60
+     },
+     {
+      "en": "east",
+      "texto": "EAST",
+      "x": 1130,
+      "y": 940,
+      "tam": 60
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Portugal had",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "spain",
+      "traje": "noble",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#b8352a",
+       "ribete": "#e8b74a",
+       "pelo": "#2a1d14",
+       "barba": "#2a1d14",
+       "sombrero": "boina",
+       "sombreroColor": "#26201c"
+      },
+      "acciones": [
+       {
+        "en": "pushing",
+        "hace": "piensa"
+       },
+       {
+        "en": "west",
+        "hace": "encoge"
+       }
+      ]
+     },
+     {
+      "q": "portugal",
+      "traje": "noble",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#2f7a3a",
+       "ribete": "#e8b74a",
+       "pelo": "#6b4425",
+       "sombrero": "boina",
+       "sombreroColor": "#7a1f2b"
+      },
+      "acciones": [
+       {
+        "en": "insisted",
+        "hace": "enfada"
+       },
+       {
+        "en": "line",
+        "hace": "senala",
+        "lado": -1
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": 0,
+      "cosa": "mapa_abierto",
+      "x": 960,
+      "y": 860
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "insisted",
+      "a": "portugal",
+      "texto": "Move it. MORE.",
+      "ancho": 240
+     },
+     {
+      "en": "farther",
+      "a": "spain",
+      "texto": "Ugh. FINE.",
+      "ancho": 200
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-tord-atl",
+    "en": "In 1500",
+    "cam": {
+     "lon": -14,
+     "lat": 36,
+     "grados": 80
+    },
+    "hasta": {
+     "lon": -38,
+     "lat": -9,
+     "grados": 80
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "portugal",
+      "color": "verde",
+      "cara": "feliz",
+      "cara_en": 0.2,
+      "cara_lugar": [
+       -8.1,
+       39.7
+      ]
+     },
+     {
+      "en": 0,
+      "id": "espana",
+      "color": "amarillo"
+     },
+     {
+      "en": "landed",
+      "id": "brasil_es",
+      "color": "amarillo"
+     },
+     {
+      "en": "landed",
+      "id": "brasil_pt",
+      "color": "verde",
+      "modo": "crece",
+      "cara": "feliz",
+      "cara_en": "side",
+      "cara_lugar": [
+       -41.5,
+       -10
+      ]
+     }
+    ],
+    "flechas": [
+     {
+      "de": [
+       -46.5,
+       52
+      ],
+      "a": [
+       -46.5,
+       -38
+      ],
+      "color": "rojo",
+      "puntos": true,
+      "curva": 0,
+      "en": 0
+     }
+    ],
+    "barcos": [
+     {
+      "en": "In 1500",
+      "de": [
+       -9.6,
+       38.5
+      ],
+      "a": [
+       -38.6,
+       -16.0
+      ],
+      "d": 4.6,
+      "flota": 3,
+      "curva": 0.08,
+      "color": "verde"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1500",
+      "texto": "1500",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-tord-atl",
+    "en": "why Brazil",
+    "cam": {
+     "lon": -57,
+     "lat": -15,
+     "grados": 118
+    },
+    "hasta": {
+     "lon": -57,
+     "lat": -16,
+     "grados": 110
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "brasil",
+      "color": "verde",
+      "etiqueta": "PORTUGUESE",
+      "cara": "feliz",
+      "cara_en": "Brazil",
+      "cara_lugar": [
+       -49,
+       -9
+      ]
+     },
+     {
+      "en": "while",
+      "id": "hispano",
+      "color": "amarillo",
+      "etiqueta": "SPANISH",
+      "cara": "feliz",
+      "cara_en": "Spanish",
+      "cara_lugar": [
+       -63,
+       -14
+      ]
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "England",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "england",
+      "traje": "noble",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#c8c8c8",
+       "ribete": "#b8262b"
+      },
+      "lleva": "bandera_inglaterra",
+      "acciones": [
+       {
+        "en": "ignored",
+        "hace": "rie"
+       },
+       {
+        "en": "why",
+        "hace": "mira_camara"
+       }
+      ]
+     },
+     {
+      "q": "france",
+      "traje": "mosquetero",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "France",
+        "hace": "saluda"
+       },
+       {
+        "en": "because",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "simply",
+      "a": "england",
+      "texto": "What line?",
+      "ancho": 200
+     },
+     {
+      "en": "because",
+      "a": "france",
+      "texto": "Never heard of it.",
+      "ancho": 260
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.britannica.com/event/Treaty-of-Tordesillas",
+  "https://www.worldhistory.org/Treaty_of_Tordesillas/",
+  "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas",
+  "https://www.let.rug.nl/usa/documents/before-1600/the-treaty-of-tordesillas-june-7-1494.php",
+  "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/pacific/spice-islands/demarcation-lines.html",
+  "https://ebsco.com/research-starters/history/treaty-tordesillas",
+  "https://www.historytoday.com/archive/months-past/cabral-discovers-brazil",
+  "https://exploration.marinersmuseum.org/subject/pedro-alvares-cabral/",
+  "https://education.nationalgeographic.org/resource/treaty-tordesillas"
+ ],
+ "translation_es": "Dos países dividieron el mundo con una sola línea. En 1494, España y Portugal la trazaron por el medio del Atlántico. Las tierras al oeste quedaron para España, y las del este para Portugal. Portugal había insistido en correr la línea más al oeste. En 1500, una flota portuguesa que iba hacia la India llegó a Brasil, de su lado. Por eso Brasil habla portugués, mientras que la mayoría de sus vecinos habla español. Inglaterra y Francia simplemente la ignoraron, porque ¿por qué deberían… dos países dividir el mundo con una sola línea?",
+ "youtube": {
+  "title": "Spain and Portugal split the world with one line",
+  "description": "In 1494, the Treaty of Tordesillas split newly found lands between Spain and Portugal along a line in the Atlantic. Brazil fell on Portugal's side, which is why it speaks Portuguese.\n\nSources: Britannica, World History Encyclopedia, Wikipedia\nMusic: \"Call to Adventure\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n#history #shorts #brazil",
+  "tags": [
+   "history",
+   "treaty of tordesillas",
+   "spain",
+   "portugal",
+   "brazil",
+   "1494",
+   "age of exploration",
+   "maps",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}
