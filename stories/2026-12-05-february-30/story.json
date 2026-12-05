@@ -1,0 +1,613 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Sweden once had a February 30th.",
+  "In 1700, Sweden began switching to the new Gregorian calendar, the slow way.",
+  "It would skip every leap day for forty years.",
+  "But during a war, the next two leap years slipped through by mistake.",
+  "Now Sweden's calendar matched nobody's.",
+  "So Sweden scrapped the plan and went back to the old calendar.",
+  "To catch up, February 1712 got a thirtieth day.",
+  "In 1753, Sweden finally just skipped eleven days, and yes,"
+ ],
+ "hook": [
+  "FEBRUARY",
+  "*30TH"
+ ],
+ "comment": "Would you want a February 30th birthday?",
+ "badge_line": 5,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-feb30-eu",
+   "--zona",
+   "-16",
+   "73",
+   "52",
+   "43",
+   "--grados-min",
+   "19",
+   "--paises",
+   "SWE+FIN=suecia,DNK+NOR=dinamarca,DEU=alemania,POL=polonia"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "barroco--procession-of-the-king.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-feb30-eu",
+    "en": 0,
+    "cam": {
+     "lon": 16.5,
+     "lat": 61,
+     "grados": 46
+    },
+    "hasta": {
+     "lon": 16.5,
+     "lat": 60.5,
+     "grados": 42
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "suecia",
+      "color": "amarillo",
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       15.3,
+       60.8
+      ]
+     },
+     {
+      "en": 0,
+      "id": "dinamarca",
+      "color": "rojo"
+     }
+    ],
+    "pins": [
+     {
+      "lon": 18.07,
+      "lat": 59.33,
+      "nombre": "Stockholm",
+      "aro": true,
+      "en": 0.9
+     }
+    ],
+    "iconos": [
+     {
+      "en": "February",
+      "lon": 20.6,
+      "lat": 57.9,
+      "cosa": "libro",
+      "tam": 1.2
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1700",
+    "decorado": "sala_trono",
+    "actores": [
+     {
+      "q": "king",
+      "traje": "rey",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "began",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "the slow",
+        "hace": "asiente"
+       }
+      ]
+     },
+     {
+      "q": "noble",
+      "traje": "noble",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "libro",
+      "acciones": [
+       {
+        "en": "Gregorian",
+        "hace": "senala",
+        "lado": -1
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "the slow",
+      "a": "king",
+      "texto": "Easy does it.",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1700",
+      "texto": "1700",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-feb30-eu",
+    "en": "It would skip",
+    "cam": {
+     "lon": 16.5,
+     "lat": 60.8,
+     "grados": 44
+    },
+    "hasta": {
+     "lon": 17,
+     "lat": 60.5,
+     "grados": 40
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "suecia",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": "skip",
+      "cara_lugar": [
+       15.3,
+       60.8
+      ]
+     },
+     {
+      "en": 0,
+      "id": "dinamarca",
+      "color": "rojo"
+     }
+    ],
+    "pins": [
+     {
+      "lon": 18.07,
+      "lat": 59.33,
+      "nombre": "Stockholm",
+      "aro": true,
+      "en": 0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "leap",
+      "texto": "SKIP LEAP DAYS",
+      "x": 960,
+      "y": 790,
+      "tam": 60
+     },
+     {
+      "en": "forty",
+      "texto": "40 YEARS",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "But during",
+    "decorado": "campamento",
+    "actores": [
+     {
+      "q": "clerk",
+      "traje": "anciano",
+      "x": 840,
+      "mira": 1,
+      "lleva": "pluma",
+      "acciones": [
+       {
+        "en": "next",
+        "hace": "piensa"
+       },
+       {
+        "en": "mistake",
+        "hace": "encoge"
+       }
+      ]
+     },
+     {
+      "q": "soldier",
+      "traje": "mosquetero",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "fusil",
+      "acciones": [
+       {
+        "en": "war",
+        "hace": "ataca"
+       },
+       {
+        "en": "mistake",
+        "hace": "jarras"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "slipped",
+      "a": "clerk",
+      "texto": "Wait, what year is it?",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "next",
+      "texto": "1704",
+      "x": 830,
+      "y": 200,
+      "tam": 80
+     },
+     {
+      "en": "two",
+      "texto": "1708",
+      "x": 1090,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-feb30-eu",
+    "en": "Now",
+    "cam": {
+     "lon": 14.8,
+     "lat": 57.5,
+     "grados": 60
+    },
+    "hasta": {
+     "lon": 15,
+     "lat": 57,
+     "grados": 56
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "suecia",
+      "color": "amarillo",
+      "cara": "susto",
+      "cara_en": 0.1,
+      "cara_lugar": [
+       15,
+       59.5
+      ]
+     },
+     {
+      "en": 0,
+      "id": "dinamarca",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "calendar",
+      "cara_lugar": [
+       9.3,
+       56.2
+      ]
+     },
+     {
+      "en": 0,
+      "id": "alemania",
+      "color": "morado",
+      "cara": "feliz",
+      "cara_en": "matched",
+      "cara_lugar": [
+       11.5,
+       51.5
+      ]
+     },
+     {
+      "en": 0,
+      "id": "polonia",
+      "color": "verde",
+      "cara": "feliz",
+      "cara_en": 1.55,
+      "cara_lugar": [
+       19.3,
+       52.3
+      ]
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So Sweden scrapped",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "king",
+      "traje": "rey",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "scrapped",
+        "hace": "enfada"
+       },
+       {
+        "en": "back",
+        "hace": "senala",
+        "lado": -1
+       }
+      ]
+     },
+     {
+      "q": "noble",
+      "traje": "noble",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "scrapped",
+        "hace": "susto"
+       },
+       {
+        "en": "old",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "plan",
+      "cosa": "pergamino",
+      "x": 960,
+      "y": 990,
+      "salta": -90,
+      "escala": 0.4
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "plan",
+      "a": "king",
+      "texto": "Forget it. Undo!",
+      "ancho": 240
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-feb30-eu",
+    "en": "To catch up",
+    "cam": {
+     "lon": 16.5,
+     "lat": 60.8,
+     "grados": 44
+    },
+    "hasta": {
+     "lon": 16.5,
+     "lat": 60.3,
+     "grados": 36
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "suecia",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": "catch",
+      "cara_lugar": [
+       15.3,
+       60.8
+      ]
+     },
+     {
+      "en": 0,
+      "id": "dinamarca",
+      "color": "rojo"
+     }
+    ],
+    "pins": [
+     {
+      "lon": 18.07,
+      "lat": 59.33,
+      "nombre": "Stockholm",
+      "aro": true,
+      "en": 0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1712",
+      "texto": "1712",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     },
+     {
+      "en": "thirtieth",
+      "texto": "FEB 30",
+      "x": 960,
+      "y": 790,
+      "tam": 130
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1753",
+    "decorado": "ciudad",
+    "actores": [
+     {
+      "q": "woman",
+      "traje": "campesina",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "skipped",
+        "hace": "susto"
+       },
+       {
+        "en": "days",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "man",
+      "traje": "campesino",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "finally",
+        "hace": "celebra"
+       },
+       {
+        "en": "days",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "eleven",
+      "a": "woman",
+      "texto": "Where'd my birthday go?",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1753",
+      "tipo": "titular",
+      "texto": "1753",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     },
+     {
+      "en": "eleven",
+      "tipo": "titular",
+      "texto": "11 DAYS",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-feb30-eu",
+    "en": "and yes",
+    "cam": {
+     "lon": 16.5,
+     "lat": 61,
+     "grados": 46
+    },
+    "hasta": {
+     "lon": 16.5,
+     "lat": 60.5,
+     "grados": 42
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "suecia",
+      "color": "amarillo",
+      "cara": "susto",
+      "cara_en": 0,
+      "cara_lugar": [
+       15.3,
+       60.8
+      ]
+     },
+     {
+      "en": 0,
+      "id": "dinamarca",
+      "color": "rojo"
+     }
+    ],
+    "pins": [
+     {
+      "lon": 18.07,
+      "lat": 59.33,
+      "nombre": "Stockholm",
+      "aro": true,
+      "en": 0
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": 20.6,
+      "lat": 57.9,
+      "cosa": "libro",
+      "tam": 1.2
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Swedish_calendar",
+  "https://www.timeanddate.com/date/february-30.html",
+  "https://webspace.science.uu.nl/~gent0113/easter/easter_text3c.htm",
+  "https://www.webexhibits.org/calendars/year-countries.html",
+  "https://www.snopes.com/fact-check/feb-30-real-date/"
+ ],
+ "translation_es": "Suecia tuvo una vez un 30 de febrero. En 1700, Suecia empez\u00f3 a pasarse al nuevo calendario gregoriano, a la lenta. Iba a saltearse todos los d\u00edas bisiestos durante cuarenta a\u00f1os. Pero en medio de una guerra, los dos a\u00f1os bisiestos siguientes se colaron por error. Ahora el calendario de Suecia no coincid\u00eda con el de nadie. As\u00ed que Suecia abandon\u00f3 el plan y volvi\u00f3 al calendario viejo. Para ponerse al d\u00eda, febrero de 1712 tuvo un d\u00eda treinta. En 1753, Suecia por fin se salte\u00f3 once d\u00edas de golpe, y s\u00ed, \u2026 Suecia tuvo una vez un 30 de febrero.",
+ "youtube": {
+  "title": "Sweden once had a February 30th",
+  "description": "Sweden tried to switch to the Gregorian calendar slowly by skipping leap days, but two leap years slipped through by mistake. To get back in step, February 1712 had 30 days.\n\nSources: Wikipedia, timeanddate.com, WebExhibits\nMusic: \"Procession of the King\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n#history #shorts #calendar",
+  "tags": [
+   "history",
+   "february 30",
+   "sweden",
+   "calendar",
+   "gregorian calendar",
+   "leap year",
+   "1712",
+   "swedish history",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}

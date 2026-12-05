@@ -1,0 +1,811 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Missouri and Iowa nearly went to war over honey.",
+  "Both claimed the same strip of border land.",
+  "A Missouri sheriff came to collect taxes there, and Iowa arrested him.",
+  "A Missourian cut down three bee trees, and Iowa fined him a dollar fifty.",
+  "Both governors called out their militias.",
+  "Iowa's governor had done this before, as Ohio's governor in the Toledo War.",
+  "Nobody fired a shot, and the Supreme Court later sided with Iowa.",
+  "That's how, in 1839,"
+ ],
+ "hook": [
+  "A WAR OVER",
+  "*HONEY"
+ ],
+ "comment": "Team Missouri or Team Iowa?",
+ "badge_line": 5,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-honey-wide",
+   "--zona",
+   "-110",
+   "50",
+   "-68",
+   "31",
+   "--grados-min",
+   "10.5",
+   "--regiones",
+   "USA:Iowa=iowa,Missouri=missouri,Ohio=ohio,Michigan=michigan"
+  ],
+  [
+   "--nombre",
+   "ohd-honey-strip",
+   "--zona",
+   "-99",
+   "44",
+   "-86",
+   "37.5",
+   "--grados-min",
+   "4.5",
+   "--regiones",
+   "USA:Iowa=iowa,Missouri=missouri"
+  ]
+ ],
+ "partir": {
+  "ohd-honey-wide": {
+   "iowa": {
+    "franja": {
+     "sur_de": [
+      [
+       -97.5,
+       40.74
+      ],
+      [
+       -89.0,
+       40.74
+      ]
+     ]
+    },
+    "iowa_n": {
+     "resto": true
+    }
+   }
+  },
+  "ohd-honey-strip": {
+   "iowa": {
+    "franja": {
+     "sur_de": [
+      [
+       -97.5,
+       40.74
+      ],
+      [
+       -89.0,
+       40.74
+      ]
+     ]
+    },
+    "iowa_n": {
+     "resto": true
+    }
+   }
+  }
+ },
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--mischief-maker.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-honey-wide",
+    "en": 0,
+    "cam": {
+     "lon": -92.9,
+     "lat": 41.5,
+     "grados": 28
+    },
+    "hasta": {
+     "lon": -92.9,
+     "lat": 41.3,
+     "grados": 25
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "iowa",
+      "color": "azul",
+      "cara": "enfado",
+      "cara_en": 0.25,
+      "cara_lugar": [
+       -93.4,
+       42.3
+      ]
+     },
+     {
+      "en": 0,
+      "id": "missouri",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": 0.6,
+      "cara_lugar": [
+       -92.4,
+       38.4
+      ]
+     },
+     {
+      "en": 0,
+      "id": "franja",
+      "color": "amarillo"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "honey",
+      "lon": -92.6,
+      "lat": 40.7,
+      "cosa": "cuenco",
+      "tam": 1.3
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-honey-strip",
+    "en": "Both claimed",
+    "cam": {
+     "lon": -92.8,
+     "lat": 40.95,
+     "grados": 10
+    },
+    "hasta": {
+     "lon": -92.6,
+     "lat": 40.85,
+     "grados": 8.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "iowa_n",
+      "color": "azul",
+      "cara": "enfado",
+      "cara_en": 0,
+      "cara_lugar": [
+       -92.9,
+       41.4
+      ]
+     },
+     {
+      "en": 0,
+      "id": "missouri",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": 0,
+      "cara_lugar": [
+       -92.6,
+       39.95
+      ]
+     },
+     {
+      "en": "strip",
+      "id": "franja",
+      "color": "amarillo",
+      "modo": "dibuja"
+     }
+    ],
+    "flechas": [
+     {
+      "en": "Both",
+      "de": [
+       -93.5,
+       41.25
+      ],
+      "a": [
+       -93.15,
+       40.75
+      ],
+      "color": "azul"
+     },
+     {
+      "en": "claimed",
+      "de": [
+       -92.0,
+       40.15
+      ],
+      "a": [
+       -92.3,
+       40.62
+      ],
+      "color": "rojo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "border",
+      "texto": "DISPUTED",
+      "x": 960,
+      "y": 650,
+      "tam": 60
+     }
+    ],
+    "foco": {
+     "en": "strip",
+     "capa": "franja"
+    }
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "A Missouri sheriff",
+    "decorado": "rio",
+    "actores": [
+     {
+      "q": "sheriff",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "lleva": "pergamino",
+      "colores": {
+       "color": "#a8322d"
+      },
+      "acciones": [
+       {
+        "en": "collect",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "arrested",
+        "hace": "susto"
+       },
+       {
+        "en": "him",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "iowan",
+      "traje": "colono",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "fusil",
+      "colores": {
+       "color": "#2f5d8a"
+      },
+      "acciones": [
+       {
+        "en": "taxes",
+        "hace": "niega"
+       },
+       {
+        "en": "arrested",
+        "hace": "enfada"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "arrested",
+      "cosa": "cadenas",
+      "x": 840,
+      "y": 960,
+      "salta": -90,
+      "escala": 0.5
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "taxes",
+      "a": "iowan",
+      "texto": "Not on MY land!",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "sheriff",
+      "texto": "SHERIFF",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "A Missourian",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "cutter",
+      "traje": "campesino",
+      "x": 650,
+      "mira": -1,
+      "lleva": "pico",
+      "acciones": [
+       {
+        "en": "cut",
+        "hace": "ataca"
+       },
+       {
+        "en": "trees",
+        "hace": "celebra"
+       },
+       {
+        "en": "and Iowa",
+        "hace": "mira_camara"
+       },
+       {
+        "en": "fined",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "judge",
+      "traje": "politico",
+      "x": 890,
+      "mira": -1,
+      "lleva": "balanza",
+      "acciones": [
+       {
+        "en": "bee",
+        "hace": "entra",
+        "desde": 1350
+       },
+       {
+        "en": "fined",
+        "hace": "senala",
+        "lado": -1
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "bee",
+      "cosa": "cuenco",
+      "x": 560,
+      "y": 985,
+      "salta": -90,
+      "escala": 0.8
+     },
+     {
+      "en": "dollar",
+      "cosa": "moneda",
+      "x": 770,
+      "y": 990,
+      "salta": -90,
+      "escala": 0.45
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "three",
+      "a": "cutter",
+      "texto": "Free honey!",
+      "ancho": 230
+     },
+     {
+      "en": "dollar",
+      "a": "judge",
+      "texto": "Pay up, honey thief.",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "dollar",
+      "texto": "$1.50 FINE",
+      "x": 770,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-honey-wide",
+    "en": "Both governors",
+    "cam": {
+     "lon": -92.9,
+     "lat": 41.2,
+     "grados": 26
+    },
+    "hasta": {
+     "lon": -92.9,
+     "lat": 41.0,
+     "grados": 23
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "iowa",
+      "color": "azul",
+      "cara": "enfado",
+      "cara_en": "governors",
+      "cara_lugar": [
+       -93.4,
+       42.3
+      ]
+     },
+     {
+      "en": 0,
+      "id": "missouri",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": "called",
+      "cara_lugar": [
+       -92.4,
+       38.4
+      ]
+     },
+     {
+      "en": 0,
+      "id": "franja",
+      "color": "amarillo"
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "called",
+      "de": [
+       -92.1,
+       38.7
+      ],
+      "a": [
+       -92.3,
+       40.3
+      ],
+      "d": 1.6,
+      "color": "rojo"
+     },
+     {
+      "en": "militias",
+      "de": [
+       -93.7,
+       42.3
+      ],
+      "a": [
+       -93.3,
+       41.0
+      ],
+      "d": 1.3,
+      "color": "azul"
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": 16.95,
+    "decorado": "campamento",
+    "actores": [
+     {
+      "q": "gov",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "governor",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "before",
+        "hace": "piensa"
+       }
+      ]
+     },
+     {
+      "q": "aide",
+      "traje": "general",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "done",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "done",
+      "a": "aide",
+      "texto": "Not again, sir...",
+      "ancho": 240
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-honey-wide",
+    "en": 19.0,
+    "cam": {
+     "lon": -84.0,
+     "lat": 41.5,
+     "grados": 22
+    },
+    "hasta": {
+     "lon": -83.8,
+     "lat": 41.4,
+     "grados": 19
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "ohio",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": 0.15,
+      "cara_lugar": [
+       -82.8,
+       40.3
+      ]
+     },
+     {
+      "en": 0,
+      "id": "michigan",
+      "color": "verde",
+      "cara": "enfado",
+      "cara_en": "Toledo",
+      "cara_lugar": [
+       -84.6,
+       42.6
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "the Toledo",
+      "lon": -83.555,
+      "lat": 41.654,
+      "nombre": "Toledo",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "War",
+      "texto": "TOLEDO WAR",
+      "x": 960,
+      "y": 830,
+      "tam": 70
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Nobody fired",
+    "decorado": "rio",
+    "actores": [
+     {
+      "q": "mo",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "lleva": "fusil",
+      "colores": {
+       "color": "#a8322d"
+      },
+      "acciones": [
+       {
+        "en": "Nobody",
+        "hace": "asiente"
+       }
+      ]
+     },
+     {
+      "q": "ia",
+      "traje": "colono",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "fusil",
+      "colores": {
+       "color": "#2f5d8a"
+      },
+      "acciones": [
+       {
+        "en": "shot",
+        "hace": "niega"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Nobody",
+      "a": "mo",
+      "texto": "You first.",
+      "ancho": 200
+     },
+     {
+      "en": "shot",
+      "a": "ia",
+      "texto": "No, YOU first.",
+      "ancho": 220
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-honey-strip",
+    "en": "Supreme Court",
+    "cam": {
+     "lon": -92.8,
+     "lat": 40.95,
+     "grados": 10
+    },
+    "hasta": {
+     "lon": -92.7,
+     "lat": 40.9,
+     "grados": 9
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "iowa_n",
+      "color": "azul",
+      "cara": "feliz",
+      "cara_en": "sided",
+      "cara_lugar": [
+       -92.9,
+       41.4
+      ]
+     },
+     {
+      "en": 0,
+      "id": "missouri",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": 0.1,
+      "cara_lugar": [
+       -92.6,
+       39.95
+      ]
+     },
+     {
+      "en": 0,
+      "id": "franja",
+      "color": "amarillo"
+     },
+     {
+      "en": "sided",
+      "id": "franja",
+      "color": "azul",
+      "modo": "crece"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "Court",
+      "lon": -92.25,
+      "lat": 40.68,
+      "cosa": "balanza",
+      "tam": 1.1
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Supreme",
+      "texto": "SUPREME COURT",
+      "x": 960,
+      "y": 200,
+      "tam": 70
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "encuadre": false,
+    "guia": false,
+    "mapa": "ohd-honey-wide",
+    "en": 25.4,
+    "cam": {
+     "lon": -92.9,
+     "lat": 41.5,
+     "grados": 28
+    },
+    "hasta": {
+     "lon": -92.9,
+     "lat": 41.3,
+     "grados": 25
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "iowa",
+      "color": "azul",
+      "cara": "enfado",
+      "cara_en": 0,
+      "cara_lugar": [
+       -93.4,
+       42.3
+      ]
+     },
+     {
+      "en": 0,
+      "id": "missouri",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": 0,
+      "cara_lugar": [
+       -92.4,
+       38.4
+      ]
+     },
+     {
+      "en": 0,
+      "id": "franja",
+      "color": "amarillo"
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -92.6,
+      "lat": 40.7,
+      "cosa": "cuenco",
+      "tam": 1.3
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1839",
+      "texto": "1839",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Honey_War",
+  "https://www.nps.gov/places/the-honey-war.htm",
+  "https://mdc.mo.gov/magazines/conservationist/1997-01/war-was-never-so-sweet",
+  "https://www.sos.mo.gov/archives/soldiers/abstract",
+  "https://www.iowapbs.org/node/2615",
+  "https://en.wikipedia.org/wiki/Robert_Lucas_(governor)",
+  "https://www.nga.org/governor/robert-lucas"
+ ],
+ "translation_es": "Missouri e Iowa casi se van a la guerra por la miel. Los dos reclamaban la misma franja de tierra en la frontera. Un sheriff de Missouri fue a cobrar impuestos ah\u00ed, e Iowa lo arrest\u00f3. Un hombre de Missouri tal\u00f3 tres \u00e1rboles con colmenas, e Iowa le puso una multa de un d\u00f3lar con cincuenta. Los dos gobernadores llamaron a sus milicias. El gobernador de Iowa ya hab\u00eda hecho esto antes, como gobernador de Ohio en la Guerra de Toledo. Nadie dispar\u00f3 un tiro, y despu\u00e9s la Corte Suprema le dio la raz\u00f3n a Iowa. As\u00ed fue como, en 1839, \u2026 Missouri e Iowa casi se van a la guerra por la miel.",
+ "youtube": {
+  "title": "Missouri and Iowa almost went to war over honey",
+  "description": "In 1839, Missouri and Iowa Territory both claimed the same border strip. A sheriff was arrested, three bee trees were cut down, and both sides called out militias, but no shots were fired.\n\nSources: Wikipedia, National Park Service, Missouri State Archives\nMusic: \"Mischief Maker\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n#history #shorts #missouri",
+  "tags": [
+   "history",
+   "honey war",
+   "missouri",
+   "iowa",
+   "1839",
+   "border dispute",
+   "robert lucas",
+   "toledo war",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}
