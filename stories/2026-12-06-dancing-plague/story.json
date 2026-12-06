@@ -1,0 +1,484 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "lines": [
+  "In 1518, a city caught a dancing plague.",
+  "In Strasbourg, a woman started dancing in the street and kept going for days.",
+  "Within a week, more than 30 people had joined her.",
+  "Doctors blamed hot blood.",
+  "Their cure? More dancing.",
+  "The city cleared halls, built a stage, and paid musicians to keep them moving.",
+  "By late summer, as many as 400 people had caught it.",
+  "Historians still argue over why..."
+ ],
+ "hook": [
+  "DANCING",
+  "*PLAGUE"
+ ],
+ "comment": "What do you think really caused it?",
+ "badge_line": 5,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-alsace",
+   "--zona",
+   "-5",
+   "55",
+   "20",
+   "41",
+   "--grados-min",
+   "5.5",
+   "--regiones",
+   "FRA:Bas-Rhin+Haute-Rhin=alsacia"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "medieval--village-consort.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-alsace",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": 7.6,
+     "lat": 48.3,
+     "grados": 14.5
+    },
+    "hasta": {
+     "lon": 7.6,
+     "lat": 48.35,
+     "grados": 11.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "alsacia",
+      "color": "naranja",
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       7.35,
+       47.95
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": 7.752,
+      "lat": 48.573,
+      "nombre": "Strasbourg",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1518",
+      "texto": "1518",
+      "x": 960,
+      "y": 860,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In Strasbourg",
+    "decorado": "ciudad",
+    "actores": [
+     {
+      "q": "dancer",
+      "traje": "campesina",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "Strasbourg",
+        "hace": "celebra"
+       },
+       {
+        "en": "woman",
+        "hace": "celebra"
+       },
+       {
+        "en": "dancing",
+        "hace": "celebra"
+       },
+       {
+        "en": "street",
+        "hace": "celebra"
+       },
+       {
+        "en": "going",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "look",
+      "traje": "campesino",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "dancing",
+        "hace": "susto"
+       },
+       {
+        "en": "days",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "street",
+      "a": "look",
+      "texto": "Uh... ma'am?",
+      "ancho": 200
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "STRASBOURG",
+      "x": 960,
+      "y": 200,
+      "tam": 70
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Within a week",
+    "decorado": "ciudad",
+    "multitud": {
+     "n": 14,
+     "x0": 620,
+     "x1": 1300,
+     "agita": true
+    },
+    "actores": [
+     {
+      "q": "d1",
+      "traje": "campesino",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "Within",
+        "hace": "celebra"
+       },
+       {
+        "en": "more",
+        "hace": "celebra"
+       },
+       {
+        "en": "people",
+        "hace": "celebra"
+       },
+       {
+        "en": "her",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "d2",
+      "traje": "campesina",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "week",
+        "hace": "celebra"
+       },
+       {
+        "en": "30",
+        "hace": "celebra"
+       },
+       {
+        "en": "joined",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "30",
+      "texto": "30+",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Doctors blamed",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "doc",
+      "traje": "noble",
+      "x": 960,
+      "mira": 0.3,
+      "lleva": "libro",
+      "colores": {
+       "color": "#2b2b33"
+      },
+      "acciones": [
+       {
+        "en": "Doctors",
+        "hace": "piensa"
+       },
+       {
+        "en": "blood",
+        "hace": "senala"
+       },
+       {
+        "en": "More",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "blood",
+      "a": "doc",
+      "texto": "Spicy blood. Classic.",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "More",
+      "texto": "MORE DANCING!",
+      "x": 960,
+      "y": 200,
+      "tam": 66
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "The city cleared",
+    "decorado": "interior",
+    "multitud": {
+     "n": 16,
+     "x0": 600,
+     "x1": 1320,
+     "agita": true
+    },
+    "actores": [
+     {
+      "q": "dancer",
+      "traje": "campesina",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "cleared",
+        "hace": "celebra"
+       },
+       {
+        "en": "stage",
+        "hace": "celebra"
+       },
+       {
+        "en": "musicians",
+        "hace": "celebra"
+       },
+       {
+        "en": "moving",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "council",
+      "traje": "noble",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "halls",
+        "hace": "senala",
+        "lado": -1
+       },
+       {
+        "en": "paid",
+        "hace": "orgulloso"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "paid",
+      "cosa": "moneda",
+      "x": 990,
+      "y": 960,
+      "salta": -90,
+      "escala": 0.45
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "keep",
+      "a": "council",
+      "texto": "Dance it OUT!",
+      "ancho": 220
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-alsace",
+    "encuadre": false,
+    "guia": false,
+    "en": "By late summer",
+    "cam": {
+     "lon": 7.6,
+     "lat": 48.35,
+     "grados": 11.5
+    },
+    "hasta": {
+     "lon": 7.6,
+     "lat": 48.3,
+     "grados": 14
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "alsacia",
+      "color": "naranja",
+      "cara": "susto",
+      "cara_en": "400",
+      "cara_lugar": [
+       7.35,
+       47.95
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": 7.752,
+      "lat": 48.573,
+      "nombre": "Strasbourg",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "400",
+      "texto": "UP TO 400",
+      "x": 960,
+      "y": 860,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Historians still",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "h1",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "Historians",
+        "hace": "piensa"
+       },
+       {
+        "en": "argue",
+        "hace": "senala"
+       }
+      ]
+     },
+     {
+      "q": "h2",
+      "traje": "civil_mujer",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "still",
+        "hace": "niega"
+       },
+       {
+        "en": "why",
+        "hace": "senala",
+        "lado": -1
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Historians",
+      "a": "h1",
+      "texto": "Mass panic!",
+      "ancho": 200
+     },
+     {
+      "en": "argue",
+      "a": "h2",
+      "texto": "Moldy bread!",
+      "ancho": 210
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.history.com/articles/what-was-the-dancing-plague-of-1518",
+  "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+  "https://www.medievalists.net/2012/02/12/in-a-spin-the-mysterious-dancing-epidemic-of-1518/",
+  "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania"
+ ],
+ "translation_es": "En 1518, una ciudad se contagió de una plaga de baile. En Estrasburgo, una mujer empezó a bailar en la calle y siguió así durante días. En una semana, más de 30 personas se le habían sumado. Los médicos le echaron la culpa a la «sangre caliente». ¿Su cura? Más baile. La ciudad despejó salones, armó un escenario y les pagó a músicos para que siguieran moviéndose. Para fines del verano, hasta 400 personas se habían contagiado. Los historiadores todavía discuten por qué… en 1518, una ciudad se contagió de una plaga de baile.",
+ "youtube": {
+  "title": "In 1518, a city caught a dancing plague",
+  "description": "In July 1518, a woman in Strasbourg began dancing in the street and dozens soon joined her. Doctors blamed \"hot blood,\" so the city hired musicians to keep them dancing.\n\nSources: History.com, The Public Domain Review, National Geographic\nMusic: \"Village Consort\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n#history #shorts #dancingplague",
+  "tags": [
+   "history",
+   "dancing plague",
+   "1518",
+   "strasbourg",
+   "dancing mania",
+   "medieval history",
+   "mass hysteria",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}

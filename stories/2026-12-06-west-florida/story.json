@@ -1,0 +1,962 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "lines": [
+  "Part of Louisiana was once its own country.",
+  "In 1810, this corner belonged to Spanish West Florida.",
+  "American settlers there stormed the Spanish fort at Baton Rouge.",
+  "They declared the Republic of West Florida, and even wrote a constitution.",
+  "But President Madison claimed the land for the United States, and sent in troops.",
+  "The republic lasted just 74 days.",
+  "Its land is still called the Florida Parishes, a reminder that..."
+ ],
+ "hook": [
+  "A 74-DAY",
+  "*COUNTRY"
+ ],
+ "comment": "Would you have joined the Republic of West Florida?",
+ "badge_line": 4,
+ "sin_lagos": true,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-wfl",
+   "--zona",
+   "-102",
+   "37.5",
+   "-74",
+   "23",
+   "--grados-min",
+   "7.2",
+   "--regiones",
+   "USA:Louisiana=louisiana,Mississippi=mississippi,Alabama=alabama,Florida=florida"
+  ]
+ ],
+ "partir": {
+  "ohd-wfl": {
+   "louisiana": {
+    "parroquias": {
+     "dentro_de": [
+      [
+       -90.673,
+       30.198
+      ],
+      [
+       -90.699,
+       30.176
+      ],
+      [
+       -90.72,
+       30.19
+      ],
+      [
+       -90.749,
+       30.241
+      ],
+      [
+       -90.767,
+       30.239
+      ],
+      [
+       -90.787,
+       30.257
+      ],
+      [
+       -90.785,
+       30.274
+      ],
+      [
+       -90.81,
+       30.275
+      ],
+      [
+       -90.831,
+       30.319
+      ],
+      [
+       -90.871,
+       30.344
+      ],
+      [
+       -90.969,
+       30.346
+      ],
+      [
+       -91.007,
+       30.338
+      ],
+      [
+       -91.029,
+       30.316
+      ],
+      [
+       -91.132,
+       30.314
+      ],
+      [
+       -91.171,
+       30.352
+      ],
+      [
+       -91.241,
+       30.352
+      ],
+      [
+       -91.242,
+       30.371
+      ],
+      [
+       -91.204,
+       30.405
+      ],
+      [
+       -91.192,
+       30.445
+      ],
+      [
+       -91.193,
+       30.488
+      ],
+      [
+       -91.209,
+       30.518
+      ],
+      [
+       -91.282,
+       30.511
+      ],
+      [
+       -91.245,
+       30.569
+      ],
+      [
+       -91.267,
+       30.588
+      ],
+      [
+       -91.299,
+       30.648
+      ],
+      [
+       -91.335,
+       30.686
+      ],
+      [
+       -91.369,
+       30.752
+      ],
+      [
+       -91.384,
+       30.758
+      ],
+      [
+       -91.456,
+       30.738
+      ],
+      [
+       -91.495,
+       30.737
+      ],
+      [
+       -91.546,
+       30.743
+      ],
+      [
+       -91.582,
+       30.757
+      ],
+      [
+       -91.579,
+       30.785
+      ],
+      [
+       -91.526,
+       30.817
+      ],
+      [
+       -91.518,
+       30.837
+      ],
+      [
+       -91.521,
+       30.882
+      ],
+      [
+       -91.546,
+       30.915
+      ],
+      [
+       -91.614,
+       30.918
+      ],
+      [
+       -91.61,
+       30.901
+      ],
+      [
+       -91.579,
+       30.899
+      ],
+      [
+       -91.559,
+       30.872
+      ],
+      [
+       -91.556,
+       30.849
+      ],
+      [
+       -91.647,
+       30.845
+      ],
+      [
+       -91.667,
+       30.866
+      ],
+      [
+       -91.652,
+       30.948
+      ],
+      [
+       -91.657,
+       31.0
+      ],
+      [
+       -89.735,
+       31.0
+      ],
+      [
+       -89.739,
+       30.95
+      ],
+      [
+       -89.775,
+       30.878
+      ],
+      [
+       -89.791,
+       30.82
+      ],
+      [
+       -89.825,
+       30.777
+      ],
+      [
+       -89.818,
+       30.758
+      ],
+      [
+       -89.846,
+       30.682
+      ],
+      [
+       -89.813,
+       30.635
+      ],
+      [
+       -89.826,
+       30.614
+      ],
+      [
+       -89.799,
+       30.566
+      ],
+      [
+       -89.736,
+       30.531
+      ],
+      [
+       -89.722,
+       30.5
+      ],
+      [
+       -89.694,
+       30.483
+      ],
+      [
+       -89.678,
+       30.457
+      ],
+      [
+       -89.675,
+       30.415
+      ],
+      [
+       -89.635,
+       30.343
+      ],
+      [
+       -89.636,
+       30.302
+      ],
+      [
+       -89.588,
+       30.212
+      ],
+      [
+       -89.565,
+       30.189
+      ],
+      [
+       -89.557,
+       30.199
+      ],
+      [
+       -89.532,
+       30.2
+      ],
+      [
+       -89.526,
+       30.193
+      ],
+      [
+       -89.536,
+       30.18
+      ],
+      [
+       -89.596,
+       30.156
+      ],
+      [
+       -89.613,
+       30.169
+      ],
+      [
+       -89.586,
+       30.175
+      ],
+      [
+       -89.596,
+       30.187
+      ],
+      [
+       -89.643,
+       30.175
+      ],
+      [
+       -89.692,
+       30.181
+      ],
+      [
+       -89.708,
+       30.175
+      ],
+      [
+       -89.743,
+       30.189
+      ],
+      [
+       -89.751,
+       30.237
+      ],
+      [
+       -89.826,
+       30.232
+      ],
+      [
+       -89.884,
+       30.265
+      ],
+      [
+       -89.924,
+       30.258
+      ],
+      [
+       -89.969,
+       30.265
+      ],
+      [
+       -90.004,
+       30.323
+      ],
+      [
+       -90.059,
+       30.36
+      ],
+      [
+       -90.189,
+       30.391
+      ],
+      [
+       -90.222,
+       30.388
+      ],
+      [
+       -90.245,
+       30.374
+      ],
+      [
+       -90.315,
+       30.295
+      ],
+      [
+       -90.35,
+       30.297
+      ],
+      [
+       -90.374,
+       30.283
+      ],
+      [
+       -90.402,
+       30.285
+      ],
+      [
+       -90.498,
+       30.256
+      ],
+      [
+       -90.522,
+       30.22
+      ],
+      [
+       -90.559,
+       30.194
+      ],
+      [
+       -90.65,
+       30.232
+      ],
+      [
+       -90.679,
+       30.207
+      ]
+     ]
+    },
+    "orleans": {
+     "resto": true
+    }
+   },
+   "mississippi": {
+    "ms_sur": {
+     "sur_de": [
+      [
+       -92,
+       31.0
+      ],
+      [
+       -87.5,
+       31.0
+      ]
+     ]
+    },
+    "ms_norte": {
+     "resto": true
+    }
+   },
+   "alabama": {
+    "al_sur": {
+     "sur_de": [
+      [
+       -89,
+       31.0
+      ],
+      [
+       -84.5,
+       31.0
+      ]
+     ]
+    },
+    "al_norte": {
+     "resto": true
+    }
+   },
+   "florida": {
+    "fl_oeste": {
+     "dentro_de": [
+      [
+       -88.5,
+       31.5
+      ],
+      [
+       -84.86,
+       31.5
+      ],
+      [
+       -84.86,
+       30.7
+      ],
+      [
+       -84.98,
+       29.4
+      ],
+      [
+       -88.5,
+       29.4
+      ]
+     ]
+    },
+    "fl_resto": {
+     "resto": true
+    }
+   }
+  }
+ },
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "industrial--americana.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wfl",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -91.3,
+     "lat": 30.75,
+     "grados": 17
+    },
+    "hasta": {
+     "lon": -91.0,
+     "lat": 30.75,
+     "grados": 15
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "orleans",
+      "color": "azul"
+     },
+     {
+      "en": 0,
+      "id": "parroquias",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -90.56,
+       30.62
+      ]
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wfl",
+    "encuadre": false,
+    "guia": false,
+    "en": "In 1810",
+    "cam": {
+     "lon": -88.8,
+     "lat": 30.65,
+     "grados": 22
+    },
+    "hasta": {
+     "lon": -89.6,
+     "lat": 30.65,
+     "grados": 19
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "parroquias",
+      "color": "naranja"
+     },
+     {
+      "en": 0,
+      "id": "ms_sur",
+      "color": "naranja"
+     },
+     {
+      "en": 0,
+      "id": "al_sur",
+      "color": "naranja"
+     },
+     {
+      "en": 0,
+      "id": "fl_oeste",
+      "color": "naranja"
+     },
+     {
+      "en": "corner",
+      "id": "parroquias",
+      "color": "amarillo",
+      "modo": "crece"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1810",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     },
+     {
+      "en": "belonged",
+      "texto": "SPANISH",
+      "x": 960,
+      "y": 760,
+      "tam": 64
+     },
+     {
+      "en": "belonged",
+      "texto": "WEST FLORIDA",
+      "x": 960,
+      "y": 835,
+      "tam": 64
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "American settlers",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "rebel",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "lleva": "fusil",
+      "colores": {
+       "color": "#3d5a3a"
+      },
+      "acciones": [
+       {
+        "en": "stormed",
+        "hace": "ataca"
+       },
+       {
+        "en": "Rouge",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "spain",
+      "traje": "soldado_frances",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#efe9da"
+      },
+      "acciones": [
+       {
+        "en": "fort",
+        "hace": "susto"
+       },
+       {
+        "en": "Rouge",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "stormed",
+      "a": "rebel",
+      "texto": "Surprise!",
+      "ancho": 200
+     },
+     {
+      "en": "fort",
+      "a": "spain",
+      "texto": "¿¡Qué!?",
+      "ancho": 170
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "BATON ROUGE",
+      "x": 960,
+      "y": 200,
+      "tam": 70
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "They declared",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "leader",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "declared",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "constitution",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "fan",
+      "traje": "colono",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#3d5a3a"
+      },
+      "acciones": [
+       {
+        "en": "Republic",
+        "hace": "celebra"
+       },
+       {
+        "en": "wrote",
+        "hace": "asiente"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Florida",
+      "a": "fan",
+      "texto": "We're a COUNTRY!",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Republic",
+      "texto": "REPUBLIC OF",
+      "x": 960,
+      "y": 150,
+      "tam": 56
+     },
+     {
+      "en": "Republic",
+      "texto": "WEST FLORIDA",
+      "x": 960,
+      "y": 215,
+      "tam": 70
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wfl",
+    "encuadre": false,
+    "guia": false,
+    "en": "But President",
+    "cam": {
+     "lon": -90.7,
+     "lat": 30.45,
+     "grados": 14
+    },
+    "hasta": {
+     "lon": -90.9,
+     "lat": 30.55,
+     "grados": 13
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "orleans",
+      "color": "azul",
+      "cara": "malo",
+      "cara_en": "claimed",
+      "cara_lugar": [
+       -90.95,
+       29.9
+      ]
+     },
+     {
+      "en": 0,
+      "id": "parroquias",
+      "color": "amarillo",
+      "cara": "susto",
+      "cara_en": "troops",
+      "cara_lugar": [
+       -89.95,
+       30.72
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -91.187,
+      "lat": 30.451,
+      "nombre": "Baton Rouge",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "United",
+      "lon": -90.1,
+      "lat": 29.75,
+      "cosa": "bandera_eeuu",
+      "tam": 1
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "sent",
+      "de": [
+       -90.07,
+       29.95
+      ],
+      "a": [
+       -91.1,
+       30.42
+      ],
+      "d": 1.4,
+      "color": "azul"
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "The republic lasted",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "rebel",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#3d5a3a"
+      },
+      "acciones": [
+       {
+        "en": "lasted",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "usa",
+      "traje": "soldado_frances",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "bandera_eeuu",
+      "colores": {
+       "color": "#2d4f8a"
+      },
+      "acciones": [
+       {
+        "en": "republic",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "days",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "74",
+      "a": "rebel",
+      "texto": "Well, that was quick.",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "74",
+      "texto": "74 DAYS",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wfl",
+    "encuadre": false,
+    "guia": false,
+    "en": "Its land",
+    "cam": {
+     "lon": -91.0,
+     "lat": 30.75,
+     "grados": 15
+    },
+    "hasta": {
+     "lon": -91.3,
+     "lat": 30.75,
+     "grados": 17
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "orleans",
+      "color": "azul"
+     },
+     {
+      "en": 0,
+      "id": "parroquias",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": "Florida",
+      "cara_lugar": [
+       -90.56,
+       30.62
+      ]
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Florida",
+      "texto": "FLORIDA",
+      "x": 960,
+      "y": 760,
+      "tam": 72
+     },
+     {
+      "en": "Parishes",
+      "texto": "PARISHES",
+      "x": 960,
+      "y": 840,
+      "tam": 72
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Republic_of_West_Florida",
+  "https://64parishes.org/entry/west-florida-revolt-adaptation",
+  "https://www.southeastern.edu/acad_research/programs/csls/west_florida/",
+  "https://www.smithsonianmag.com/history/the-history-of-the-short-lived-independent-republic-of-florida-28056078/",
+  "https://presidency.ucsb.edu/node/204872"
+ ],
+ "translation_es": "Una parte de Luisiana fue alguna vez un país propio. En 1810, este rincón pertenecía a la Florida Occidental española. Colonos estadounidenses que vivían ahí tomaron por asalto el fuerte español de Baton Rouge. Declararon la República de Florida Occidental, y hasta escribieron una constitución. Pero el presidente Madison reclamó esas tierras para Estados Unidos y mandó tropas. La república duró apenas 74 días. Esa zona todavía se llama las Parroquias de Florida, un recordatorio de que… una parte de Luisiana fue alguna vez un país propio.",
+ "youtube": {
+  "title": "Part of Louisiana was its own country for 74 days",
+  "description": "In 1810, American settlers seized the Spanish fort at Baton Rouge and declared the Republic of West Florida. It lasted just 74 days before the United States took it over.\n\nSources: Wikipedia, 64 Parishes, Southeastern Louisiana University\nMusic: \"Americana\" by Kevin MacLeod (incompetech.com), CC BY 4.0\n#history #shorts #louisiana",
+  "tags": [
+   "history",
+   "republic of west florida",
+   "louisiana",
+   "baton rouge",
+   "florida parishes",
+   "1810",
+   "james madison",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}

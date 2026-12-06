@@ -17,7 +17,9 @@ translation_es) plus:
   "mapas": [[preparar_mapa.py options...], ...]       e.g. ["--nombre", "ohd-lagos", "--zona", "-93", "50", "-77", "37.5",
                                                        "--grados-min", "4.5", "--regiones", "USA:Ohio=ohio,Michigan=michigan"]
   "partir": {"<mapa>": {"<capa>": {"<nueva>": {"lat_min": 45.85}, "<otra>": {"resto": true}}}}
-            splits one territory into pieces by the latitude/longitude of each of its islands/parts
+            splits one territory into pieces by the latitude/longitude of each of its islands/parts;
+            a piece can also be {"norte_de"/"sur_de": [[lon, lat], ...]} (a west-to-east line) or
+            {"dentro_de": [[lon, lat], ...]} (a polygon, e.g. a group of counties)
   "plan": {"musica": [...], "planos": [...]}          the template's plan format (GUIA-HISTORIA-PROPIA.md), plus
             "corte" / "corte_hasta" per plano: the x (0-1920) the vertical window looks at (see short/Short.tsx).
   "cap_y", "badge_y", "hook_y": caption / LIKE·SUBSCRIBE badge / hook positions on the 1080x1920 frame.
@@ -180,9 +182,13 @@ class Animado:
             for k, r in nuevas.items():
                 if r.get("resto"):
                     resto = k; continue
-                linea = [px(lon, lat) for lon, lat in (r.get("norte_de") or r.get("sur_de"))]
-                lejos = -1e7 if "norte_de" in r else 1e7
-                zona = Polygon(linea + [(linea[-1][0], lejos), (linea[0][0], lejos)]).buffer(0)
+                if r.get("dentro_de"):
+                    # the part of the territory inside a polygon [[lon, lat], ...] (e.g. a group of counties)
+                    zona = Polygon([px(lon, lat) for lon, lat in r["dentro_de"]]).buffer(0)
+                else:
+                    linea = [px(lon, lat) for lon, lat in (r.get("norte_de") or r.get("sur_de"))]
+                    lejos = -1e7 if "norte_de" in r else 1e7
+                    zona = Polygon(linea + [(linea[-1][0], lejos), (linea[0][0], lejos)]).buffer(0)
                 g = todo.intersection(zona)
                 usado = g if usado is None else usado.union(g)
                 self._guardar(m, src, k, g, a_path)
