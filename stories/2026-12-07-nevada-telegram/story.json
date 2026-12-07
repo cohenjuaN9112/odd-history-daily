@@ -1,0 +1,624 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "lines": [
+  "Nevada became a state by telegram.",
+  "In October 1864, Washington still didn't have Nevada's new constitution.",
+  "Copies sent by mail and sea hadn't arrived, and the election was two weeks away.",
+  "So the governor had all 16,543 words sent by wire.",
+  "It hopped through Salt Lake City, Chicago and Philadelphia.",
+  "It cost over $4,300 and held up war messages for five hours.",
+  "Two days later, Lincoln had all 175 pages.",
+  "On October 31st, eight days before the election,"
+ ],
+ "hook": [
+  "WIRED INTO",
+  "*THE UNION"
+ ],
+ "comment": "What's the longest text you've ever sent?",
+ "badge_line": 4,
+ "sin_lagos": true,
+ "sources": [
+  "https://nsla.nv.gov/blog/History-of-the-Nevada-Constitution",
+  "https://www.archives.gov/press/press-releases/2009/nr09-127.html",
+  "https://thereader.mitpress.mit.edu/?p=2829",
+  "https://en.wikipedia.org/wiki/Constitution_of_Nevada"
+ ],
+ "translation_es": "Nevada se convirtió en estado por telegrama. En octubre de 1864, Washington todavía no tenía la nueva constitución de Nevada. Las copias enviadas por correo y por mar no habían llegado, y faltaban dos semanas para la elección. Así que el gobernador hizo mandar las 16.543 palabras por cable. El mensaje saltó por Salt Lake City, Chicago y Filadelfia. Costó más de 4.300 dólares y frenó los mensajes de guerra durante cinco horas. Dos días después, Lincoln tenía las 175 páginas. El 31 de octubre, ocho días antes de la elección… Nevada se convirtió en estado por telegrama.",
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-nv-west",
+   "--zona",
+   "-140",
+   "50",
+   "-96",
+   "25",
+   "--grados-min",
+   "11.5",
+   "--regiones",
+   "USA:Nevada=nevada,California=california,Utah=utah"
+  ],
+  [
+   "--nombre",
+   "ohd-nv-usa",
+   "--zona",
+   "-134",
+   "56",
+   "-60",
+   "18",
+   "--grados-min",
+   "16",
+   "--regiones",
+   "USA:Nevada=nevada"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "curiosidad--investigations.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-nv-west",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -117.3,
+     "lat": 40.0,
+     "grados": 26
+    },
+    "hasta": {
+     "lon": -117.2,
+     "lat": 39.9,
+     "grados": 24.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "nevada",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -116.6,
+       38.7
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "state",
+      "lon": -119.767,
+      "lat": 39.164,
+      "nombre": "Carson City",
+      "aro": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "telegram",
+      "de": [
+       -119.5,
+       39.3
+      ],
+      "a": [
+       -113.2,
+       40.6
+      ],
+      "curva": 0.15,
+      "color": "rojo"
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In October",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "jefe",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "Washington",
+        "hace": "piensa"
+       },
+       {
+        "en": "constitution",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "clerk",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "still",
+        "hace": "niega"
+       },
+       {
+        "en": "constitution",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Washington",
+      "a": "jefe",
+      "texto": "Anything from Nevada?",
+      "ancho": 280
+     },
+     {
+      "en": "new",
+      "a": "clerk",
+      "texto": "Nope. Nothing.",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "OCTOBER 1864",
+      "x": 960,
+      "y": 200,
+      "tam": 70
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-nv-west",
+    "encuadre": false,
+    "guia": false,
+    "en": "Copies sent",
+    "cam": {
+     "lon": -118.6,
+     "lat": 38.6,
+     "grados": 36
+    },
+    "hasta": {
+     "lon": -118.2,
+     "lat": 38.7,
+     "grados": 33
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "nevada",
+      "color": "amarillo",
+      "cara": "susto",
+      "cara_en": "election",
+      "cara_lugar": [
+       -116.6,
+       38.7
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": "mail",
+      "lon": -114.9,
+      "lat": 40.4,
+      "cosa": "caballo",
+      "tam": 1
+     }
+    ],
+    "barcos": [
+     {
+      "en": "sea",
+      "de": [
+       -122.6,
+       37.0
+      ],
+      "a": [
+       -120.9,
+       34.0
+      ],
+      "d": 3.5,
+      "flota": 1
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "two weeks",
+      "texto": "2 WEEKS LEFT",
+      "x": 960,
+      "y": 880,
+      "tam": 72
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So the governor",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "gob",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#5a4632"
+      },
+      "acciones": [
+       {
+        "en": "governor",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "wire",
+        "hace": "asiente"
+       }
+      ]
+     },
+     {
+      "q": "op",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "words",
+        "hace": "susto"
+       },
+       {
+        "en": "wire",
+        "hace": "triste"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "all",
+      "cosa": "pergamino",
+      "x": 1020,
+      "y": 870,
+      "salta": -90
+     },
+     {
+      "en": "words",
+      "cosa": "pergamino",
+      "x": 1120,
+      "y": 880,
+      "salta": -90
+     },
+     {
+      "en": "wire",
+      "cosa": "pergamino",
+      "x": 980,
+      "y": 890,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "words",
+      "a": "op",
+      "texto": "My poor fingers...",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "all",
+      "texto": "16,543 WORDS",
+      "x": 960,
+      "y": 200,
+      "tam": 76
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-nv-usa",
+    "encuadre": false,
+    "guia": false,
+    "en": "It hopped",
+    "corte": 420,
+    "corte_hasta": 1616,
+    "cam": {
+     "lon": -98,
+     "lat": 40,
+     "grados": 60
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "nevada",
+      "color": "amarillo"
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -119.767,
+      "lat": 39.164,
+      "nombre": "Carson City",
+      "aro": true
+     },
+     {
+      "en": "Salt",
+      "lon": -111.891,
+      "lat": 40.761,
+      "nombre": "Salt Lake City"
+     },
+     {
+      "en": "Chicago",
+      "lon": -87.63,
+      "lat": 41.878,
+      "nombre": "Chicago"
+     },
+     {
+      "en": "Philadelphia",
+      "lon": -75.165,
+      "lat": 39.953,
+      "nombre": "Philadelphia",
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "hopped",
+      "de": [
+       -119.767,
+       39.164
+      ],
+      "a": [
+       -111.891,
+       40.761
+      ],
+      "curva": 0.15,
+      "color": "rojo"
+     },
+     {
+      "en": "City",
+      "de": [
+       -111.891,
+       40.761
+      ],
+      "a": [
+       -87.63,
+       41.878
+      ],
+      "curva": 0.12,
+      "color": "rojo"
+     },
+     {
+      "en": "Chicago",
+      "de": [
+       -87.63,
+       41.878
+      ],
+      "a": [
+       -75.165,
+       39.953
+      ],
+      "curva": 0.12,
+      "color": "rojo"
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "It cost",
+    "decorado": "campamento",
+    "actores": [
+     {
+      "q": "gen",
+      "traje": "general",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#2d4f8a"
+      },
+      "acciones": [
+       {
+        "en": "war",
+        "hace": "enfada"
+       },
+       {
+        "en": "hours",
+        "hace": "jarras"
+       }
+      ]
+     },
+     {
+      "q": "clerk",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "cost",
+        "hace": "susto"
+       },
+       {
+        "en": "five",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "cost",
+      "cosa": "monton_monedas",
+      "x": 1080,
+      "y": 880,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "war",
+      "a": "gen",
+      "texto": "Where's my war news?",
+      "ancho": 270
+     },
+     {
+      "en": "five",
+      "a": "clerk",
+      "texto": "Still Nevada, sir.",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "cost",
+      "tipo": "titular",
+      "texto": "$4,300",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     },
+     {
+      "en": "held",
+      "tipo": "titular",
+      "texto": "5 HOURS",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Two days later",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "clerk2",
+      "traje": "civil",
+      "x": 960,
+      "mira": 0,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "Lincoln",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "pages",
+        "hace": "mira_camara"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "175",
+      "cosa": "pergamino",
+      "x": 880,
+      "y": 880,
+      "salta": -90
+     },
+     {
+      "en": "175",
+      "cosa": "libro",
+      "x": 1050,
+      "y": 890,
+      "salta": -90
+     },
+     {
+      "en": "pages",
+      "cosa": "pergamino",
+      "x": 1000,
+      "y": 900,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Lincoln",
+      "a": "clerk2",
+      "texto": "Light reading, sir!",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "175",
+      "texto": "175 PAGES",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-nv-west",
+    "encuadre": false,
+    "guia": false,
+    "en": "On October",
+    "cam": {
+     "lon": -117.2,
+     "lat": 39.7,
+     "grados": 31
+    },
+    "hasta": {
+     "lon": -117.3,
+     "lat": 40.0,
+     "grados": 26
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "nevada",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": "31st",
+      "cara_lugar": [
+       -116.6,
+       38.7
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": "October",
+      "lon": -114.9,
+      "lat": 41.3,
+      "cosa": "bandera_eeuu",
+      "tam": 1
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "October",
+      "texto": "OCT. 31, 1864",
+      "x": 960,
+      "y": 880,
+      "tam": 72
+     }
+    ]
+   }
+  ]
+ }
+}

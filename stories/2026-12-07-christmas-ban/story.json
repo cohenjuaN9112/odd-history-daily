@@ -1,0 +1,517 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "lines": [
+  "In Massachusetts, celebrating Christmas was once a crime.",
+  "In 1659, the Puritan colony banned it.",
+  "Feasting, skipping work, or celebrating any other way meant a five-shilling fine.",
+  "Puritans found no Bible basis for it, and hated the rowdy partying.",
+  "The ban lasted 22 years, until pressure from England's king ended it in 1681.",
+  "Even then, schools and shops stayed open on December 25th.",
+  "It didn't become a legal holiday there until 1856.",
+  "Hard to imagine now, but"
+ ],
+ "hook": [
+  "CHRISTMAS",
+  "*BANNED"
+ ],
+ "comment": "Which holiday tradition would you never give up?",
+ "badge_line": 5,
+ "sin_lagos": true,
+ "sources": [
+  "https://www.history.com/articles/when-massachusetts-banned-christmas",
+  "https://www.massmoments.org/moment-details/christmas-celebration-outlawed.html",
+  "https://www.americanheritage.com/when-christmas-was-banned-boston"
+ ],
+ "translation_es": "En Massachusetts, festejar la Navidad alguna vez fue un delito. En 1659, la colonia puritana la prohibió. Hacer un banquete, faltar al trabajo o festejar de cualquier otra forma costaba una multa de cinco chelines. Los puritanos no le encontraban base en la Biblia y odiaban las fiestas descontroladas. La prohibición duró 22 años, hasta que la presión del rey de Inglaterra la terminó en 1681. Aun así, las escuelas y los negocios seguían abiertos el 25 de diciembre. No se volvió feriado oficial ahí hasta 1856. Cuesta imaginarlo hoy, pero… en Massachusetts, festejar la Navidad alguna vez fue un delito.",
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-mass",
+   "--zona",
+   "-83",
+   "49",
+   "-61",
+   "36",
+   "--grados-min",
+   "4.4",
+   "--regiones",
+   "USA:Massachusetts=mass"
+  ],
+  [
+   "--nombre",
+   "ohd-england",
+   "--zona",
+   "-20",
+   "62",
+   "16",
+   "44",
+   "--grados-min",
+   "15",
+   "--regiones",
+   "GBR:England=england"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "barroco--procession-of-the-king.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mass",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -71.8,
+     "lat": 42.0,
+     "grados": 15
+    },
+    "hasta": {
+     "lon": -71.7,
+     "lat": 42.0,
+     "grados": 13.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "mass",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -72.1,
+       42.35
+      ]
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mass",
+    "encuadre": false,
+    "guia": false,
+    "en": "1659",
+    "cam": {
+     "lon": -71.2,
+     "lat": 42.15,
+     "grados": 9
+    },
+    "hasta": {
+     "lon": -71.1,
+     "lat": 42.2,
+     "grados": 8
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "mass",
+      "color": "rojo"
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -71.06,
+      "lat": 42.36,
+      "nombre": "Boston",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "banned",
+      "lon": -70.55,
+      "lat": 42.05,
+      "cosa": "pergamino",
+      "tam": 1.2
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1659",
+      "x": 960,
+      "y": 880,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Feasting",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "puritan",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#2b2b2b"
+      },
+      "acciones": [
+       {
+        "en": "skipping",
+        "hace": "jarras"
+       },
+       {
+        "en": "fine",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "reveler",
+      "traje": "campesino",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "cuenco",
+      "acciones": [
+       {
+        "en": "Feasting",
+        "hace": "celebra"
+       },
+       {
+        "en": "fine",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "fine",
+      "cosa": "moneda",
+      "x": 1060,
+      "y": 880,
+      "salta": -90
+     },
+     {
+      "en": "fine",
+      "cosa": "moneda",
+      "x": 1120,
+      "y": 890,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Feasting",
+      "a": "reveler",
+      "texto": "Pass the pie!",
+      "ancho": 230
+     },
+     {
+      "en": "meant",
+      "a": "puritan",
+      "texto": "Pay up.",
+      "ancho": 180
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "fine",
+      "texto": "5 SHILLINGS",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Puritans found",
+    "decorado": "nieve",
+    "actores": [
+     {
+      "q": "puritan",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#2b2b2b"
+      },
+      "lleva": "libro",
+      "acciones": [
+       {
+        "en": "Bible",
+        "hace": "piensa"
+       },
+       {
+        "en": "partying",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "wassail",
+      "traje": "campesino",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "cuenco",
+      "colores": {
+       "color": "#8a3b2a"
+      },
+      "acciones": [
+       {
+        "en": "rowdy",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "hated",
+      "a": "wassail",
+      "texto": "Wassail, anyone?",
+      "ancho": 240
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mass",
+    "encuadre": false,
+    "guia": false,
+    "en": "The ban lasted",
+    "cam": {
+     "lon": -71.8,
+     "lat": 42.0,
+     "grados": 16
+    },
+    "hasta": {
+     "lon": -71.8,
+     "lat": 42.0,
+     "grados": 15
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "mass",
+      "color": "rojo",
+      "cara": "malo",
+      "cara_en": "ban",
+      "cara_lugar": [
+       -72.1,
+       42.35
+      ]
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "22",
+      "texto": "22 YEARS",
+      "x": 960,
+      "y": 880,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-england",
+    "encuadre": false,
+    "guia": false,
+    "en": "until pressure",
+    "cam": {
+     "lon": -1.8,
+     "lat": 53.3,
+     "grados": 28
+    },
+    "hasta": {
+     "lon": -2.0,
+     "lat": 53.2,
+     "grados": 26
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "england",
+      "color": "granate",
+      "cara": "enfado",
+      "cara_en": "king",
+      "cara_lugar": [
+       -1.6,
+       52.6
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": "from",
+      "lon": -0.1,
+      "lat": 54.6,
+      "cosa": "corona",
+      "tam": 1
+     }
+    ],
+    "flechas": [
+     {
+      "en": "ended",
+      "de": [
+       -3.2,
+       51.9
+      ],
+      "a": [
+       -10.5,
+       50.8
+      ],
+      "curva": 0.1,
+      "color": "rojo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1681",
+      "texto": "1681",
+      "x": 960,
+      "y": 880,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Even then",
+    "decorado": "nieve",
+    "actores": [
+     {
+      "q": "kid",
+      "traje": "nino",
+      "s": 0.6,
+      "x": 880,
+      "mira": 1,
+      "lleva": "libro",
+      "acciones": [
+       {
+        "en": "schools",
+        "hace": "triste"
+       },
+       {
+        "en": "December",
+        "hace": "encoge"
+       }
+      ]
+     },
+     {
+      "q": "shop",
+      "traje": "mercader",
+      "x": 1060,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "shops",
+        "hace": "saluda"
+       },
+       {
+        "en": "open",
+        "hace": "orgulloso"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "schools",
+      "a": "kid",
+      "texto": "School? TODAY?!",
+      "ancho": 230
+     },
+     {
+      "en": "December",
+      "a": "shop",
+      "texto": "Open as usual!",
+      "ancho": 230
+     }
+    ],
+    "atardecer": true
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mass",
+    "encuadre": false,
+    "guia": false,
+    "en": "become a legal",
+    "cam": {
+     "lon": -71.7,
+     "lat": 42.05,
+     "grados": 13
+    },
+    "hasta": {
+     "lon": -71.6,
+     "lat": 42.1,
+     "grados": 12
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "mass",
+      "color": "verde",
+      "cara": "feliz",
+      "cara_en": "legal",
+      "cara_lugar": [
+       -72.1,
+       42.35
+      ]
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "until",
+      "texto": "1856",
+      "x": 960,
+      "y": 880,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mass",
+    "encuadre": false,
+    "guia": false,
+    "en": "Hard to imagine",
+    "cam": {
+     "lon": -71.6,
+     "lat": 42.1,
+     "grados": 13
+    },
+    "hasta": {
+     "lon": -71.8,
+     "lat": 42.0,
+     "grados": 15
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "mass",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": "Hard",
+      "cara_lugar": [
+       -72.1,
+       42.35
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
