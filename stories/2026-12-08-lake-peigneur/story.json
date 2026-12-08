@@ -1,0 +1,642 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "lines": [
+  "A drill made a Louisiana lake disappear.",
+  "In 1980, a Texaco rig drilled for oil in Lake Peigneur.",
+  "Right below was a salt mine, and the drill punched into it.",
+  "The lake drained into the mine through a giant whirlpool.",
+  "It swallowed the rig, a tugboat and 11 barges, but every miner escaped.",
+  "Then a nearby canal ran backward, making a 150-foot waterfall.",
+  "In two days, the lake refilled with salt water.",
+  "Now it's 200 feet deep, all because"
+ ],
+ "hook": [
+  "A LAKE",
+  "*VANISHED"
+ ],
+ "comment": "Would you swim in Lake Peigneur today?",
+ "badge_line": 5,
+ "sin_lagos": true,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "industrial--americana.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-louisiana",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -91.45,
+     "lat": 31.6,
+     "grados": 16.5
+    },
+    "hasta": {
+     "lon": -91.5,
+     "lat": 31.4,
+     "grados": 15.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "louisiana",
+      "color": "naranja",
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -92.2,
+       31.1
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "lake",
+      "lon": -91.983,
+      "lat": 29.98,
+      "nombre": "Lake Peigneur",
+      "aro": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1980",
+    "decorado": "laguna",
+    "actores": [
+     {
+      "q": "driller",
+      "traje": "obrero",
+      "x": 900,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "drilled",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "oil",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "oil",
+      "cosa": "barril",
+      "x": 1070,
+      "y": 960,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "oil",
+      "a": "driller",
+      "texto": "Oil, here we come!",
+      "ancho": 280
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1980",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Right below",
+    "decorado": "mina",
+    "actores": [
+     {
+      "q": "miner1",
+      "traje": "minero",
+      "x": 840,
+      "mira": 1,
+      "lleva": "pico",
+      "acciones": [
+       {
+        "en": "salt",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "punched",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "miner2",
+      "traje": "minero",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "mine",
+        "hace": "saluda"
+       },
+       {
+        "en": "punched",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "salt",
+      "cosa": "sal",
+      "x": 960,
+      "y": 900,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "punched",
+      "a": "miner2",
+      "texto": "Uh... is that water?",
+      "ancho": 290
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-iberia",
+    "encuadre": false,
+    "guia": false,
+    "en": "The lake drained",
+    "cam": {
+     "lon": -92.0,
+     "lat": 30.12,
+     "grados": 6
+    },
+    "hasta": {
+     "lon": -91.99,
+     "lat": 30.02,
+     "grados": 5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "louisiana",
+      "color": "naranja",
+      "op": 0.45
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -91.983,
+      "lat": 29.98,
+      "nombre": "Lake Peigneur",
+      "aro": true
+     }
+    ],
+    "foco": {
+     "en": "drained",
+     "lon": -91.983,
+     "lat": 29.98,
+     "radio": 120
+    },
+    "flechas": [
+     {
+      "en": "giant",
+      "de": [
+       -92.2,
+       30.12
+      ],
+      "a": [
+       -92.0,
+       29.99
+      ],
+      "curva": 0.45,
+      "color": "amarillo"
+     },
+     {
+      "en": "giant",
+      "de": [
+       -91.76,
+       29.84
+      ],
+      "a": [
+       -91.966,
+       29.97
+      ],
+      "curva": 0.45,
+      "color": "amarillo"
+     },
+     {
+      "en": "whirlpool",
+      "de": [
+       -91.8,
+       30.17
+      ],
+      "a": [
+       -91.97,
+       29.995
+      ],
+      "curva": 0.45,
+      "color": "amarillo"
+     },
+     {
+      "en": "whirlpool",
+      "de": [
+       -92.17,
+       29.8
+      ],
+      "a": [
+       -91.995,
+       29.965
+      ],
+      "curva": 0.45,
+      "color": "amarillo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "whirlpool",
+      "texto": "WHIRLPOOL",
+      "x": 960,
+      "y": 790,
+      "tam": 70
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-iberia",
+    "encuadre": false,
+    "guia": false,
+    "en": "It swallowed",
+    "cam": {
+     "lon": -91.99,
+     "lat": 30.02,
+     "grados": 5
+    },
+    "hasta": {
+     "lon": -91.98,
+     "lat": 29.99,
+     "grados": 4.6
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "louisiana",
+      "color": "naranja",
+      "op": 0.45,
+      "cara": "susto",
+      "cara_en": "rig",
+      "cara_lugar": [
+       -92.25,
+       30.3
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -91.983,
+      "lat": 29.98,
+      "aro": true,
+      "nombre": "Lake Peigneur",
+      "izquierda": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "11",
+      "texto": "11 BARGES",
+      "x": 960,
+      "y": 790,
+      "tam": 76
+     }
+    ],
+    "foco": {
+     "en": 0,
+     "lon": -91.983,
+     "lat": 29.98,
+     "radio": 120
+    },
+    "iconos": [
+     {
+      "en": "rig",
+      "lon": -91.983,
+      "lat": 30.04,
+      "cosa": "petroleo",
+      "tam": 0.9
+     },
+     {
+      "en": "tugboat",
+      "lon": -91.86,
+      "lat": 29.95,
+      "cosa": "barco_vapor",
+      "tam": 0.9
+     },
+     {
+      "en": "barges",
+      "lon": -91.975,
+      "lat": 29.88,
+      "cosa": "barril",
+      "tam": 0.8
+     }
+    ],
+    "flechas": [
+     {
+      "en": "swallowed",
+      "de": [
+       -92.17,
+       30.1
+      ],
+      "a": [
+       -92.0,
+       29.99
+      ],
+      "curva": 0.45,
+      "color": "amarillo"
+     },
+     {
+      "en": "swallowed",
+      "de": [
+       -91.8,
+       29.86
+      ],
+      "a": [
+       -91.966,
+       29.97
+      ],
+      "curva": 0.45,
+      "color": "amarillo"
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "but every miner",
+    "decorado": "mina",
+    "actores": [
+     {
+      "q": "miner1",
+      "traje": "minero",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "escaped",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "miner2",
+      "traje": "minero",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "miner",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "every",
+      "a": "miner1",
+      "texto": "Phew! We're out!",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-iberia",
+    "encuadre": false,
+    "guia": false,
+    "en": "Then a nearby",
+    "cam": {
+     "lon": -92.0,
+     "lat": 29.92,
+     "grados": 5.5
+    },
+    "hasta": {
+     "lon": -92.0,
+     "lat": 29.88,
+     "grados": 5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "louisiana",
+      "color": "naranja",
+      "op": 0.45,
+      "cara": "susto",
+      "cara_en": "waterfall",
+      "cara_lugar": [
+       -92.25,
+       30.3
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -91.983,
+      "lat": 29.98,
+      "nombre": "Lake Peigneur",
+      "aro": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "backward",
+      "de": [
+       -92.06,
+       29.6
+      ],
+      "a": [
+       -91.99,
+       29.95
+      ],
+      "curva": 0.12,
+      "color": "amarillo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "making",
+      "texto": "150-FT WATERFALL",
+      "x": 960,
+      "y": 800,
+      "tam": 56
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "two days",
+    "decorado": "laguna",
+    "actores": [
+     {
+      "q": "fisher",
+      "traje": "civil",
+      "x": 960,
+      "mira": 0.3,
+      "lleva": "pez",
+      "acciones": [
+       {
+        "en": "refilled",
+        "hace": "piensa"
+       },
+       {
+        "en": "salt",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "salt",
+      "a": "fisher",
+      "texto": "Wait... it's SALTY?!",
+      "ancho": 280
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "two",
+      "texto": "2 DAYS",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-louisiana",
+    "encuadre": false,
+    "guia": false,
+    "en": "Now",
+    "cam": {
+     "lon": -91.5,
+     "lat": 31.4,
+     "grados": 15.5
+    },
+    "hasta": {
+     "lon": -91.45,
+     "lat": 31.6,
+     "grados": 16.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "louisiana",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "200",
+      "cara_lugar": [
+       -92.2,
+       31.1
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -91.983,
+      "lat": 29.98,
+      "nombre": "Lake Peigneur",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "200",
+      "texto": "200 FT DEEP",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-louisiana",
+   "--zona",
+   "-104",
+   "40",
+   "-80",
+   "22",
+   "--grados-min",
+   "6.5",
+   "--regiones",
+   "USA:Louisiana=louisiana"
+  ],
+  [
+   "--nombre",
+   "ohd-iberia",
+   "--zona",
+   "-97",
+   "33",
+   "-87",
+   "27",
+   "--grados-min",
+   "2.5",
+   "--regiones",
+   "USA:Louisiana=louisiana"
+  ]
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lake_Peigneur",
+  "https://library.louisiana.edu/node/2548",
+  "https://64parishes.org/entry/lake-peigneur-drilling-accident",
+  "https://www.iflscience.com/in-1980-lake-peigneur-disappeared-swallowing-most-of-an-island-and-reversing-a-canal-75737",
+  "https://atlasobscura.com/places/lake-peigneur",
+  "https://www.worldatlas.com/bodies-of-water/the-day-lake-peigneur-disappeared.html"
+ ],
+ "translation_es": "Un taladro hizo desaparecer un lago en Luisiana. En 1980, una torre de Texaco perforaba en busca de petróleo en el lago Peigneur. Justo debajo había una mina de sal, y el taladro la perforó. El lago se vació dentro de la mina por un remolino gigante. Se tragó la torre, un remolcador y 11 barcazas, pero todos los mineros se salvaron. Después un canal cercano corrió al revés y formó una cascada de 150 pies (unos 45 metros). En dos días, el lago se volvió a llenar, con agua salada. Ahora tiene 200 pies (unos 60 metros) de profundidad, todo porque… un taladro hizo desaparecer un lago en Luisiana.",
+ "youtube": {
+  "title": "A drill made a Louisiana lake disappear",
+  "tags": [
+   "history",
+   "lake peigneur",
+   "louisiana",
+   "1980",
+   "salt mine",
+   "oil rig",
+   "whirlpool",
+   "disaster",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}

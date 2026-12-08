@@ -1,0 +1,507 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "lines": [
+  "Indiana almost changed pi to 3.2 by law.",
+  "In 1897, a country doctor claimed he had squared the circle.",
+  "His bill gave Indiana his math for free, but other states would pay.",
+  "Buried in the math, pi came out as 3.2.",
+  "The Indiana House passed it 67 to 0.",
+  "Then a Purdue math professor happened to be at the Statehouse.",
+  "He coached the senators, and they shelved the bill indefinitely.",
+  "So pi stayed pi, even though"
+ ],
+ "hook": [
+  "PI = 3.2?",
+  "*INDIANA"
+ ],
+ "comment": "Which school subject should lawmakers never touch?",
+ "badge_line": 5,
+ "sin_lagos": true,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--mischief-maker.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-indiana",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -86.3,
+     "lat": 40.5,
+     "grados": 13
+    },
+    "hasta": {
+     "lon": -86.25,
+     "lat": 40.35,
+     "grados": 12
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "indiana",
+      "color": "rojo",
+      "cara": "malo",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -86.3,
+       39.4
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "law",
+      "lon": -86.158,
+      "lat": 39.768,
+      "nombre": "Indianapolis",
+      "aro": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1897",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "doctor",
+      "traje": "anciano",
+      "x": 840,
+      "mira": 1,
+      "lleva": "libro",
+      "acciones": [
+       {
+        "en": "claimed",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "circle",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "neighbor",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "squared",
+        "hace": "piensa"
+       },
+       {
+        "en": "circle",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "circle",
+      "a": "neighbor",
+      "texto": "Squared the WHAT?",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1897",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-indiana",
+    "encuadre": false,
+    "guia": false,
+    "en": "His bill",
+    "cam": {
+     "lon": -86.3,
+     "lat": 39.9,
+     "grados": 16
+    },
+    "hasta": {
+     "lon": -86.3,
+     "lat": 39.8,
+     "grados": 15
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "indiana",
+      "color": "verde",
+      "cara": "feliz",
+      "cara_en": "free",
+      "cara_lugar": [
+       -86.3,
+       39.6
+      ]
+     },
+     {
+      "en": "other",
+      "id": "illinois",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": "pay",
+      "cara_lugar": [
+       -88.2,
+       40.3
+      ]
+     },
+     {
+      "en": "other",
+      "id": "ohio",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": "pay",
+      "cara_lugar": [
+       -84.3,
+       40.3
+      ]
+     },
+     {
+      "en": "other",
+      "id": "kentucky",
+      "color": "rojo"
+     },
+     {
+      "en": "other",
+      "id": "michigan",
+      "color": "rojo"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "bill",
+      "lon": -86.2,
+      "lat": 40.5,
+      "cosa": "pergamino",
+      "tam": 1
+     },
+     {
+      "en": "pay",
+      "lon": -88.3,
+      "lat": 39.4,
+      "cosa": "moneda",
+      "tam": 0.8
+     },
+     {
+      "en": "pay",
+      "lon": -84.2,
+      "lat": 39.4,
+      "cosa": "moneda",
+      "tam": 0.8
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "free",
+      "texto": "FREE",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "papel",
+    "guia": false,
+    "en": "Buried",
+    "cosas": [
+     {
+      "en": "Buried",
+      "cifra": "π = 3.14159…",
+      "negro": true,
+      "tam": 92,
+      "x": 960,
+      "y": 430
+     },
+     {
+      "en": "as",
+      "cifra": "π = 3.2",
+      "tam": 160,
+      "x": 960,
+      "y": 720
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "The Indiana House",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "rep1",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "passed",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "rep2",
+      "traje": "politico",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#4a3a2a"
+      },
+      "acciones": [
+       {
+        "en": "House",
+        "hace": "asiente"
+       },
+       {
+        "en": "67",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "passed",
+      "a": "rep1",
+      "texto": "Sounds legit!",
+      "ancho": 230
+     },
+     {
+      "en": "67",
+      "a": "rep2",
+      "texto": "Aye!",
+      "ancho": 140
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "67",
+      "texto": "67–0",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-indiana",
+    "encuadre": false,
+    "guia": false,
+    "en": "Then a Purdue",
+    "cam": {
+     "lon": -86.55,
+     "lat": 40.45,
+     "grados": 11
+    },
+    "hasta": {
+     "lon": -86.5,
+     "lat": 40.3,
+     "grados": 10
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "indiana",
+      "color": "rojo"
+     }
+    ],
+    "pins": [
+     {
+      "en": "Purdue",
+      "lon": -86.909,
+      "lat": 40.425,
+      "nombre": "Purdue",
+      "aro": true,
+      "izquierda": true
+     },
+     {
+      "en": "Statehouse",
+      "lon": -86.158,
+      "lat": 39.768,
+      "nombre": "Statehouse",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "professor",
+      "lon": -87.2,
+      "lat": 40.85,
+      "cosa": "libro",
+      "tam": 0.8
+     }
+    ],
+    "flechas": [
+     {
+      "en": "happened",
+      "de": [
+       -86.85,
+       40.35
+      ],
+      "a": [
+       -86.2,
+       39.83
+      ],
+      "curva": 0.15,
+      "color": "amarillo"
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "He coached",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "prof",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "lleva": "libro",
+      "acciones": [
+       {
+        "en": "coached",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "shelved",
+        "hace": "orgulloso"
+       }
+      ]
+     },
+     {
+      "q": "senator",
+      "traje": "politico",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "senators",
+        "hace": "piensa"
+       },
+       {
+        "en": "shelved",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "shelved",
+      "a": "senator",
+      "texto": "Oops. Never mind!",
+      "ancho": 250
+     }
+    ],
+    "atardecer": true
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-indiana",
+    "encuadre": false,
+    "guia": false,
+    "en": "So pi",
+    "cam": {
+     "lon": -86.25,
+     "lat": 40.35,
+     "grados": 12
+    },
+    "hasta": {
+     "lon": -86.3,
+     "lat": 40.5,
+     "grados": 13
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "indiana",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "stayed",
+      "cara_lugar": [
+       -86.3,
+       39.4
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -86.158,
+      "lat": 39.768,
+      "nombre": "Indianapolis",
+      "aro": true
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-indiana",
+   "--zona",
+   "-98",
+   "48",
+   "-74",
+   "32",
+   "--grados-min",
+   "5.5",
+   "--regiones",
+   "USA:Indiana=indiana,Illinois=illinois,Ohio=ohio,Kentucky=kentucky,Michigan=michigan"
+  ]
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Indiana_pi_bill",
+  "https://www.in.gov/iara/from-the-vault-blog/vault-pi-bill/",
+  "https://secure.in.gov/library/files/Pi_Bill.pdf",
+  "https://indianacapitalchronicle.com/2023/03/13/pi-from-the-sky/",
+  "https://www.wrtv.com/news/local-news/indianapolis/it-would-have-been-a-laughingstock-hoosier-lawmakers-nearly-passed-the-indiana-pi-bill-in-1897"
+ ],
+ "translation_es": "Indiana casi cambia el número pi a 3,2 por ley. En 1897, un médico de campo aseguró que había resuelto la cuadratura del círculo. Su proyecto de ley le daba su matemática gratis a Indiana, pero los demás estados tendrían que pagar. Escondido en esas cuentas, pi daba 3,2. La Cámara de Representantes de Indiana lo aprobó 67 a 0. Entonces un profesor de matemática de la Universidad Purdue justo estaba en el Capitolio del estado. Les explicó el error a los senadores, y ellos archivaron el proyecto por tiempo indefinido. Así que pi siguió siendo pi, aunque… Indiana casi cambia el número pi a 3,2 por ley.",
+ "youtube": {
+  "title": "Indiana almost made pi equal 3.2 by law",
+  "tags": [
+   "history",
+   "indiana pi bill",
+   "pi",
+   "math",
+   "indiana",
+   "1897",
+   "purdue",
+   "squaring the circle",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}
