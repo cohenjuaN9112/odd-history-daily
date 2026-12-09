@@ -1,0 +1,746 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "lines": [
+  "Cannons carried the news across New York.",
+  "In 1825, Governor DeWitt Clinton opened the Erie Canal.",
+  "Critics had mocked it as \"Clinton's Ditch.\"",
+  "As his boat left Buffalo, a cannon fired.",
+  "The next one heard it and fired, then the next, down the Hudson.",
+  "New York City heard it in under two hours, and fired back.",
+  "His boat took a little longer.",
+  "Off New York, he poured a keg of Lake Erie water into the Atlantic, nine days after"
+ ],
+ "hook": [
+  "NEWS BY",
+  "*CANNON"
+ ],
+ "comment": "Would you rather get your news by cannon or by carrier pigeon?",
+ "badge_line": 5,
+ "sin_lagos": true,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-newyork",
+   "--zona",
+   "-88",
+   "48",
+   "-64",
+   "36",
+   "--grados-min",
+   "9.5",
+   "--regiones",
+   "USA:New York=newyork"
+  ],
+  [
+   "--nombre",
+   "ohd-buffalo",
+   "--zona",
+   "-84",
+   "46",
+   "-73",
+   "40",
+   "--grados-min",
+   "3",
+   "--regiones",
+   "USA:New York=newyork"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "epica--call-to-adventure.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-newyork",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -76.45,
+     "lat": 42.8,
+     "grados": 19
+    },
+    "hasta": {
+     "lon": -76.45,
+     "lat": 42.75,
+     "grados": 18
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "newyork",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -75.0,
+       44.0
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -78.88,
+      "lat": 42.89,
+      "nombre": "Buffalo",
+      "aro": true
+     },
+     {
+      "en": 0,
+      "lon": -74.01,
+      "lat": 40.71,
+      "nombre": "New York City",
+      "izquierda": true,
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -78.88,
+      "lat": 42.97,
+      "cosa": "canon",
+      "tam": 0.5
+     },
+     {
+      "en": "carried",
+      "lon": -77.61,
+      "lat": 43.24,
+      "cosa": "canon",
+      "tam": 0.5
+     },
+     {
+      "en": "news",
+      "lon": -76.15,
+      "lat": 43.13,
+      "cosa": "canon",
+      "tam": 0.5
+     },
+     {
+      "en": "across",
+      "lon": -75.23,
+      "lat": 43.18,
+      "cosa": "canon",
+      "tam": 0.5
+     },
+     {
+      "en": "New",
+      "lon": -73.75,
+      "lat": 42.73,
+      "cosa": "canon",
+      "tam": 0.5
+     },
+     {
+      "en": "York",
+      "lon": -74.01,
+      "lat": 41.58,
+      "cosa": "canon",
+      "tam": 0.5
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       -78.88,
+       42.89
+      ],
+      "a": [
+       -77.61,
+       43.16
+      ],
+      "curva": 0.08,
+      "color": "amarillo",
+      "puntos": true
+     },
+     {
+      "en": "carried",
+      "de": [
+       -77.61,
+       43.16
+      ],
+      "a": [
+       -76.15,
+       43.05
+      ],
+      "curva": 0.08,
+      "color": "amarillo",
+      "puntos": true
+     },
+     {
+      "en": "news",
+      "de": [
+       -76.15,
+       43.05
+      ],
+      "a": [
+       -75.23,
+       43.1
+      ],
+      "curva": 0.08,
+      "color": "amarillo",
+      "puntos": true
+     },
+     {
+      "en": "across",
+      "de": [
+       -75.23,
+       43.1
+      ],
+      "a": [
+       -73.75,
+       42.65
+      ],
+      "curva": 0.08,
+      "color": "amarillo",
+      "puntos": true
+     },
+     {
+      "en": "New",
+      "de": [
+       -73.75,
+       42.65
+      ],
+      "a": [
+       -74.01,
+       41.5
+      ],
+      "curva": 0.08,
+      "color": "amarillo",
+      "puntos": true
+     },
+     {
+      "en": "York",
+      "de": [
+       -74.01,
+       41.5
+      ],
+      "a": [
+       -74.01,
+       40.71
+      ],
+      "curva": 0.08,
+      "color": "amarillo",
+      "puntos": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1825",
+    "decorado": "rio",
+    "actores": [
+     {
+      "q": "clinton",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "opened",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "Ditch",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "critic",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "Critics",
+        "hace": "entra",
+        "desde": 1500
+       },
+       {
+        "en": "mocked",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Erie",
+      "a": "clinton",
+      "texto": "Look! Water!",
+      "ancho": 220
+     },
+     {
+      "en": "mocked",
+      "a": "critic",
+      "texto": "Nice puddle, pal!",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1825",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-buffalo",
+    "encuadre": false,
+    "guia": false,
+    "en": "As his boat",
+    "cam": {
+     "lon": -78.7,
+     "lat": 43.2,
+     "grados": 6
+    },
+    "hasta": {
+     "lon": -78.6,
+     "lat": 43.18,
+     "grados": 5.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "newyork",
+      "color": "naranja",
+      "op": 0.55,
+      "cara": "susto",
+      "cara_en": "fired",
+      "cara_lugar": [
+       -78.3,
+       42.6
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -78.88,
+      "lat": 42.89,
+      "nombre": "Buffalo",
+      "aro": true
+     }
+    ],
+    "barcos": [
+     {
+      "en": "boat",
+      "de": [
+       -78.86,
+       42.93
+      ],
+      "a": [
+       -78.15,
+       43.1
+      ],
+      "d": 3.5,
+      "flota": 1,
+      "curva": 0.05
+     }
+    ],
+    "iconos": [
+     {
+      "en": "cannon",
+      "lon": -78.95,
+      "lat": 43.02,
+      "cosa": "canon",
+      "tam": 0.8
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "fired",
+      "texto": "BOOM!",
+      "x": 960,
+      "y": 420,
+      "tam": 110,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "The next",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "gunner",
+      "traje": "soldado_frances",
+      "x": 880,
+      "mira": 1,
+      "colores": {
+       "color": "#1f3a6b"
+      },
+      "acciones": [
+       {
+        "en": "heard",
+        "hace": "piensa"
+       },
+       {
+        "en": "fired",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": 0,
+      "cosa": "canon",
+      "x": 1090,
+      "y": 980,
+      "salta": -60
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "one",
+      "a": "gunner",
+      "texto": "Pass it on!",
+      "ancho": 220
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "fired",
+      "texto": "BOOM!",
+      "x": 960,
+      "y": 200,
+      "tam": 110,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-newyork",
+    "encuadre": false,
+    "guia": false,
+    "en": "then the next",
+    "cam": {
+     "lon": -76.45,
+     "lat": 42.75,
+     "grados": 18
+    },
+    "hasta": {
+     "lon": -76.35,
+     "lat": 42.7,
+     "grados": 17.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "newyork",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "City",
+      "cara_lugar": [
+       -75.6,
+       42.25
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -78.88,
+      "lat": 42.89,
+      "nombre": "Buffalo",
+      "aro": true
+     },
+     {
+      "en": "down",
+      "lon": -73.75,
+      "lat": 42.65,
+      "nombre": "Albany",
+      "izquierda": true
+     },
+     {
+      "en": "New",
+      "lon": -74.01,
+      "lat": 40.71,
+      "nombre": "New York City",
+      "izquierda": true,
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -78.88,
+      "lat": 42.97,
+      "cosa": "canon",
+      "tam": 0.5
+     },
+     {
+      "en": 0,
+      "lon": -77.61,
+      "lat": 43.24,
+      "cosa": "canon",
+      "tam": 0.5
+     },
+     {
+      "en": "then",
+      "lon": -76.15,
+      "lat": 43.13,
+      "cosa": "canon",
+      "tam": 0.5
+     },
+     {
+      "en": "next",
+      "lon": -75.23,
+      "lat": 43.18,
+      "cosa": "canon",
+      "tam": 0.5
+     },
+     {
+      "en": "down",
+      "lon": -73.75,
+      "lat": 42.73,
+      "cosa": "canon",
+      "tam": 0.5
+     },
+     {
+      "en": "Hudson",
+      "lon": -74.01,
+      "lat": 41.58,
+      "cosa": "canon",
+      "tam": 0.5
+     },
+     {
+      "en": "New",
+      "lon": -74.01,
+      "lat": 40.79,
+      "cosa": "canon",
+      "tam": 0.5
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       -78.88,
+       42.89
+      ],
+      "a": [
+       -77.61,
+       43.16
+      ],
+      "curva": 0.08,
+      "color": "amarillo",
+      "puntos": true
+     },
+     {
+      "en": "then",
+      "de": [
+       -77.61,
+       43.16
+      ],
+      "a": [
+       -76.15,
+       43.05
+      ],
+      "curva": 0.08,
+      "color": "amarillo",
+      "puntos": true
+     },
+     {
+      "en": "next",
+      "de": [
+       -76.15,
+       43.05
+      ],
+      "a": [
+       -75.23,
+       43.1
+      ],
+      "curva": 0.08,
+      "color": "amarillo",
+      "puntos": true
+     },
+     {
+      "en": "down",
+      "de": [
+       -75.23,
+       43.1
+      ],
+      "a": [
+       -73.75,
+       42.65
+      ],
+      "curva": 0.08,
+      "color": "amarillo",
+      "puntos": true
+     },
+     {
+      "en": "Hudson",
+      "de": [
+       -73.75,
+       42.65
+      ],
+      "a": [
+       -74.01,
+       41.5
+      ],
+      "curva": 0.08,
+      "color": "amarillo",
+      "puntos": true
+     },
+     {
+      "en": "New",
+      "de": [
+       -74.01,
+       41.5
+      ],
+      "a": [
+       -74.01,
+       40.71
+      ],
+      "curva": 0.08,
+      "color": "amarillo",
+      "puntos": true
+     },
+     {
+      "en": "back",
+      "de": [
+       -74.2,
+       40.9
+      ],
+      "a": [
+       -78.6,
+       42.75
+      ],
+      "curva": -0.35,
+      "color": "rojo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "under",
+      "texto": "UNDER 2 HOURS",
+      "x": 960,
+      "y": 420,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "His boat",
+    "decorado": "rio",
+    "actores": [
+     {
+      "q": "clinton",
+      "traje": "politico",
+      "x": 960,
+      "mira": 0.4,
+      "sentado": true,
+      "acciones": [
+       {
+        "en": "took",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "boat",
+      "a": "clinton",
+      "texto": "Are we there yet?",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Off New York",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "clinton",
+      "traje": "politico",
+      "x": 900,
+      "mira": 1,
+      "lleva": "barril",
+      "acciones": [
+       {
+        "en": "poured",
+        "hace": "agacha"
+       },
+       {
+        "en": "Atlantic",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Lake",
+      "a": "clinton",
+      "texto": "Erie, meet the ocean!",
+      "ancho": 280
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "nine",
+      "texto": "9 DAYS",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://eriecanal.org/texts/Colden/Appendix.html",
+  "https://en.wikipedia.org/wiki/Seneca_Chief",
+  "https://www.archives.nyc/blog/2025/10/03/erie-canal-200-years",
+  "https://www.mentalfloss.com/article/79853/14-navigable-facts-about-erie-canal",
+  "https://www.history.com/this-day-in-history/erie-canal-opens",
+  "https://www.spokesman.com/further-review/the-erie-canal",
+  "https://americanheritage.com/little-short-madness"
+ ],
+ "translation_es": "Unos cañones llevaron la noticia de punta a punta de Nueva York. En 1825, el gobernador DeWitt Clinton inauguró el canal de Erie. Los críticos se burlaban y lo llamaban «la zanja de Clinton». Cuando su barco salió de Buffalo, disparó un cañón. El siguiente lo oyó y disparó, después el siguiente, río Hudson abajo. La ciudad de Nueva York se enteró en menos de dos horas, y contestó disparando de vuelta. Su barco tardó un poquito más. Frente a Nueva York, volcó un barril de agua del lago Erie en el Atlántico, nueve días después de que… unos cañones llevaran la noticia de punta a punta de Nueva York.",
+ "youtube": {
+  "title": "In 1825, cannons carried the news across New York",
+  "tags": [
+   "history",
+   "erie canal",
+   "1825",
+   "dewitt clinton",
+   "cannons",
+   "new york",
+   "buffalo",
+   "hudson river",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}

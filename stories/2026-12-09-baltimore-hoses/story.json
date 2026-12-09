@@ -1,0 +1,667 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "lines": [
+  "Help rushed to Baltimore, but the hoses didn't fit.",
+  "In February 1904, a fire broke out downtown.",
+  "Washington, Philadelphia and New York sent firefighters by train.",
+  "But Baltimore's hydrants used different couplings, so many crews could only watch.",
+  "The fire burned for 30 hours and leveled over 1,500 buildings.",
+  "Afterward, America created a national standard for hydrants.",
+  "A century later, only 18 of the 48 biggest cities used it.",
+  "And that standard exists because, one winter morning,"
+ ],
+ "hook": [
+  "HOSES",
+  "*DIDN'T FIT"
+ ],
+ "comment": "Should every U.S. city be forced to use the same hydrants?",
+ "badge_line": 5,
+ "sin_lagos": true,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-midatlantic",
+   "--zona",
+   "-86",
+   "47",
+   "-65",
+   "33",
+   "--grados-min",
+   "6.5",
+   "--regiones",
+   "USA:Maryland=maryland,Pennsylvania=pennsylvania,New York=newyork,District of Columbia=dc"
+  ],
+  [
+   "--nombre",
+   "ohd-baltimore",
+   "--zona",
+   "-82",
+   "43",
+   "-71",
+   "36",
+   "--grados-min",
+   "2.7",
+   "--regiones",
+   "USA:Maryland=maryland"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "guerra--impending-boom.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-midatlantic",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -75.5,
+     "lat": 39.95,
+     "grados": 14
+    },
+    "hasta": {
+     "lon": -75.6,
+     "lat": 39.9,
+     "grados": 13
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "maryland",
+      "color": "naranja",
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -75.95,
+       38.75
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -76.61,
+      "lat": 39.29,
+      "nombre": "Baltimore",
+      "aro": true
+     }
+    ],
+    "fuegos": [
+     {
+      "en": 0,
+      "lon": -76.61,
+      "lat": 39.29,
+      "tam": 1.2
+     }
+    ],
+    "flechas": [
+     {
+      "en": "rushed",
+      "de": [
+       -77.04,
+       38.9
+      ],
+      "a": [
+       -76.61,
+       39.29
+      ],
+      "curva": 0.2,
+      "color": "rojo"
+     },
+     {
+      "en": "rushed",
+      "de": [
+       -75.17,
+       39.95
+      ],
+      "a": [
+       -76.61,
+       39.29
+      ],
+      "curva": 0.2,
+      "color": "rojo"
+     },
+     {
+      "en": "Baltimore",
+      "de": [
+       -74.01,
+       40.71
+      ],
+      "a": [
+       -76.61,
+       39.29
+      ],
+      "curva": 0.2,
+      "color": "rojo"
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In February",
+    "decorado": "calle",
+    "humo": true,
+    "actores": [
+     {
+      "q": "clerk",
+      "traje": "civil",
+      "x": 960,
+      "mira": 0.6,
+      "acciones": [
+       {
+        "en": "fire",
+        "hace": "susto"
+       },
+       {
+        "en": "downtown",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "fire",
+      "cosa": "fuego",
+      "x": 1140,
+      "y": 960,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "broke",
+      "a": "clerk",
+      "texto": "Who left the stove on?!",
+      "ancho": 280
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1904",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-midatlantic",
+    "encuadre": false,
+    "guia": false,
+    "en": "Washington",
+    "cam": {
+     "lon": -75.5,
+     "lat": 40.4,
+     "grados": 15
+    },
+    "hasta": {
+     "lon": -75.5,
+     "lat": 40.35,
+     "grados": 14.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "maryland",
+      "color": "naranja"
+     },
+     {
+      "en": "Philadelphia",
+      "id": "pennsylvania",
+      "color": "verde",
+      "cara": "feliz",
+      "cara_en": "Philadelphia",
+      "cara_lugar": [
+       -76.7,
+       40.75
+      ]
+     },
+     {
+      "en": "New",
+      "id": "newyork",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": "York",
+      "cara_lugar": [
+       -74.35,
+       41.3
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -76.61,
+      "lat": 39.29,
+      "nombre": "Baltimore",
+      "aro": true
+     },
+     {
+      "en": "Washington",
+      "lon": -77.04,
+      "lat": 38.9,
+      "nombre": "Washington"
+     },
+     {
+      "en": "Philadelphia",
+      "lon": -75.17,
+      "lat": 39.95,
+      "nombre": "Philadelphia"
+     },
+     {
+      "en": "New",
+      "lon": -74.01,
+      "lat": 40.71,
+      "nombre": "New York",
+      "izquierda": true
+     }
+    ],
+    "fuegos": [
+     {
+      "en": 0,
+      "lon": -76.61,
+      "lat": 39.29,
+      "tam": 1.2
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "Washington",
+      "de": [
+       -77.04,
+       38.9
+      ],
+      "a": [
+       -76.68,
+       39.24
+      ],
+      "d": 1.8,
+      "color": "rojo"
+     },
+     {
+      "en": "Philadelphia",
+      "de": [
+       -75.17,
+       39.95
+      ],
+      "a": [
+       -76.52,
+       39.36
+      ],
+      "d": 2.2,
+      "color": "rojo"
+     },
+     {
+      "en": "York",
+      "de": [
+       -74.01,
+       40.71
+      ],
+      "a": [
+       -76.5,
+       39.4
+      ],
+      "d": 2.4,
+      "color": "rojo"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "train",
+      "lon": -75.85,
+      "lat": 39.62,
+      "cosa": "tren",
+      "tam": 0.9
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "But",
+    "decorado": "calle",
+    "humo": true,
+    "actores": [
+     {
+      "q": "f1",
+      "traje": "obrero",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#26324f",
+       "sombreroColor": "#141414"
+      },
+      "acciones": [
+       {
+        "en": "hydrants",
+        "hace": "piensa"
+       },
+       {
+        "en": "couplings",
+        "hace": "enfada"
+       },
+       {
+        "en": "watch",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "f2",
+      "traje": "obrero",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#26324f",
+       "sombreroColor": "#141414"
+      },
+      "acciones": [
+       {
+        "en": "different",
+        "hace": "encoge"
+       },
+       {
+        "en": "watch",
+        "hace": "triste"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "used",
+      "a": "f1",
+      "texto": "It won't screw on!",
+      "ancho": 260
+     },
+     {
+      "en": "crews",
+      "a": "f2",
+      "texto": "Anyone got an adapter?",
+      "ancho": 280
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-baltimore",
+    "encuadre": false,
+    "guia": false,
+    "en": "The fire burned",
+    "cam": {
+     "lon": -76.62,
+     "lat": 39.62,
+     "grados": 5.5
+    },
+    "hasta": {
+     "lon": -76.62,
+     "lat": 39.58,
+     "grados": 5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "maryland",
+      "color": "naranja",
+      "op": 0.6,
+      "cara": "susto",
+      "cara_en": "burned",
+      "cara_lugar": [
+       -76.95,
+       39.55
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -76.61,
+      "lat": 39.29,
+      "nombre": "Baltimore",
+      "aro": true
+     }
+    ],
+    "fuegos": [
+     {
+      "en": 0,
+      "lon": -76.61,
+      "lat": 39.29,
+      "tam": 1.3
+     },
+     {
+      "en": "burned",
+      "lon": -76.55,
+      "lat": 39.27,
+      "tam": 1.0
+     },
+     {
+      "en": "hours",
+      "lon": -76.66,
+      "lat": 39.27,
+      "tam": 1.0
+     },
+     {
+      "en": "leveled",
+      "lon": -76.6,
+      "lat": 39.32,
+      "tam": 1.0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "30",
+      "texto": "30 HOURS",
+      "x": 960,
+      "y": 380,
+      "tam": 80
+     },
+     {
+      "en": "over",
+      "texto": "1,500 BUILDINGS",
+      "x": 960,
+      "y": 455,
+      "tam": 64
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Afterward",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "boss",
+      "traje": "politico",
+      "x": 960,
+      "mira": 0.3,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "national",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "hydrants",
+        "hace": "mira_camara"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "standard",
+      "a": "boss",
+      "texto": "One size fits all!",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "A century",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "f1",
+      "traje": "obrero",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#26324f",
+       "sombreroColor": "#141414"
+      },
+      "acciones": [
+       {
+        "en": "only",
+        "hace": "enfada"
+       },
+       {
+        "en": "cities",
+        "hace": "jarras"
+       }
+      ]
+     },
+     {
+      "q": "f2",
+      "traje": "obrero",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#26324f",
+       "sombreroColor": "#141414"
+      },
+      "acciones": [
+       {
+        "en": "18",
+        "hace": "encoge"
+       },
+       {
+        "en": "used",
+        "hace": "mira_camara"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "later",
+      "a": "f1",
+      "texto": "Still doesn't fit!",
+      "ancho": 250
+     },
+     {
+      "en": "biggest",
+      "a": "f2",
+      "texto": "Here we go again.",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "100 YEARS LATER",
+      "x": 960,
+      "y": 200,
+      "tam": 70
+     },
+     {
+      "en": "18",
+      "texto": "18 OF 48",
+      "x": 960,
+      "y": 400,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-midatlantic",
+    "encuadre": false,
+    "guia": false,
+    "en": "And that",
+    "cam": {
+     "lon": -75.6,
+     "lat": 39.9,
+     "grados": 13
+    },
+    "hasta": {
+     "lon": -75.5,
+     "lat": 39.95,
+     "grados": 14
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "maryland",
+      "color": "naranja",
+      "cara": "susto",
+      "cara_en": "exists",
+      "cara_lugar": [
+       -75.95,
+       38.75
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -76.61,
+      "lat": 39.29,
+      "nombre": "Baltimore",
+      "aro": true
+     }
+    ],
+    "fuegos": [
+     {
+      "en": 0,
+      "lon": -76.61,
+      "lat": 39.29,
+      "tam": 1.2
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Great_Baltimore_Fire",
+  "https://www.nist.gov/publications/major-us-cities-using-national-standard-fire-hydrants-one-century-after-great-0",
+  "https://www.richmondfed.org/publications/research/econ_focus/2015/q4/economic_history"
+ ],
+ "translation_es": "Llegó ayuda a Baltimore, pero las mangueras no encajaban. En febrero de 1904 se desató un incendio en el centro. Washington, Filadelfia y Nueva York mandaron bomberos en tren. Pero los hidrantes de Baltimore usaban otros acoples, así que muchas cuadrillas solo pudieron mirar. El fuego ardió 30 horas y arrasó más de 1.500 edificios. Después, Estados Unidos creó una norma nacional para los hidrantes. Un siglo más tarde, solo 18 de las 48 ciudades más grandes la usaban. Y esa norma existe porque, una mañana de invierno… llegó ayuda a Baltimore, pero las mangueras no encajaban.",
+ "youtube": {
+  "title": "Help came to burning Baltimore, but the hoses didn't fit",
+  "tags": [
+   "history",
+   "great baltimore fire",
+   "baltimore",
+   "1904",
+   "firefighters",
+   "fire hydrants",
+   "standards",
+   "maryland",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}
