@@ -1,0 +1,556 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "In 1833, a Boston man shipped ice to India.",
+  "Frederic Tudor sold frozen pond water to hot places.",
+  "In 1806, much of his first shipment melted on the way.",
+  "So in 1833, he loaded 180 tons onto a ship to Calcutta.",
+  "The trip took four months, all the way around Africa.",
+  "About 100 tons were still frozen when it arrived.",
+  "Tudor became the Ice King.",
+  "Even Thoreau wrote that Calcutta drank from his Walden Pond, all because..."
+ ],
+ "hook": [
+  "BOSTON ICE",
+  "*TO INDIA"
+ ],
+ "comment": "Would you have invested in shipping ice to India?",
+ "badge_line": 2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "sources": [
+  "https://www.nationalgeographic.com/culture/article/frederic-tudor-king-ice",
+  "https://www.americanheritage.com/cold-mine",
+  "https://www.atlasobscura.com/articles/how-did-people-get-ice",
+  "https://www.todayinsci.com/T/Tudor_Frederic/IceTradeAmericaToIndia.htm",
+  "https://www.csmonitor.com/1986/0303/hhis.html",
+  "https://gizmodo.com/the-far-sighted-entrepreneur-who-brought-ice-to-india-i-5988981"
+ ],
+ "translation_es": "En 1833, un hombre de Boston mandó hielo a la India. Frederic Tudor vendía agua de estanque congelada a lugares calurosos. En 1806, gran parte de su primer envío se derritió en el camino. Así que en 1833 cargó 180 toneladas (unas 163 toneladas métricas) en un barco rumbo a Calcuta. El viaje duró cuatro meses, dando toda la vuelta a África. Unas 100 toneladas seguían congeladas cuando llegó. Tudor pasó a ser el Rey del Hielo. Hasta Thoreau escribió que Calcuta bebía de su laguna de Walden, todo porque… en 1833, un hombre de Boston mandó hielo a la India.",
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-india",
+   "--zona",
+   "58",
+   "40",
+   "112",
+   "-2",
+   "--grados-min",
+   "18",
+   "--paises",
+   "IND=india"
+  ],
+  [
+   "--nombre",
+   "ohd-mundo2",
+   "--zona",
+   "-125",
+   "62",
+   "125",
+   "-52",
+   "--grados-min",
+   "50",
+   "--paises",
+   "IND=india",
+   "--regiones",
+   "USA:Massachusetts=massachusetts"
+  ],
+  [
+   "--nombre",
+   "ohd-mass",
+   "--zona",
+   "-78",
+   "47",
+   "-65",
+   "38",
+   "--grados-min",
+   "4",
+   "--regiones",
+   "USA:Massachusetts=massachusetts"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "curiosidad--investigations.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-india",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": 85.5,
+     "lat": 20.0,
+     "grados": 40
+    },
+    "hasta": {
+     "lon": 86.2,
+     "lat": 20.6,
+     "grados": 35
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "india",
+      "color": "naranja",
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       82.8,
+       20.2
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": 88.36,
+      "lat": 22.57,
+      "nombre": "Calcutta",
+      "aro": true
+     }
+    ],
+    "barcos": [
+     {
+      "en": 0.1,
+      "de": [
+       87.0,
+       11.0
+      ],
+      "a": [
+       88.1,
+       21.4
+      ],
+      "d": 2.6,
+      "color": "#2d5ca8",
+      "vela": "#f4efe3"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "India",
+      "lon": 91.3,
+      "lat": 15.5,
+      "cosa": "sol",
+      "tam": 1.0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1833",
+      "texto": "1833",
+      "x": 960,
+      "y": 880,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Frederic",
+    "decorado": "nieve",
+    "actores": [
+     {
+      "q": "tudor",
+      "traje": "mercader",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "sold",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "hot",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "cutter",
+      "traje": "obrero",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "pico",
+      "acciones": [
+       {
+        "en": "frozen",
+        "hace": "piensa"
+       },
+       {
+        "en": "places",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "pond",
+      "a": "cutter",
+      "texto": "So... we sell winter?",
+      "ancho": 280
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mundo2",
+    "encuadre": false,
+    "guia": false,
+    "en": "In 1806",
+    "cam": {
+     "lon": -66.0,
+     "lat": 37.5,
+     "grados": 110
+    },
+    "hasta": {
+     "lon": -66.0,
+     "lat": 37.2,
+     "grados": 106
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "massachusetts",
+      "color": "celeste"
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -71.06,
+      "lat": 42.36,
+      "nombre": "Boston",
+      "aro": true
+     },
+     {
+      "en": "first",
+      "lon": -61.02,
+      "lat": 14.64,
+      "nombre": "Martinique",
+      "aro": true
+     }
+    ],
+    "barcos": [
+     {
+      "en": "1806",
+      "de": [
+       -70.0,
+       41.5
+      ],
+      "a": [
+       -61.6,
+       15.2
+      ],
+      "d": 2.2,
+      "color": "#2d5ca8",
+      "vela": "#f4efe3",
+      "curva": 0.15
+     }
+    ],
+    "iconos": [
+     {
+      "en": "melted",
+      "lon": -53.5,
+      "lat": 22.5,
+      "cosa": "sol",
+      "tam": 1.1
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1806",
+      "texto": "1806",
+      "x": 960,
+      "y": 560,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So in 1833",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "loader",
+      "traje": "obrero",
+      "x": 840,
+      "mira": 1,
+      "lleva": "barril",
+      "acciones": [
+       {
+        "en": "loaded",
+        "hace": "camina",
+        "a": 880
+       },
+       {
+        "en": "Calcutta",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "tudor",
+      "traje": "mercader",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "tons",
+        "hace": "senala",
+        "lado": -1
+       },
+       {
+        "en": "ship",
+        "hace": "orgulloso"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "tons",
+      "cosa": "barril",
+      "x": 960,
+      "y": 880,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "onto",
+      "a": "loader",
+      "texto": "Faster, it's melting!",
+      "ancho": 280
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "180",
+      "texto": "180 TONS",
+      "x": 960,
+      "y": 200,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mundo2",
+    "encuadre": false,
+    "guia": false,
+    "en": "The trip",
+    "cam": {
+     "lon": 0.0,
+     "lat": -15.0,
+     "grados": 130
+    },
+    "hasta": {
+     "lon": 35.0,
+     "lat": -15.0,
+     "grados": 130
+    },
+    "capas": [
+     {
+      "en": "Africa",
+      "id": "india",
+      "color": "naranja"
+     }
+    ],
+    "barcos": [
+     {
+      "en": "months",
+      "de": [
+       19.0,
+       -37.8
+      ],
+      "a": [
+       52.0,
+       -14.0
+      ],
+      "d": 2.0,
+      "color": "#2d5ca8",
+      "vela": "#f4efe3",
+      "curva": 0.1
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "four",
+      "texto": "4 MONTHS",
+      "x": 960,
+      "y": 200,
+      "tam": 84
+     }
+    ],
+    "flechas": [
+     {
+      "en": "trip",
+      "de": [
+       -8.0,
+       0.0
+      ],
+      "a": [
+       17.5,
+       -37.2
+      ],
+      "puntos": true,
+      "color": "#ffffff",
+      "curva": 0.12
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "About 100",
+    "decorado": "ciudad",
+    "actores": [
+     {
+      "q": "buyer",
+      "traje": "noble",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "frozen",
+        "hace": "susto"
+       },
+       {
+        "en": "arrived",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "sailor",
+      "traje": "obrero",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "barril",
+      "acciones": [
+       {
+        "en": "tons",
+        "hace": "orgulloso"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "still",
+      "a": "buyer",
+      "texto": "Finally, a cold drink!",
+      "ancho": 290
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "100",
+      "texto": "100 TONS",
+      "x": 960,
+      "y": 200,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mass",
+    "encuadre": false,
+    "guia": false,
+    "en": "Tudor became",
+    "cam": {
+     "lon": -71.7,
+     "lat": 42.3,
+     "grados": 9.5
+    },
+    "hasta": {
+     "lon": -71.55,
+     "lat": 42.35,
+     "grados": 8
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "massachusetts",
+      "color": "celeste",
+      "cara": "feliz",
+      "cara_en": "became",
+      "cara_lugar": [
+       -72.3,
+       42.3
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": "King",
+      "lon": -72.3,
+      "lat": 42.78,
+      "cosa": "corona",
+      "tam": 1.0
+     },
+     {
+      "en": "wrote",
+      "lon": -71.95,
+      "lat": 41.75,
+      "cosa": "libro",
+      "tam": 0.9
+     }
+    ],
+    "pins": [
+     {
+      "en": "Walden",
+      "lon": -71.338,
+      "lat": 42.44,
+      "nombre": "Walden Pond",
+      "aro": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "Calcutta",
+      "de": [
+       -71.2,
+       42.3
+      ],
+      "a": [
+       -70.55,
+       41.6
+      ],
+      "color": "amarillo",
+      "curva": 0.15
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Ice",
+      "texto": "ICE KING",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   }
+  ]
+ }
+}

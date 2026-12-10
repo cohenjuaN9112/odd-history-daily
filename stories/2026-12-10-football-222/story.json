@@ -1,0 +1,479 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Georgia Tech won a football game 222 to 0.",
+  "In 1916, tiny Cumberland beat Tech at baseball, 22 to 0.",
+  "Tech's coach, John Heisman, yes, the trophy guy, suspected hired pros.",
+  "By fall, Cumberland had dropped football, but the game was still on.",
+  "So a team of students showed up in Atlanta.",
+  "Tech led 126 to 0 at halftime.",
+  "Cumberland never made a single first down.",
+  "After 32 touchdowns, that's how..."
+ ],
+ "hook": [
+  "222 TO 0",
+  "*IN FOOTBALL"
+ ],
+ "comment": "Was Heisman's revenge fair, or way too much?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "sources": [
+  "https://www.smithsonianmag.com/smart-news/in-1916-georgia-tech-beat-cumberland-college-222-to-0-22745905/",
+  "https://www.history.com/this-day-in-history/October-7/lopsided-college-football-games-georgia-tech-cumberland",
+  "https://www.espn.com/classic/s/001007gtech.html",
+  "https://en.wikipedia.org/wiki/1916_Cumberland_vs._Georgia_Tech_football_game"
+ ],
+ "translation_es": "Georgia Tech ganó un partido de fútbol americano 222 a 0. En 1916, la pequeña Cumberland le ganó a Tech al béisbol, 22 a 0. El entrenador de Tech, John Heisman, sí, el del trofeo, sospechaba que habían metido profesionales pagos. Para el otoño, Cumberland había dejado el fútbol americano, pero el partido seguía en pie. Así que un equipo de estudiantes se presentó en Atlanta. Tech ganaba 126 a 0 en el entretiempo. Cumberland no logró ni un solo primer down. Después de 32 touchdowns, así fue como… Georgia Tech ganó un partido de fútbol americano 222 a 0.",
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-tn-ga",
+   "--zona",
+   "-97",
+   "42",
+   "-73",
+   "28",
+   "--grados-min",
+   "8",
+   "--regiones",
+   "USA:Tennessee=tennessee,Georgia=georgia"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--sneaky-snitch.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-tn-ga",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -85.4,
+     "lat": 35.3,
+     "grados": 18
+    },
+    "hasta": {
+     "lon": -85.3,
+     "lat": 35.2,
+     "grados": 16.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "georgia",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -83.6,
+       32.9
+      ]
+     },
+     {
+      "en": 0,
+      "id": "tennessee",
+      "color": "granate",
+      "cara": "susto",
+      "cara_en": "football",
+      "cara_lugar": [
+       -84.6,
+       35.85
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -84.39,
+      "lat": 33.75,
+      "nombre": "Georgia Tech",
+      "aro": true,
+      "izquierda": true
+     },
+     {
+      "en": 0,
+      "lon": -86.29,
+      "lat": 36.21,
+      "nombre": "Cumberland",
+      "aro": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1916",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "cu",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#7a1f2b"
+      },
+      "acciones": [
+       {
+        "en": "beat",
+        "hace": "celebra"
+       },
+       {
+        "en": "22",
+        "hace": "rie"
+       }
+      ]
+     },
+     {
+      "q": "gt",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#c9a227"
+      },
+      "acciones": [
+       {
+        "en": "Tech",
+        "hace": "susto"
+       },
+       {
+        "en": "baseball",
+        "hace": "triste"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "baseball",
+      "a": "gt",
+      "texto": "Who ARE these guys?!",
+      "ancho": 280
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1916",
+      "texto": "1916",
+      "x": 960,
+      "y": 880,
+      "tam": 80
+     },
+     {
+      "en": "22",
+      "texto": "22 – 0",
+      "x": 960,
+      "y": 200,
+      "tam": 96
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "coach John",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "coach",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#c9a227"
+      },
+      "acciones": [
+       {
+        "en": "trophy",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "suspected",
+        "hace": "piensa"
+       },
+       {
+        "en": "pros",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "ringer",
+      "traje": "anciano",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#7a1f2b"
+      },
+      "acciones": [
+       {
+        "en": "hired",
+        "hace": "mira_camara"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "suspected",
+      "a": "ringer",
+      "texto": "I'm a sophomore. Honest.",
+      "ancho": 290
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Heisman",
+      "texto": "HEISMAN",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "By fall",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "manager",
+      "traje": "civil",
+      "x": 960,
+      "mira": 0.3,
+      "colores": {
+       "color": "#7a1f2b"
+      },
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "dropped",
+        "hace": "encoge"
+       },
+       {
+        "en": "still",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "game",
+      "a": "manager",
+      "texto": "Wait, we have to PLAY?",
+      "ancho": 290
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-tn-ga",
+    "encuadre": false,
+    "guia": false,
+    "en": "So a team",
+    "cam": {
+     "lon": -85.2,
+     "lat": 35.9,
+     "grados": 17
+    },
+    "hasta": {
+     "lon": -85.0,
+     "lat": 35.3,
+     "grados": 15.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "tennessee",
+      "color": "granate"
+     },
+     {
+      "en": 0,
+      "id": "georgia",
+      "color": "amarillo",
+      "cara": "malo",
+      "cara_en": "Atlanta",
+      "cara_lugar": [
+       -83.6,
+       32.9
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -86.29,
+      "lat": 36.21,
+      "nombre": "Cumberland"
+     },
+     {
+      "en": "showed",
+      "lon": -84.39,
+      "lat": 33.75,
+      "nombre": "Atlanta",
+      "aro": true
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "team",
+      "de": [
+       -86.2,
+       36.0
+      ],
+      "a": [
+       -84.5,
+       33.95
+      ],
+      "d": 2.2,
+      "color": "granate"
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Tech led",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "gt",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#c9a227"
+      },
+      "acciones": [
+       {
+        "en": "led",
+        "hace": "celebra"
+       },
+       {
+        "en": "never",
+        "hace": "rie"
+       }
+      ]
+     },
+     {
+      "q": "cu",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#7a1f2b"
+      },
+      "acciones": [
+       {
+        "en": "126",
+        "hace": "triste"
+       },
+       {
+        "en": "single",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "halftime",
+      "a": "cu",
+      "texto": "Can we go home now?",
+      "ancho": 280
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "126",
+      "texto": "126 – 0",
+      "x": 960,
+      "y": 200,
+      "tam": 96
+     },
+     {
+      "en": "first",
+      "texto": "0 FIRST DOWNS",
+      "x": 960,
+      "y": 880,
+      "tam": 76
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-tn-ga",
+    "encuadre": false,
+    "guia": false,
+    "en": "After 32",
+    "cam": {
+     "lon": -85.3,
+     "lat": 35.0,
+     "grados": 19
+    },
+    "hasta": {
+     "lon": -85.3,
+     "lat": 35.0,
+     "grados": 17
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "georgia",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": 0.2,
+      "cara_lugar": [
+       -83.5,
+       32.4
+      ]
+     },
+     {
+      "en": 0,
+      "id": "tennessee",
+      "color": "granate",
+      "cara": "muerto",
+      "cara_en": "touchdowns",
+      "cara_lugar": [
+       -84.6,
+       35.85
+      ]
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "32",
+      "texto": "32 TOUCHDOWNS",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     },
+     {
+      "en": "how",
+      "texto": "222 – 0",
+      "x": 960,
+      "y": 760,
+      "tam": 110
+     }
+    ]
+   }
+  ]
+ }
+}
