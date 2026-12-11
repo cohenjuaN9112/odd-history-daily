@@ -1,0 +1,618 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Congress once ran away from its own soldiers.",
+  "In June 1783, about 400 unpaid soldiers surrounded Independence Hall.",
+  "They wanted the back pay they were owed for the Revolutionary War.",
+  "Congress asked Pennsylvania to call out its militia.",
+  "Pennsylvania said no.",
+  "So Congress packed up and moved to a college building in Princeton, New Jersey.",
+  "That scare is one reason the nation's capital is a district outside any state.",
+  "It all started when..."
+ ],
+ "hook": [
+  "CONGRESS",
+  "*RAN AWAY"
+ ],
+ "comment": "Should the capital have stayed in Philadelphia?",
+ "badge_line": 5,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pennsylvania_Mutiny_of_1783",
+  "https://constitutioncenter.org/blog/how-philadelphia-lost-the-nations-capital-to-washington",
+  "https://www.princeton.edu/news/2011/07/04/july-4-milestone-americas-and-princetons-history",
+  "https://history.state.gov/departmenthistory/buildings/section8"
+ ],
+ "translation_es": "El Congreso una vez huyó de sus propios soldados. En junio de 1783, unos 400 soldados impagos rodearon el Independence Hall. Querían la paga atrasada que se les debía por la Guerra de la Independencia. El Congreso le pidió a Pensilvania que llamara a su milicia. Pensilvania dijo que no. Así que el Congreso juntó sus cosas y se mudó a un edificio universitario en Princeton, Nueva Jersey. Ese susto es una de las razones por las que la capital del país es un distrito que no pertenece a ningún estado. Todo empezó cuando… el Congreso una vez huyó de sus propios soldados.",
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-1783",
+   "--zona",
+   "-88",
+   "46",
+   "-66",
+   "35",
+   "--grados-min",
+   "3.3",
+   "--regiones",
+   "USA:Pennsylvania=pensilvania,New Jersey=nuevajersey,Maryland=maryland,Virginia=virginia,District of Columbia=dc,Delaware=delaware"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--sneaky-snitch.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-1783",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -75.4,
+     "lat": 40.2,
+     "grados": 11
+    },
+    "hasta": {
+     "lon": -75.3,
+     "lat": 40.15,
+     "grados": 10
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "pensilvania",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": 0.2,
+      "cara_lugar": [
+       -76.3,
+       40.55
+      ]
+     },
+     {
+      "en": 0,
+      "id": "nuevajersey",
+      "color": "verde",
+      "cara": "susto",
+      "cara_en": "ran",
+      "cara_lugar": [
+       -74.45,
+       39.75
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -75.1652,
+      "lat": 39.9526,
+      "nombre": "Philadelphia",
+      "aro": true,
+      "izquierda": true
+     },
+     {
+      "en": "away",
+      "lon": -74.6672,
+      "lat": 40.3573,
+      "nombre": "Princeton"
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "own",
+      "de": [
+       -76.7,
+       40.1
+      ],
+      "a": [
+       -75.35,
+       39.97
+      ],
+      "d": 1.0,
+      "color": "#2d4a8a"
+     }
+    ],
+    "flechas": [
+     {
+      "en": "ran",
+      "de": [
+       -75.1,
+       40.0
+      ],
+      "a": [
+       -74.7,
+       40.3
+      ],
+      "color": "amarillo",
+      "curva": 0.2
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In June",
+    "decorado": "ciudad",
+    "actores": [
+     {
+      "q": "sold1",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "lleva": "fusil",
+      "colores": {
+       "color": "#2d4a8a"
+      },
+      "acciones": [
+       {
+        "en": "unpaid",
+        "hace": "enfada"
+       },
+       {
+        "en": "Independence",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "sold2",
+      "traje": "colono",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "fusil",
+      "colores": {
+       "color": "#2d4a8a"
+      },
+      "acciones": [
+       {
+        "en": "400",
+        "hace": "jarras"
+       },
+       {
+        "en": "surrounded",
+        "hace": "enfada"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "unpaid",
+      "a": "sold1",
+      "texto": "Payday, anyone?",
+      "ancho": 260
+     },
+     {
+      "en": "Independence",
+      "a": "sold2",
+      "texto": "Nobody leaves!",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "tipo": "titular",
+      "texto": "JUNE 1783",
+      "x": 960,
+      "y": 200,
+      "tam": 84
+     },
+     {
+      "en": "400",
+      "tipo": "titular",
+      "texto": "400 SOLDIERS",
+      "x": 960,
+      "y": 200,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "They wanted",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "sold",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "lleva": "saco",
+      "colores": {
+       "color": "#2d4a8a"
+      },
+      "acciones": [
+       {
+        "en": "wanted",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "Revolutionary",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "deleg",
+      "traje": "noble",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#5a3a2a"
+      },
+      "acciones": [
+       {
+        "en": "back",
+        "hace": "susto"
+       },
+       {
+        "en": "owed",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "pay",
+      "cosa": "moneda",
+      "x": 960,
+      "y": 880,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "owed",
+      "a": "deleg",
+      "texto": "Uh... next Tuesday?",
+      "ancho": 270
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "pay",
+      "tipo": "titular",
+      "texto": "BACK PAY",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-1783",
+    "encuadre": false,
+    "guia": false,
+    "en": "Congress asked",
+    "cam": {
+     "lon": -76.6,
+     "lat": 40.6,
+     "grados": 15
+    },
+    "hasta": {
+     "lon": -76.75,
+     "lat": 40.55,
+     "grados": 13.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "pensilvania",
+      "color": "rojo",
+      "etiqueta": "PENNSYLVANIA",
+      "cara": "malo",
+      "cara_en": "said",
+      "cara_lugar": [
+       -77.2,
+       40.0
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -75.1652,
+      "lat": 39.9526,
+      "nombre": "Philadelphia",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "asked",
+      "lon": -75.9,
+      "lat": 41.3,
+      "cosa": "pergamino",
+      "tam": 0.9
+     },
+     {
+      "en": "militia",
+      "lon": -78.0,
+      "lat": 39.45,
+      "cosa": "fusil",
+      "tam": 0.9
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "no",
+      "texto": "NO!",
+      "x": 960,
+      "y": 760,
+      "tam": 130,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So Congress",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "d1",
+      "traje": "noble",
+      "x": 860,
+      "mira": 1,
+      "lleva": "libro",
+      "colores": {
+       "color": "#5a3a2a"
+      },
+      "acciones": [
+       {
+        "en": "packed",
+        "hace": "camina",
+        "a": 1000
+       }
+      ]
+     },
+     {
+      "q": "d2",
+      "traje": "noble",
+      "x": 1060,
+      "mira": 1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "Congress",
+        "hace": "susto"
+       },
+       {
+        "en": "moved",
+        "hace": "camina",
+        "a": 1180
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "packed",
+      "a": "d1",
+      "texto": "Walk faster!",
+      "ancho": 220
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-1783",
+    "encuadre": false,
+    "guia": false,
+    "en": "a college",
+    "cam": {
+     "lon": -74.95,
+     "lat": 40.35,
+     "grados": 7
+    },
+    "hasta": {
+     "lon": -74.9,
+     "lat": 40.3,
+     "grados": 6.2
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "pensilvania",
+      "color": "rojo"
+     },
+     {
+      "en": 0,
+      "id": "nuevajersey",
+      "color": "verde",
+      "cara": "feliz",
+      "cara_en": "Princeton",
+      "cara_lugar": [
+       -74.45,
+       39.85
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -75.1652,
+      "lat": 39.9526,
+      "nombre": "Philadelphia",
+      "izquierda": true
+     },
+     {
+      "en": "college",
+      "lon": -74.6672,
+      "lat": 40.3573,
+      "nombre": "Princeton",
+      "aro": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       -75.12,
+       39.99
+      ],
+      "a": [
+       -74.7,
+       40.33
+      ],
+      "color": "amarillo",
+      "curva": 0.2
+     }
+    ],
+    "iconos": [
+     {
+      "en": "building",
+      "lon": -74.35,
+      "lat": 40.62,
+      "cosa": "libro",
+      "tam": 0.8
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-1783",
+    "encuadre": false,
+    "guia": false,
+    "en": "That scare",
+    "cam": {
+     "lon": -77.1,
+     "lat": 38.95,
+     "grados": 8
+    },
+    "hasta": {
+     "lon": -77.05,
+     "lat": 38.92,
+     "grados": 6.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "maryland",
+      "color": "verde",
+      "cara": "susto",
+      "cara_en": "reason",
+      "cara_lugar": [
+       -76.85,
+       39.35
+      ]
+     },
+     {
+      "en": 0,
+      "id": "virginia",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "capital",
+      "cara_lugar": [
+       -77.5,
+       37.95
+      ]
+     },
+     {
+      "en": "district",
+      "id": "dc",
+      "color": "amarillo"
+     }
+    ],
+    "pins": [
+     {
+      "en": "capital",
+      "lon": -77.0369,
+      "lat": 38.9072,
+      "nombre": "Washington, D.C.",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "outside",
+      "texto": "NO STATE",
+      "x": 960,
+      "y": 760,
+      "tam": 100,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "It all",
+    "decorado": "ciudad",
+    "actores": [
+     {
+      "q": "deleg",
+      "traje": "noble",
+      "x": 860,
+      "mira": -1,
+      "colores": {
+       "color": "#5a3a2a"
+      },
+      "acciones": [
+       {
+        "en": "all",
+        "hace": "susto"
+       },
+       {
+        "en": "started",
+        "hace": "sale",
+        "a": 400
+       }
+      ]
+     },
+     {
+      "q": "sold",
+      "traje": "colono",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "fusil",
+      "colores": {
+       "color": "#2d4a8a"
+      },
+      "acciones": [
+       {
+        "en": "It",
+        "hace": "enfada"
+       },
+       {
+        "en": "when",
+        "hace": "senala",
+        "lado": -1
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "started",
+      "a": "sold",
+      "texto": "Hey! Our money!",
+      "ancho": 240
+     }
+    ]
+   }
+  ]
+ }
+}

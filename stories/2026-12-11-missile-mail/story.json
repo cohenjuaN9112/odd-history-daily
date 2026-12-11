@@ -1,0 +1,648 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "In 1959, America mailed letters by missile.",
+  "The submarine USS Barbero fired a Regulus cruise missile off Florida.",
+  "Instead of a warhead, it carried 3,000 letters.",
+  "They were addressed to the President, members of Congress and governors.",
+  "Twenty-two minutes later, it landed at a Navy air station near Jacksonville.",
+  "The envelopes still carried ordinary four-cent stamps.",
+  "The Postmaster General predicted missiles would carry mail before man reached the moon.",
+  "Man reached the moon first, and only once..."
+ ],
+ "hook": [
+  "MAIL BY",
+  "*MISSILE"
+ ],
+ "comment": "Would you trust a missile with your mail?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "sources": [
+  "https://postalmuseum.si.edu/exhibition/oddly-interesting-things-that-carried-the-mail/cruise-missile-mail",
+  "https://postalmuseum.si.edu/firing-letters-the-60th-anniversary-of-missile-mail",
+  "https://postalmuseum.si.edu/collections/object-spotlight/regulus-missile-mail-letter",
+  "https://about.usps.com/who/profile/history/pdf/missile-mail.pdf",
+  "https://www.cbsnews.com/news/almanac-mail-by-missile",
+  "https://www.smithsonianmag.com/smart-news/mail-delivery-rocket-never-took-180963557/",
+  "https://www.mentalfloss.com/article/563385/when-us-postal-service-attempted-deliver-mail-missile"
+ ],
+ "translation_es": "En 1959, Estados Unidos mandó cartas por misil. El submarino USS Barbero disparó un misil crucero Regulus frente a la costa de Florida. En vez de una ojiva, llevaba 3.000 cartas. Estaban dirigidas al Presidente, a miembros del Congreso y a gobernadores. Veintidós minutos después, aterrizó en una base aérea de la Marina cerca de Jacksonville. Los sobres igual llevaban estampillas comunes de cuatro centavos. El Director General de Correos predijo que los misiles llevarían el correo antes de que el hombre llegara a la Luna. El hombre llegó primero a la Luna, y solo una vez… en 1959, Estados Unidos mandó cartas por misil.",
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-florida",
+   "--zona",
+   "-90",
+   "35",
+   "-72",
+   "25",
+   "--grados-min",
+   "3.5",
+   "--regiones",
+   "USA:Florida=florida"
+  ],
+  [
+   "--nombre",
+   "ohd-usa59",
+   "--zona",
+   "-135",
+   "54",
+   "-58",
+   "17",
+   "--grados-min",
+   "18",
+   "--paises",
+   "USA=usa",
+   "--regiones",
+   "USA:Florida=florida"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "industrial--americana.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-florida",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -80.9,
+     "lat": 29.6,
+     "grados": 14
+    },
+    "hasta": {
+     "lon": -80.8,
+     "lat": 29.7,
+     "grados": 12.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "florida",
+      "color": "naranja",
+      "cara": "susto",
+      "cara_en": 0.2,
+      "cara_lugar": [
+       -81.7,
+       28.6
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -81.656,
+      "lat": 30.332,
+      "nombre": "Jacksonville"
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0.1,
+      "lon": -79.8,
+      "lat": 30.2,
+      "cosa": "submarino",
+      "tam": 0.7
+     },
+     {
+      "en": "missile",
+      "lon": -80.6,
+      "lat": 30.75,
+      "cosa": "avion",
+      "tam": 0.6
+     }
+    ],
+    "flechas": [
+     {
+      "en": "mailed",
+      "de": [
+       -79.89999999999999,
+       30.4
+      ],
+      "a": [
+       -81.37400000000001,
+       30.442
+      ],
+      "color": "amarillo",
+      "curva": -0.3
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1959",
+      "x": 960,
+      "y": 880,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "The submarine",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "sailor",
+      "traje": "soldado_usa",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#1f2f4f"
+      },
+      "acciones": [
+       {
+        "en": "Barbero",
+        "hace": "piensa"
+       },
+       {
+        "en": "fired",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "officer",
+      "traje": "general",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#1f2f4f",
+       "sombreroColor": "#1f2f4f"
+      },
+      "acciones": [
+       {
+        "en": "fired",
+        "hace": "senala",
+        "lado": -1
+       },
+       {
+        "en": "Florida",
+        "hace": "orgulloso"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "fired",
+      "a": "sailor",
+      "texto": "Fire the... mail?",
+      "ancho": 250
+     },
+     {
+      "en": "missile",
+      "a": "officer",
+      "texto": "Special delivery!",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "submarine",
+      "tipo": "titular",
+      "texto": "USS BARBERO",
+      "x": 960,
+      "y": 200,
+      "tam": 84
+     }
+    ],
+    "barco": "submarino"
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Instead of",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "sailor",
+      "traje": "soldado_usa",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#1f2f4f"
+      },
+      "acciones": [
+       {
+        "en": "warhead",
+        "hace": "encoge"
+       }
+      ]
+     },
+     {
+      "q": "clerk",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "saco",
+      "acciones": [
+       {
+        "en": "carried",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "letters",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "warhead",
+      "cosa": "bomba",
+      "x": 900,
+      "y": 880,
+      "salta": -90
+     },
+     {
+      "en": "carried",
+      "cosa": "saco",
+      "x": 1010,
+      "y": 890,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "warhead",
+      "a": "sailor",
+      "texto": "No boom today?",
+      "ancho": 240
+     },
+     {
+      "en": "letters",
+      "a": "clerk",
+      "texto": "Just bills!",
+      "ancho": 200
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "carried",
+      "tipo": "titular",
+      "texto": "3,000 LETTERS",
+      "x": 960,
+      "y": 200,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-usa59",
+    "encuadre": false,
+    "guia": false,
+    "en": "They were",
+    "cam": {
+     "lon": -79.5,
+     "lat": 36.4,
+     "grados": 40
+    },
+    "hasta": {
+     "lon": -79.3,
+     "lat": 36.6,
+     "grados": 38
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "florida",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "addressed",
+      "cara_lugar": [
+       -82.0,
+       29.4
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "President",
+      "lon": -77.037,
+      "lat": 38.907,
+      "nombre": "Washington, D.C.",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "addressed",
+      "de": [
+       -81.424,
+       30.692
+      ],
+      "a": [
+       -77.137,
+       38.507
+      ],
+      "color": "amarillo",
+      "curva": 0.2
+     }
+    ],
+    "iconos": [
+     {
+      "en": "Congress",
+      "lon": -75.73700000000001,
+      "lat": 37.706999999999994,
+      "cosa": "pergamino",
+      "tam": 0.8
+     },
+     {
+      "en": "governors",
+      "lon": -84.388,
+      "lat": 33.749,
+      "cosa": "pergamino",
+      "tam": 0.55
+     },
+     {
+      "en": "governors",
+      "lon": -81.035,
+      "lat": 34.0,
+      "cosa": "pergamino",
+      "tam": 0.55
+     },
+     {
+      "en": "governors",
+      "lon": -78.639,
+      "lat": 35.78,
+      "cosa": "pergamino",
+      "tam": 0.55
+     },
+     {
+      "en": "governors",
+      "lon": -84.281,
+      "lat": 30.438,
+      "cosa": "pergamino",
+      "tam": 0.55
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-florida",
+    "encuadre": false,
+    "guia": false,
+    "en": 15.0,
+    "cam": {
+     "lon": -80.75,
+     "lat": 30.2,
+     "grados": 8.5
+    },
+    "hasta": {
+     "lon": -80.8,
+     "lat": 30.22,
+     "grados": 8
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "florida",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "landed",
+      "cara_lugar": [
+       -81.6,
+       29.75
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "landed",
+      "lon": -81.424,
+      "lat": 30.392,
+      "nombre": "Mayport",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -79.8,
+      "lat": 30.2,
+      "cosa": "submarino",
+      "tam": 0.8
+     },
+     {
+      "en": "landed",
+      "lon": -81.12400000000001,
+      "lat": 30.742,
+      "cosa": "avion",
+      "tam": 0.6
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       -79.89999999999999,
+       30.349999999999998
+      ],
+      "a": [
+       -81.34400000000001,
+       30.442
+      ],
+      "color": "amarillo",
+      "curva": -0.3
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "minutes",
+      "tipo": "titular",
+      "texto": "22 MINUTES",
+      "x": 960,
+      "y": 820,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "The envelopes",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "clerk",
+      "traje": "civil",
+      "x": 900,
+      "mira": 0.4,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "still",
+        "hace": "piensa"
+       },
+       {
+        "en": "stamps",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "stamps",
+      "cosa": "moneda",
+      "x": 1080,
+      "y": 900,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "ordinary",
+      "a": "clerk",
+      "texto": "Not even airmail?",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "stamps",
+      "tipo": "titular",
+      "texto": "4 CENTS",
+      "x": 960,
+      "y": 200,
+      "tam": 96
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-usa59",
+    "encuadre": false,
+    "guia": false,
+    "en": "The Postmaster",
+    "corte": 1350,
+    "corte_hasta": 600,
+    "cam": {
+     "lon": -96,
+     "lat": 37.5,
+     "grados": 70
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "amarillo",
+      "op": 0.6,
+      "cara": "feliz",
+      "cara_en": "predicted",
+      "cara_lugar": [
+       -92,
+       36.5
+      ]
+     }
+    ],
+    "flechas": [
+     {
+      "en": "missiles",
+      "de": [
+       -74.0,
+       40.7
+      ],
+      "a": [
+       -122.4,
+       37.8
+      ],
+      "color": "rojo",
+      "curva": 0.2
+     },
+     {
+      "en": "carry",
+      "de": [
+       -87.6,
+       41.9
+      ],
+      "a": [
+       -80.2,
+       25.8
+      ],
+      "color": "rojo",
+      "curva": 0.2
+     },
+     {
+      "en": "mail",
+      "de": [
+       -95.4,
+       29.8
+      ],
+      "a": [
+       -122.3,
+       47.6
+      ],
+      "color": "rojo",
+      "curva": -0.2
+     }
+    ],
+    "iconos": [
+     {
+      "en": "missiles",
+      "lon": -98,
+      "lat": 41.8,
+      "cosa": "avion",
+      "tam": 0.8
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Man reached the moon first",
+    "decorado": "campo",
+    "noche": true,
+    "corte": 1400,
+    "actores": [
+     {
+      "q": "old",
+      "traje": "civil",
+      "x": 1300,
+      "mira": 1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "moon",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "only",
+        "hace": "encoge"
+       }
+      ],
+      "s": 0.8
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "first",
+      "a": "old",
+      "texto": "Where's my rocket mail?",
+      "ancho": 280
+     }
+    ]
+   }
+  ]
+ }
+}
