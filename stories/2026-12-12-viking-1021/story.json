@@ -1,0 +1,730 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "We know Vikings were in America in exactly 1021.",
+  "Their camp sits on the northern tip of Newfoundland.",
+  "Wood there was cut with metal blades, which locals didn't make.",
+  "The clue came from space: a huge solar storm in 992.",
+  "It left a mark in the tree rings of that year.",
+  "In the Viking wood, that mark sat 29 rings from the bark.",
+  "So the trees were cut in 1021, 471 years before Columbus.",
+  "Which means, thanks to the sun..."
+ ],
+ "hook": [
+  "VIKINGS IN",
+  "*AMERICA"
+ ],
+ "comment": "Which history mystery should science solve next?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "sources": [
+  "https://www.rug.nl/research/centre-for-isotope-research/echoes/media/news/2021/europeans-in-the-americas-1000-years-ago",
+  "https://www.nationalgeographic.com/history/article/ancient-solar-storm-pinpoints-viking-settlement-americas-exactly-1000-years-ago",
+  "https://www.cbsnews.com/news/vikings-north-america-470-years-before-christopher-columbus",
+  "https://amp.cnn.com/cnn/2021/10/20/world/vikings-arrival-americas-scn"
+ ],
+ "translation_es": "Sabemos que los vikingos estuvieron en América exactamente en 1021. Su campamento está en la punta norte de Terranova. Ahí apareció madera cortada con hojas de metal, algo que los locales no fabricaban. La pista vino del espacio: una enorme tormenta solar en el año 992. Dejó una marca en los anillos de los árboles de ese año. En la madera vikinga, esa marca estaba a 29 anillos de la corteza. O sea que los árboles se cortaron en 1021, 471 años antes de Colón. Lo que significa que, gracias al sol… sabemos que los vikingos estuvieron en América exactamente en 1021.",
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-natl",
+   "--zona",
+   "-118",
+   "66",
+   "-14",
+   "8",
+   "--grados-min",
+   "24",
+   "--paises",
+   "CAN=canada,GRL=groenlandia,BHS=bahamas,USA=usa",
+   "--regiones",
+   "CAN:Newfoundland and Labrador=nl"
+  ],
+  [
+   "--nombre",
+   "ohd-terranova",
+   "--zona",
+   "-70",
+   "57",
+   "-42",
+   "43.5",
+   "--grados-min",
+   "7.5",
+   "--regiones",
+   "CAN:Newfoundland and Labrador=nl"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "medieval--lord-of-the-land.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-natl",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -54.5,
+     "lat": 53.8,
+     "grados": 50
+    },
+    "hasta": {
+     "lon": -55,
+     "lat": 53.2,
+     "grados": 44
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "isla",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -56.3,
+       48.9
+      ]
+     },
+     {
+      "en": 0,
+      "id": "groenlandia",
+      "color": "verde",
+      "op": 0.6
+     }
+    ],
+    "barcos": [
+     {
+      "en": 0,
+      "de": [
+       -49.0,
+       57.3
+      ],
+      "a": [
+       -55.0,
+       52.1
+      ],
+      "d": 2.8,
+      "flota": 3,
+      "color": "#6b4425",
+      "vela": "#b03a2e",
+      "curva": 0.15
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1021",
+      "tipo": "titular",
+      "texto": "1021",
+      "x": 960,
+      "y": 760,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-terranova",
+    "encuadre": false,
+    "guia": false,
+    "en": "Their camp",
+    "cam": {
+     "lon": -56.2,
+     "lat": 50.6,
+     "grados": 22
+    },
+    "hasta": {
+     "lon": -55.9,
+     "lat": 51.3,
+     "grados": 15
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "isla",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "camp",
+      "cara_lugar": [
+       -56.5,
+       50.35
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "tip",
+      "lon": -55.53,
+      "lat": 51.6,
+      "nombre": "Viking camp",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "northern",
+      "lon": -55.0,
+      "lat": 52.05,
+      "cosa": "escudo",
+      "tam": 0.5
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Wood there",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "watch",
+      "traje": "vikingo",
+      "x": 1420,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "metal",
+        "hace": "piensa"
+       },
+       {
+        "en": "locals",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "chop",
+      "traje": "vikingo",
+      "x": 1620,
+      "mira": 1,
+      "lleva": "pico",
+      "acciones": [
+       {
+        "en": "cut",
+        "hace": "ataca"
+       },
+       {
+        "en": "blades",
+        "hace": "ataca"
+       },
+       {
+        "en": "make",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "cut",
+      "a": "watch",
+      "texto": "Leave no trace!",
+      "ancho": 250
+     },
+     {
+      "en": "locals",
+      "a": "chop",
+      "texto": "Oops. Too late.",
+      "ancho": 240
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-natl",
+    "encuadre": false,
+    "guia": false,
+    "en": "The clue",
+    "cam": {
+     "lon": -53,
+     "lat": 57,
+     "grados": 60
+    },
+    "hasta": {
+     "lon": -53,
+     "lat": 57.2,
+     "grados": 56
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "isla",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "992",
+      "cara_lugar": [
+       -56.3,
+       48.9
+      ]
+     },
+     {
+      "en": 0,
+      "id": "labrador",
+      "color": "naranja",
+      "op": 0.75,
+      "cara": "susto",
+      "cara_en": "storm",
+      "cara_lugar": [
+       -60.0,
+       54.0
+      ]
+     },
+     {
+      "en": 0,
+      "id": "groenlandia",
+      "color": "verde",
+      "op": 0.6
+     }
+    ],
+    "iconos": [
+     {
+      "en": "space",
+      "lon": -53,
+      "lat": 58.2,
+      "cosa": "sol",
+      "tam": 1.6
+     }
+    ],
+    "flechas": [
+     {
+      "en": "huge",
+      "de": [
+       -54.2,
+       57.0
+      ],
+      "a": [
+       -55.8,
+       51.4
+      ],
+      "color": "amarillo",
+      "curva": 0.15
+     },
+     {
+      "en": "solar",
+      "de": [
+       -51.5,
+       58.6
+      ],
+      "a": [
+       -45.8,
+       59.9
+      ],
+      "color": "amarillo",
+      "curva": -0.2
+     },
+     {
+      "en": "storm",
+      "de": [
+       -54.8,
+       57.9
+      ],
+      "a": [
+       -59.3,
+       55.6
+      ],
+      "color": "amarillo",
+      "curva": -0.2
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "992",
+      "tipo": "titular",
+      "texto": "992",
+      "x": 960,
+      "y": 760,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "It left",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "sci",
+      "traje": "civil_mujer",
+      "x": 340,
+      "mira": -1,
+      "lleva": "libro",
+      "acciones": [
+       {
+        "en": "mark",
+        "hace": "senala",
+        "lado": -1
+       },
+       {
+        "en": "year",
+        "hace": "orgulloso"
+       }
+      ]
+     },
+     {
+      "q": "pal",
+      "traje": "civil",
+      "x": 520,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "tree",
+        "hace": "piensa"
+       },
+       {
+        "en": "year",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "mark",
+      "a": "sci",
+      "texto": "Trees keep diaries!",
+      "ancho": 250
+     },
+     {
+      "en": "year",
+      "a": "pal",
+      "texto": "Nosy trees.",
+      "ancho": 200
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In the Viking",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "sci",
+      "traje": "civil_mujer",
+      "x": 840,
+      "mira": 1,
+      "lleva": "libro",
+      "acciones": [
+       {
+        "en": "wood",
+        "hace": "piensa"
+       },
+       {
+        "en": "rings",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "pal",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "sat",
+        "hace": "asiente"
+       },
+       {
+        "en": "bark",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "cosas": [],
+    "bocadillos": [
+     {
+      "en": "sat",
+      "a": "sci",
+      "texto": "...27, 28, 29!",
+      "ancho": 230
+     },
+     {
+      "en": "bark",
+      "a": "pal",
+      "texto": "Science, baby!",
+      "ancho": 220
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "29",
+      "tipo": "titular",
+      "texto": "29 RINGS",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-natl",
+    "encuadre": false,
+    "guia": false,
+    "en": "So the trees",
+    "cam": {
+     "lon": -60,
+     "lat": 47.5,
+     "grados": 46
+    },
+    "hasta": {
+     "lon": -66,
+     "lat": 37,
+     "grados": 100
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "isla",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "cut",
+      "cara_lugar": [
+       -56.3,
+       48.9
+      ]
+     },
+     {
+      "en": "Columbus",
+      "id": "bahamas",
+      "color": "amarillo"
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -55.53,
+      "lat": 51.6,
+      "nombre": "Vikings",
+      "aro": true,
+      "izquierda": true
+     },
+     {
+      "en": "Columbus",
+      "lon": -74.5,
+      "lat": 24.05,
+      "nombre": "Columbus",
+      "aro": true
+     }
+    ],
+    "barcos": [
+     {
+      "en": "before",
+      "de": [
+       -50,
+       28
+      ],
+      "a": [
+       -73.8,
+       24.6
+      ],
+      "d": 1.6,
+      "flota": 3,
+      "curva": 0.1
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1021",
+      "tipo": "titular",
+      "texto": "1021",
+      "x": 960,
+      "y": 760,
+      "tam": 110
+     },
+     {
+      "en": "471",
+      "tipo": "titular",
+      "texto": "471 YEARS",
+      "x": 960,
+      "y": 600,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Which means",
+    "decorado": "nieve",
+    "actores": [
+     {
+      "q": "v1",
+      "traje": "vikingo",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "means",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "v2",
+      "traje": "vikingo",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "sun",
+        "hace": "saluda"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "thanks",
+      "cosa": "sol",
+      "x": 960,
+      "y": 860,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "means",
+      "a": "v1",
+      "texto": "Saga confirmed!",
+      "ancho": 240
+     },
+     {
+      "en": "sun",
+      "a": "v2",
+      "texto": "Best. Clue. Ever.",
+      "ancho": 240
+     }
+    ]
+   }
+  ]
+ },
+ "partir": {
+  "ohd-natl": {
+   "nl": {
+    "isla": {
+     "dentro_de": [
+      [
+       -60.5,
+       46.0
+      ],
+      [
+       -60.5,
+       48.5
+      ],
+      [
+       -59.0,
+       49.5
+      ],
+      [
+       -57.6,
+       50.9
+      ],
+      [
+       -57.0,
+       51.3
+      ],
+      [
+       -56.6,
+       51.45
+      ],
+      [
+       -56.2,
+       51.62
+      ],
+      [
+       -55.9,
+       51.72
+      ],
+      [
+       -55.2,
+       51.78
+      ],
+      [
+       -51.0,
+       51.78
+      ],
+      [
+       -51.0,
+       46.0
+      ]
+     ]
+    },
+    "labrador": {
+     "resto": true
+    }
+   }
+  },
+  "ohd-terranova": {
+   "nl": {
+    "isla": {
+     "dentro_de": [
+      [
+       -60.5,
+       46.0
+      ],
+      [
+       -60.5,
+       48.5
+      ],
+      [
+       -59.0,
+       49.5
+      ],
+      [
+       -57.6,
+       50.9
+      ],
+      [
+       -57.0,
+       51.3
+      ],
+      [
+       -56.6,
+       51.45
+      ],
+      [
+       -56.2,
+       51.62
+      ],
+      [
+       -55.9,
+       51.72
+      ],
+      [
+       -55.2,
+       51.78
+      ],
+      [
+       -51.0,
+       51.78
+      ],
+      [
+       -51.0,
+       46.0
+      ]
+     ]
+    },
+    "labrador": {
+     "resto": true
+    }
+   }
+  }
+ }
+}

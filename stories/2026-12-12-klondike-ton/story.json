@@ -1,0 +1,751 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Canada made gold hunters carry a ton of supplies.",
+  "In 1897, news of Klondike gold started a stampede.",
+  "To prevent starvation, everyone needed a year's worth of food and gear.",
+  "Mounties at the border enforced the rule.",
+  "So they hauled it up the icy Chilkoot Pass, in dozens of trips.",
+  "About 100,000 people set out, but only around 30,000 made it.",
+  "By then, locals had already claimed the richest ground.",
+  "Many went home broke, and that's after..."
+ ],
+ "hook": [
+  "HAUL A TON",
+  "*FOR GOLD"
+ ],
+ "comment": "Would you have hauled a ton for a shot at gold?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "sources": [
+  "https://home.nps.gov/klgo/learn/historyculture/tonofgoods.htm",
+  "https://www.nps.gov/klgo/learn/goldrush.htm",
+  "https://www.history.com/articles/the-last-great-gold-rush",
+  "https://en.wikipedia.org/wiki/Klondike_Gold_Rush",
+  "https://en.wikipedia.org/wiki/Chilkoot_Pass"
+ ],
+ "translation_es": "Canadá obligó a los buscadores de oro a cargar una tonelada de provisiones. En 1897, la noticia del oro del Klondike desató una estampida. Para que nadie se muriera de hambre, cada uno tenía que llevar comida y equipo para un año entero. La Policía Montada hacía cumplir la regla en la frontera. Así que lo subían por el helado paso Chilkoot, en decenas de viajes. Salieron unas 100.000 personas, pero solo llegaron unas 30.000. Para entonces, los de la zona ya se habían quedado con los mejores terrenos. Muchos volvieron a casa fundidos, y eso que antes… Canadá los obligó a cargar una tonelada de provisiones.",
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-yukon",
+   "--zona",
+   "-166",
+   "68",
+   "-94",
+   "41",
+   "--grados-min",
+   "16.5",
+   "--regiones",
+   "USA:Alaska=alaska,Washington=washington",
+   "--regiones",
+   "CAN:Yukon=yukon,British Columbia=bc"
+  ],
+  [
+   "--nombre",
+   "ohd-chilkoot",
+   "--zona",
+   "-139.5",
+   "61",
+   "-131",
+   "58.3",
+   "--grados-min",
+   "3.3",
+   "--regiones",
+   "USA:Alaska=alaska",
+   "--regiones",
+   "CAN:Yukon=yukon,British Columbia=bc"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "industrial--americana.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-yukon",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -137,
+     "lat": 61.2,
+     "grados": 32
+    },
+    "hasta": {
+     "lon": -136.5,
+     "lat": 60.9,
+     "grados": 30
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "yukon",
+      "color": "rojo",
+      "cara": "malo",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -136.0,
+       62.4
+      ],
+      "op": 0.85
+     },
+     {
+      "en": 0,
+      "id": "bc",
+      "color": "rojo",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "alaska",
+      "color": "amarillo",
+      "op": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "en": "gold",
+      "lon": -135.31,
+      "lat": 59.45,
+      "nombre": "Skagway",
+      "izquierda": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "carry",
+      "lon": -134.6,
+      "lat": 59.85,
+      "cosa": "saco",
+      "tam": 0.7
+     },
+     {
+      "en": "ton",
+      "lon": -133.9,
+      "lat": 59.75,
+      "cosa": "barril",
+      "tam": 0.6
+     },
+     {
+      "en": "supplies",
+      "lon": -134.25,
+      "lat": 60.15,
+      "cosa": "saco",
+      "tam": 0.6
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "ton",
+      "tipo": "titular",
+      "texto": "1 TON",
+      "x": 960,
+      "y": 600,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-yukon",
+    "encuadre": false,
+    "guia": false,
+    "en": "In 1897",
+    "cam": {
+     "lon": -128,
+     "lat": 57,
+     "grados": 68
+    },
+    "hasta": {
+     "lon": -128.3,
+     "lat": 57.3,
+     "grados": 64
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "yukon",
+      "color": "rojo",
+      "op": 0.85
+     },
+     {
+      "en": 0,
+      "id": "bc",
+      "color": "rojo",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "alaska",
+      "color": "amarillo",
+      "op": 0.5,
+      "cara": "susto",
+      "cara_en": "stampede",
+      "cara_lugar": [
+       -133.0,
+       56.4
+      ]
+     },
+     {
+      "en": 0,
+      "id": "washington",
+      "color": "verde",
+      "op": 0.7
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -122.33,
+      "lat": 47.61,
+      "nombre": "Seattle",
+      "izquierda": true
+     },
+     {
+      "en": "Klondike",
+      "lon": -135.31,
+      "lat": 59.45,
+      "nombre": "Skagway"
+     }
+    ],
+    "barcos": [
+     {
+      "en": "started",
+      "de": [
+       -124.6,
+       48.4
+      ],
+      "a": [
+       -135.0,
+       58.9
+      ],
+      "d": 1.4,
+      "flota": 4,
+      "color": "#3b3b3b",
+      "vela": "#f4efe3",
+      "curva": -0.15
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1897",
+      "tipo": "titular",
+      "texto": "1897",
+      "x": 960,
+      "y": 760,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "To prevent",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "miner",
+      "traje": "minero",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "needed",
+        "hace": "piensa"
+       },
+       {
+        "en": "worth",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "shop",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "food",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "gear",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "food",
+      "cosa": "saco",
+      "x": 930,
+      "y": 890,
+      "salta": -90
+     },
+     {
+      "en": "food",
+      "cosa": "barril",
+      "x": 1000,
+      "y": 890,
+      "salta": -90
+     },
+     {
+      "en": "and",
+      "cosa": "patata",
+      "x": 960,
+      "y": 820,
+      "salta": -90
+     },
+     {
+      "en": "gear",
+      "cosa": "pico",
+      "x": 1010,
+      "y": 800,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "worth",
+      "a": "miner",
+      "texto": "A whole YEAR?!",
+      "ancho": 230
+     },
+     {
+      "en": "gear",
+      "a": "shop",
+      "texto": "Cash or gold?",
+      "ancho": 220
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "needed",
+      "tipo": "titular",
+      "texto": "1 YEAR",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Mounties",
+    "decorado": "montana",
+    "actores": [
+     {
+      "q": "miner",
+      "traje": "minero",
+      "x": 840,
+      "mira": 1,
+      "lleva": "saco",
+      "acciones": [
+       {
+        "en": "rule",
+        "hace": "encoge"
+       }
+      ]
+     },
+     {
+      "q": "mountie",
+      "traje": "casaca_roja_xix",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "border",
+        "hace": "jarras"
+       },
+       {
+        "en": "enforced",
+        "hace": "niega"
+       },
+       {
+        "en": "rule",
+        "hace": "senala",
+        "lado": -1
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "enforced",
+      "cosa": "balanza",
+      "x": 960,
+      "y": 880,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "border",
+      "a": "mountie",
+      "texto": "Where's your bacon?",
+      "ancho": 250
+     },
+     {
+      "en": "rule",
+      "a": "miner",
+      "texto": "Bacon counts?!",
+      "ancho": 220
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Mounties",
+      "tipo": "titular",
+      "texto": "MOUNTIES",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-chilkoot",
+    "encuadre": false,
+    "guia": false,
+    "en": "So they",
+    "cam": {
+     "lon": -135.15,
+     "lat": 59.62,
+     "grados": 7
+    },
+    "hasta": {
+     "lon": -135.15,
+     "lat": 59.66,
+     "grados": 6
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "alaska",
+      "color": "amarillo",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "bc",
+      "color": "rojo",
+      "op": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -135.36,
+      "lat": 59.51,
+      "nombre": "Dyea",
+      "izquierda": true
+     },
+     {
+      "en": "Chilkoot",
+      "lon": -135.09,
+      "lat": 59.7,
+      "nombre": "Chilkoot Pass",
+      "aro": true
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "hauled",
+      "de": [
+       -135.36,
+       59.51
+      ],
+      "a": [
+       -135.09,
+       59.7
+      ],
+      "d": 2.4,
+      "color": "#6b4425"
+     }
+    ],
+    "flechas": [
+     {
+      "en": "icy",
+      "de": [
+       -135.33,
+       59.53
+      ],
+      "a": [
+       -135.11,
+       59.68
+      ],
+      "color": "amarillo",
+      "curva": 0.15
+     },
+     {
+      "en": "Pass",
+      "de": [
+       -135.12,
+       59.67
+      ],
+      "a": [
+       -135.34,
+       59.525
+      ],
+      "color": "blanco",
+      "curva": 0.15
+     },
+     {
+      "en": "dozens",
+      "de": [
+       -135.31,
+       59.54
+      ],
+      "a": [
+       -135.1,
+       59.685
+      ],
+      "color": "amarillo",
+      "curva": -0.15
+     },
+     {
+      "en": "trips",
+      "de": [
+       -135.11,
+       59.665
+      ],
+      "a": [
+       -135.33,
+       59.515
+      ],
+      "color": "blanco",
+      "curva": -0.15
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "dozens",
+      "tipo": "titular",
+      "texto": "DOZENS OF TRIPS",
+      "x": 960,
+      "y": 780,
+      "tam": 58
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-yukon",
+    "encuadre": false,
+    "guia": false,
+    "en": "About",
+    "cam": {
+     "lon": -136.5,
+     "lat": 62.0,
+     "grados": 50
+    },
+    "hasta": {
+     "lon": -137,
+     "lat": 62.3,
+     "grados": 46
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "yukon",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "people",
+      "cara_lugar": [
+       -132.0,
+       62.8
+      ],
+      "op": 0.85
+     },
+     {
+      "en": 0,
+      "id": "bc",
+      "color": "rojo",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "alaska",
+      "color": "amarillo",
+      "op": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "en": "made",
+      "lon": -139.43,
+      "lat": 64.06,
+      "nombre": "Dawson City",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "set",
+      "de": [
+       -133.0,
+       57.5
+      ],
+      "a": [
+       -138.9,
+       63.7
+      ],
+      "d": 3.6,
+      "color": "#6b4425"
+     },
+     {
+      "en": "out",
+      "de": [
+       -131.5,
+       57.2
+      ],
+      "a": [
+       -138.6,
+       63.5
+      ],
+      "d": 3.8,
+      "color": "#7a5230"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "About",
+      "tipo": "titular",
+      "texto": "100,000",
+      "x": 960,
+      "y": 860,
+      "tam": 110
+     },
+     {
+      "en": "around",
+      "tipo": "titular",
+      "texto": "30,000",
+      "x": 960,
+      "y": 860,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "By then",
+    "decorado": "mina",
+    "actores": [
+     {
+      "q": "new",
+      "traje": "minero",
+      "x": 840,
+      "mira": 1,
+      "lleva": "saco",
+      "acciones": [
+       {
+        "en": "then",
+        "hace": "entra",
+        "desde": -1
+       },
+       {
+        "en": "claimed",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "local",
+      "traje": "minero",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "pico",
+      "colores": {
+       "color": "#4a6a8a"
+      },
+      "acciones": [
+       {
+        "en": "locals",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "ground",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "richest",
+      "cosa": "oro",
+      "x": 1000,
+      "y": 890,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "claimed",
+      "a": "local",
+      "texto": "Sorry. All taken.",
+      "ancho": 240
+     },
+     {
+      "en": "ground",
+      "a": "new",
+      "texto": "ALL of it?!",
+      "ancho": 200
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Many went",
+    "decorado": "campamento",
+    "actores": [
+     {
+      "q": "new",
+      "traje": "minero",
+      "x": 960,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "went",
+        "hace": "triste"
+       },
+       {
+        "en": "broke",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "home",
+      "a": "new",
+      "texto": "Great cardio, though.",
+      "ancho": 260
+     }
+    ],
+    "atardecer": true
+   }
+  ]
+ }
+}
