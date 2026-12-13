@@ -1,0 +1,775 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "In 1919, crossing America took the Army 62 days.",
+  "81 Army vehicles left Washington, D.C., for San Francisco.",
+  "Trucks sank in mud, and weak bridges forced detours.",
+  "Pulling them through 200 yards of quicksand took seven hours.",
+  "They averaged about six miles an hour.",
+  "Riding along was a young officer named Dwight Eisenhower.",
+  "Thirty-seven years later, as president, he signed the law that built the Interstate highways.",
+  "Because he remembered that"
+ ],
+ "hook": [
+  "62 DAYS TO",
+  "*CROSS U.S."
+ ],
+ "comment": "What's the worst road trip you've ever been on?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-usa-wide",
+   "--zona",
+   "-180",
+   "67",
+   "-19",
+   "-4",
+   "--grados-min",
+   "80",
+   "--regiones",
+   "USA:Maryland+Pennsylvania+Ohio+Indiana+Illinois+Iowa+Wyoming+Utah+Nevada+California+Nebraska=ruta,Alaska+Hawaii=_,*=usa"
+  ],
+  [
+   "--nombre",
+   "ohd-usa-ruta",
+   "--zona",
+   "-121",
+   "50.5",
+   "-61",
+   "31",
+   "--grados-min",
+   "13",
+   "--regiones",
+   "USA:Maryland+Pennsylvania+Ohio+Indiana+Illinois+Iowa+Wyoming+Utah+Nevada+California=ruta,Nebraska=nebraska,Alaska+Hawaii=_,*=usa"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "epica--call-to-adventure.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-usa-wide",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -100,
+     "lat": 39.5,
+     "grados": 160
+    },
+    "hasta": {
+     "lon": -100,
+     "lat": 39.5,
+     "grados": 152
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "ruta",
+      "color": "amarillo",
+      "op": 0.85,
+      "cara": "susto",
+      "cara_en": 0.4,
+      "cara_lugar": [
+       -100.5,
+       43.2
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -77.04,
+      "lat": 38.9,
+      "nombre": "Washington",
+      "izquierda": true
+     },
+     {
+      "en": 0.3,
+      "lon": -122.42,
+      "lat": 37.77,
+      "nombre": "San Francisco"
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "crossing",
+      "de": [
+       -77.04,
+       38.9
+      ],
+      "a": [
+       -122.42,
+       37.77
+      ],
+      "d": 2.6,
+      "color": "#4b5320",
+      "curva": 0.06
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "62",
+      "tipo": "titular",
+      "texto": "62 DAYS",
+      "x": 960,
+      "y": 790,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-usa-ruta",
+    "encuadre": false,
+    "guia": false,
+    "en": "81",
+    "cam": {
+     "lon": -78.2,
+     "lat": 39.4,
+     "grados": 24
+    },
+    "hasta": {
+     "lon": -79.6,
+     "lat": 39.7,
+     "grados": 28
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "ruta",
+      "color": "amarillo",
+      "op": 0.8
+     }
+    ],
+    "pins": [
+     {
+      "en": "Washington",
+      "lon": -77.04,
+      "lat": 38.9,
+      "nombre": "Washington, D.C.",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "left",
+      "de": [
+       -77.04,
+       38.9
+      ],
+      "a": [
+       -82.5,
+       40.3
+      ],
+      "d": 3.0,
+      "color": "#4b5320",
+      "curva": 0.05
+     }
+    ],
+    "flechas": [
+     {
+      "en": "San",
+      "de": [
+       -79.0,
+       39.25
+      ],
+      "a": [
+       -82.9,
+       39.0
+      ],
+      "color": "rojo",
+      "curva": 0.1
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "81",
+      "tipo": "titular",
+      "texto": "81 VEHICLES",
+      "x": 960,
+      "y": 790,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Trucks",
+    "decorado": "rio",
+    "actores": [
+     {
+      "q": "s1",
+      "traje": "soldado_1914",
+      "x": 820,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "sank",
+        "hace": "agacha"
+       },
+       {
+        "en": "bridges",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "s2",
+      "traje": "soldado_1914",
+      "x": 1010,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "mud",
+        "hace": "enfada"
+       },
+       {
+        "en": "detours",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "mud",
+      "a": "s1",
+      "texto": "My boots are gone!",
+      "ancho": 260
+     },
+     {
+      "en": "bridges",
+      "a": "s2",
+      "texto": "Not THAT bridge.",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "mud",
+      "tipo": "titular",
+      "texto": "MUD",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Pulling",
+    "decorado": "desierto",
+    "actores": [
+     {
+      "q": "s1",
+      "traje": "soldado_1914",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "Pulling",
+        "hace": "levanta"
+       },
+       {
+        "en": "quicksand",
+        "hace": "agacha"
+       },
+       {
+        "en": "hours",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "s2",
+      "traje": "soldado_1914",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "through",
+        "hace": "levanta"
+       },
+       {
+        "en": "seven",
+        "hace": "cae"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "seven",
+      "cosa": "reloj",
+      "x": 960,
+      "y": 860,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "yards",
+      "a": "s1",
+      "texto": "One more pull!",
+      "ancho": 240
+     },
+     {
+      "en": "hours",
+      "a": "s2",
+      "texto": "Same spot. Hour six.",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "200",
+      "tipo": "titular",
+      "texto": "200 YARDS",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     },
+     {
+      "en": "seven",
+      "tipo": "titular",
+      "texto": "7 HOURS",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-usa-ruta",
+    "encuadre": false,
+    "guia": false,
+    "en": "They averaged",
+    "cam": {
+     "lon": -98.5,
+     "lat": 41.0,
+     "grados": 40
+    },
+    "hasta": {
+     "lon": -99.5,
+     "lat": 41.0,
+     "grados": 36
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "ruta",
+      "color": "amarillo",
+      "op": 0.8
+     },
+     {
+      "en": 0,
+      "id": "nebraska",
+      "color": "amarillo",
+      "op": 0.8,
+      "cara": "enfado",
+      "cara_en": "averaged",
+      "cara_lugar": [
+       -99.8,
+       41.5
+      ]
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "averaged",
+      "de": [
+       -95.0,
+       41.3
+      ],
+      "a": [
+       -98.0,
+       41.0
+      ],
+      "d": 2.3,
+      "color": "#4b5320"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "six",
+      "tipo": "titular",
+      "texto": "6 MPH",
+      "x": 960,
+      "y": 790,
+      "tam": 120
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Riding",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "sold",
+      "traje": "soldado_1914",
+      "x": 850,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "officer",
+        "hace": "mira_camara"
+       }
+      ]
+     },
+     {
+      "q": "ike",
+      "traje": "soldado_1914",
+      "x": 1070,
+      "mira": -1,
+      "colores": {
+       "color": "#6b5a3a"
+      },
+      "acciones": [
+       {
+        "en": "young",
+        "hace": "saluda"
+       },
+       {
+        "en": "Eisenhower",
+        "hace": "orgulloso"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "named",
+      "a": "sold",
+      "texto": "Are we there yet?",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Eisenhower",
+      "tipo": "titular",
+      "texto": "EISENHOWER",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "years later",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "aide",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "president",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "ike",
+      "traje": "politico",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "pluma",
+      "acciones": [
+       {
+        "en": "president",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "signed",
+        "hace": "asiente"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "signed",
+      "cosa": "pergamino",
+      "x": 960,
+      "y": 860,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "later",
+      "a": "aide",
+      "texto": "Paved this time?",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "years",
+      "tipo": "titular",
+      "texto": "1956",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-usa-wide",
+    "encuadre": false,
+    "guia": false,
+    "en": "built",
+    "cam": {
+     "lon": -99,
+     "lat": 39.5,
+     "grados": 156
+    },
+    "hasta": {
+     "lon": -99,
+     "lat": 39.5,
+     "grados": 150
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.6,
+      "cara": "feliz",
+      "cara_en": "Interstate",
+      "cara_lugar": [
+       -99.5,
+       39.5
+      ]
+     },
+     {
+      "en": 0,
+      "id": "ruta",
+      "color": "verde",
+      "op": 0.6
+     }
+    ],
+    "flechas": [
+     {
+      "en": "built",
+      "de": [
+       -122.3,
+       37.9
+      ],
+      "a": [
+       -74.0,
+       40.8
+      ],
+      "color": "rojo",
+      "curva": 0.03
+     },
+     {
+      "en": "built",
+      "de": [
+       -118.2,
+       34.0
+      ],
+      "a": [
+       -81.7,
+       30.4
+      ],
+      "color": "rojo",
+      "curva": 0.05
+     },
+     {
+      "en": "Interstate",
+      "de": [
+       -80.3,
+       25.9
+      ],
+      "a": [
+       -70.3,
+       43.7
+      ],
+      "color": "rojo",
+      "curva": -0.1
+     },
+     {
+      "en": "Interstate",
+      "de": [
+       -117.2,
+       32.8
+      ],
+      "a": [
+       -122.3,
+       47.5
+      ],
+      "color": "rojo",
+      "curva": 0.05
+     },
+     {
+      "en": "highways",
+      "de": [
+       -122.3,
+       47.5
+      ],
+      "a": [
+       -71.1,
+       42.4
+      ],
+      "color": "rojo",
+      "curva": 0.03
+     },
+     {
+      "en": "highways",
+      "de": [
+       -99.5,
+       27.6
+      ],
+      "a": [
+       -92.1,
+       46.7
+      ],
+      "color": "rojo",
+      "curva": 0.02
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-usa-wide",
+    "encuadre": false,
+    "guia": false,
+    "en": "Because",
+    "cam": {
+     "lon": -100,
+     "lat": 39.5,
+     "grados": 152
+    },
+    "hasta": {
+     "lon": -100,
+     "lat": 39.5,
+     "grados": 160
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "ruta",
+      "color": "amarillo",
+      "op": 0.85,
+      "cara": "feliz",
+      "cara_en": "remembered",
+      "cara_lugar": [
+       -100.5,
+       43.2
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -77.04,
+      "lat": 38.9,
+      "nombre": "Washington",
+      "izquierda": true
+     },
+     {
+      "en": 0,
+      "lon": -122.42,
+      "lat": 37.77,
+      "nombre": "San Francisco"
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "Because",
+      "de": [
+       -77.04,
+       38.9
+      ],
+      "a": [
+       -122.42,
+       37.77
+      ],
+      "d": 2.2,
+      "color": "#4b5320",
+      "curva": 0.06
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "remembered",
+      "tipo": "titular",
+      "texto": "1919",
+      "x": 960,
+      "y": 790,
+      "tam": 110
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.eisenhowerlibrary.gov/research/online-documents/1919-transcontinental-motor-convoy",
+  "https://www.archives.gov/publications/prologue/2006/summer/interstates.html",
+  "https://www.smithsonianmag.com/smart-news/1919-ike-took-hellish-road-trip-across-us-180956284/",
+  "https://www.atlasobscura.com/articles/in-1919-dwight-d-eisenhower-suffered-through-historys-worst-cross-country-road-trip",
+  "https://www.history.com/articles/the-epic-road-trip-that-inspired-the-interstate-highway-system",
+  "https://www.fhwa.dot.gov/infrastructure/convoy.cfm",
+  "https://www.archives.gov/milestone-documents/national-interstate-and-defense-highways-act"
+ ],
+ "translation_es": "En 1919, cruzar Estados Unidos le llevó al Ejército 62 días. 81 vehículos militares salieron de Washington D.C. rumbo a San Francisco. Los camiones se hundían en el barro y los puentes endebles los obligaban a desviarse. Sacarlos de 200 yardas (unos 180 metros) de arenas movedizas les llevó siete horas. Iban a un promedio de unas seis millas por hora (unos 10 km/h). En el convoy iba un joven oficial llamado Dwight Eisenhower. Treinta y siete años después, ya presidente, firmó la ley que construyó las autopistas interestatales. Porque se acordaba de que… en 1919, cruzar Estados Unidos le llevó al Ejército 62 días.",
+ "youtube": {
+  "title": "In 1919, crossing America took the Army 62 days",
+  "category": "EDUCATION"
+ }
+}

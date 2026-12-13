@@ -1,0 +1,653 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "A copy of a fake giant beat the original.",
+  "In 1869, well diggers on a New York farm hit a ten-foot stone man.",
+  "Crowds paid fifty cents each to see the Cardiff Giant.",
+  "It was a cigar maker's hoax, carved from Iowa gypsum.",
+  "P.T. Barnum offered fifty thousand dollars, but the owners said no.",
+  "So Barnum made his own copy and claimed his was the real one.",
+  "His copy drew even bigger crowds, which is how"
+ ],
+ "hook": [
+  "FAKE GIANT",
+  "*VS. COPY"
+ ],
+ "comment": "Which would you pay to see: the fake, or the fake of the fake?",
+ "badge_line": 3,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-ny",
+   "--zona",
+   "-92",
+   "49.5",
+   "-58",
+   "33.5",
+   "--grados-min",
+   "12",
+   "--regiones",
+   "USA:New York=ny,Iowa=iowa"
+  ],
+  [
+   "--nombre",
+   "ohd-iowa-ny",
+   "--zona",
+   "-121.5",
+   "57",
+   "-49",
+   "24",
+   "--grados-min",
+   "36",
+   "--regiones",
+   "USA:New York=ny,Iowa=iowa"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--mischief-maker.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": 0,
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "orig",
+      "traje": "filosofo",
+      "x": 820,
+      "s": 1.45,
+      "ojos": "cerrados",
+      "boca": "linea",
+      "colores": {
+       "color": "#b9b3a6",
+       "ribete": "#9d968a",
+       "piel": "#c4beb2",
+       "pelo": "#9d968a",
+       "barba": "#9d968a"
+      },
+      "acciones": [
+       {
+        "en": "original",
+        "hace": "triste"
+       }
+      ],
+      "mira": 0.4
+     },
+     {
+      "q": "copia",
+      "traje": "filosofo",
+      "x": 1100,
+      "s": 1.45,
+      "ojos": "cerrados",
+      "boca": "linea",
+      "colores": {
+       "color": "#b9b3a6",
+       "ribete": "#9d968a",
+       "piel": "#c4beb2",
+       "pelo": "#9d968a",
+       "barba": "#9d968a"
+      },
+      "acciones": [
+       {
+        "en": "beat",
+        "hace": "celebra"
+       }
+      ],
+      "mira": -0.4
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "fake",
+      "a": "copia",
+      "texto": "I'm the REAL fake!",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-ny",
+    "encuadre": false,
+    "guia": false,
+    "en": "In 1869",
+    "cam": {
+     "lon": -75.9,
+     "lat": 42.9,
+     "grados": 30
+    },
+    "hasta": {
+     "lon": -76.1,
+     "lat": 42.9,
+     "grados": 24
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "ny",
+      "color": "amarillo",
+      "op": 0.8,
+      "cara": "feliz",
+      "cara_en": "York",
+      "cara_lugar": [
+       -74.9,
+       43.6
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "well",
+      "lon": -76.11,
+      "lat": 42.92,
+      "nombre": "Cardiff",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "diggers",
+      "lon": -76.75,
+      "lat": 42.35,
+      "cosa": "pico",
+      "tam": 0.8
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1869",
+      "tipo": "titular",
+      "texto": "1869",
+      "x": 960,
+      "y": 790,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "farm",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "digger",
+      "traje": "obrero",
+      "x": 800,
+      "mira": 1,
+      "lleva": "pico",
+      "acciones": [
+       {
+        "en": "farm",
+        "hace": "ataca"
+       },
+       {
+        "en": "stone",
+        "hace": "senala",
+        "lado": 1,
+        "ojos": "susto",
+        "boca": "o"
+       }
+      ]
+     },
+     {
+      "q": "giant",
+      "traje": "filosofo",
+      "x": 1070,
+      "s": 1.45,
+      "ojos": "cerrados",
+      "boca": "linea",
+      "colores": {
+       "color": "#b9b3a6",
+       "ribete": "#9d968a",
+       "piel": "#c4beb2",
+       "pelo": "#9d968a",
+       "barba": "#9d968a"
+      },
+      "acciones": [],
+      "mira": -0.3
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "stone",
+      "a": "digger",
+      "texto": "Uh... boss?",
+      "ancho": 200
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0.5,
+      "tipo": "titular",
+      "texto": "10 FEET",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Crowds",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "lady",
+      "traje": "civil_mujer",
+      "x": 800,
+      "mira": 1,
+      "colores": {
+       "color": "#6a3d6b"
+      },
+      "acciones": [
+       {
+        "en": "paid",
+        "hace": "levanta"
+       },
+       {
+        "en": "Cardiff",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "giant",
+      "traje": "filosofo",
+      "x": 1070,
+      "s": 1.45,
+      "ojos": "cerrados",
+      "boca": "linea",
+      "colores": {
+       "color": "#b9b3a6",
+       "ribete": "#9d968a",
+       "piel": "#c4beb2",
+       "pelo": "#9d968a",
+       "barba": "#9d968a"
+      },
+      "acciones": [],
+      "mira": -0.3
+     }
+    ],
+    "cosas": [
+     {
+      "en": "fifty",
+      "cosa": "moneda",
+      "x": 900,
+      "y": 860,
+      "salta": -90
+     },
+     {
+      "en": "each",
+      "cosa": "moneda",
+      "x": 950,
+      "y": 880,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "see",
+      "a": "lady",
+      "texto": "Is he... breathing?",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "fifty",
+      "tipo": "titular",
+      "texto": "50 CENTS",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-iowa-ny",
+    "encuadre": false,
+    "guia": false,
+    "en": "It was",
+    "cam": {
+     "lon": -85.0,
+     "lat": 42.3,
+     "grados": 72
+    },
+    "hasta": {
+     "lon": -85.0,
+     "lat": 42.3,
+     "grados": 70
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "ny",
+      "color": "amarillo",
+      "op": 0.8
+     },
+     {
+      "en": 0,
+      "id": "iowa",
+      "color": "rojo",
+      "op": 0.8,
+      "cara": "malo",
+      "cara_en": "hoax",
+      "cara_lugar": [
+       -92.3,
+       42.0
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -76.11,
+      "lat": 42.92,
+      "nombre": "Cardiff",
+      "izquierda": true
+     },
+     {
+      "en": "carved",
+      "lon": -94.17,
+      "lat": 42.5,
+      "nombre": "Fort Dodge"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "cigar",
+      "lon": -77.3,
+      "lat": 41.4,
+      "cosa": "tabaco",
+      "tam": 0.9
+     }
+    ],
+    "flechas": [
+     {
+      "en": "Iowa",
+      "de": [
+       -93.6,
+       42.9
+      ],
+      "a": [
+       -76.6,
+       43.1
+      ],
+      "color": "blanco",
+      "curva": 0.18
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "hoax",
+      "tipo": "titular",
+      "texto": "HOAX",
+      "x": 960,
+      "y": 790,
+      "tam": 120
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Barnum offered",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "barnum",
+      "traje": "comisionado",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#8e1f2b"
+      },
+      "acciones": [
+       {
+        "en": "offered",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "no",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "owner",
+      "traje": "mercader",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "dollars",
+        "hace": "piensa"
+       },
+       {
+        "en": "said",
+        "hace": "niega"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "thousand",
+      "cosa": "monton_monedas",
+      "x": 960,
+      "y": 870,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "but",
+      "a": "owner",
+      "texto": "Nice try, mister.",
+      "ancho": 230
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Barnum",
+      "tipo": "titular",
+      "texto": "BARNUM",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     },
+     {
+      "en": "fifty",
+      "tipo": "titular",
+      "texto": "$50,000",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So Barnum",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "barnum",
+      "traje": "comisionado",
+      "x": 820,
+      "mira": 1,
+      "colores": {
+       "color": "#8e1f2b"
+      },
+      "acciones": [
+       {
+        "en": "made",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "real",
+        "hace": "orgulloso"
+       }
+      ]
+     },
+     {
+      "q": "copia",
+      "traje": "filosofo",
+      "x": 1090,
+      "s": 1.45,
+      "ojos": "cerrados",
+      "boca": "linea",
+      "colores": {
+       "color": "#b9b3a6",
+       "ribete": "#9d968a",
+       "piel": "#c4beb2",
+       "pelo": "#9d968a",
+       "barba": "#9d968a"
+      },
+      "acciones": [
+       {
+        "en": "copy",
+        "hace": "orgulloso"
+       }
+      ],
+      "mira": -0.4
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "claimed",
+      "a": "copia",
+      "texto": "Totally real. Trust me.",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "copy",
+      "tipo": "titular",
+      "texto": "THE COPY",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-ny",
+    "encuadre": false,
+    "guia": false,
+    "en": "His copy",
+    "cam": {
+     "lon": -74.7,
+     "lat": 41.7,
+     "grados": 26
+    },
+    "hasta": {
+     "lon": -74.4,
+     "lat": 41.4,
+     "grados": 22
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "ny",
+      "color": "amarillo",
+      "op": 0.8,
+      "cara": "feliz",
+      "cara_en": "crowds",
+      "cara_lugar": [
+       -75.4,
+       42.5
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0.2,
+      "lon": -74.0,
+      "lat": 40.71,
+      "nombre": "New York City",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "drew",
+      "de": [
+       -76.3,
+       42.9
+      ],
+      "a": [
+       -74.15,
+       40.85
+      ],
+      "d": 2.0,
+      "color": "#3a3d45"
+     },
+     {
+      "en": "even",
+      "de": [
+       -73.8,
+       42.7
+      ],
+      "a": [
+       -73.95,
+       40.9
+      ],
+      "d": 1.8,
+      "color": "#5a3d2b"
+     },
+     {
+      "en": "bigger",
+      "de": [
+       -72.6,
+       41.3
+      ],
+      "a": [
+       -73.85,
+       40.78
+      ],
+      "d": 1.6,
+      "color": "#2c4a8a"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.history.com/articles/the-cardiff-giant-fools-the-nation-145-years-ago",
+  "https://daily.jstor.org/cardiff-giant-biggest-hoax-19th-century",
+  "https://livescience.com/55787-cardiff-giant.html",
+  "https://archive.archaeology.org/0511/etc/giants.html",
+  "https://en.wikipedia.org/wiki/Cardiff_Giant"
+ ],
+ "translation_es": "Una copia de un gigante falso le ganó al original. En 1869, unos hombres que cavaban un pozo en una granja de Nueva York se toparon con un hombre de piedra de diez pies (unos tres metros). La gente pagaba cincuenta centavos para ver al Gigante de Cardiff. Era un fraude de un fabricante de cigarros, tallado en yeso de Iowa. P. T. Barnum ofreció cincuenta mil dólares, pero los dueños dijeron que no. Entonces Barnum hizo su propia copia y aseguró que la suya era la verdadera. Su copia atrajo multitudes todavía más grandes, y así es como… una copia de un gigante falso le ganó al original.",
+ "youtube": {
+  "title": "Barnum's copy of a fake giant beat the original",
+  "category": "EDUCATION"
+ }
+}
