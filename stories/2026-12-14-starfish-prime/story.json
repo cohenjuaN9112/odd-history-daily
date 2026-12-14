@@ -1,0 +1,556 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "In 1962, Hawaii threw rooftop parties for an H-bomb.",
+  "The U.S. set it off 250 miles above the Pacific.",
+  "The rocket launched from Johnston Island, about 900 miles away.",
+  "Just after 11 p.m., the sky over Hawaii glowed blood red.",
+  "Then its electromagnetic pulse hit the islands.",
+  "Streetlights went dark, burglar alarms went off, and phone service was disrupted.",
+  "Its radiation went on to cripple several satellites.",
+  "None of that was on the menu when,"
+ ],
+ "hook": [
+  "NUKE PARTY",
+  "*IN HAWAII"
+ ],
+ "comment": "Would you have gone up to the rooftop to watch?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "noche--midnight-tale.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-hawaii-johnston",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -157.1,
+     "lat": 20.4,
+     "grados": 17
+    },
+    "hasta": {
+     "lon": -157.0,
+     "lat": 20.45,
+     "grados": 16
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "hawaii",
+      "color": "amarillo",
+      "op": 0.9,
+      "cara": "feliz",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -155.85,
+       19.75
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -157.86,
+      "lat": 21.31,
+      "nombre": "Honolulu",
+      "izquierda": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "an",
+      "lon": -158.4,
+      "lat": 18.5,
+      "cosa": "bomba",
+      "tam": 0.6
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-hawaii-johnston",
+    "encuadre": false,
+    "guia": false,
+    "en": 4.3,
+    "cam": {
+     "lon": -169.4,
+     "lat": 17.1,
+     "grados": 16
+    },
+    "hasta": {
+     "lon": -169.5,
+     "lat": 17.0,
+     "grados": 14
+    },
+    "iconos": [
+     {
+      "en": "set",
+      "lon": -169.53,
+      "lat": 17.9,
+      "cosa": "bomba",
+      "tam": 0.8
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -169.53,
+      "lat": 16.73,
+      "nombre": "Johnston Island",
+      "izquierda": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "250",
+      "tipo": "titular",
+      "texto": "250 MILES UP",
+      "x": 960,
+      "y": 880,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-hawaii-johnston",
+    "encuadre": false,
+    "guia": false,
+    "en": "The rocket",
+    "cam": {
+     "lon": -168.6,
+     "lat": 17.6,
+     "grados": 18
+    },
+    "hasta": {
+     "lon": -157.6,
+     "lat": 20.4,
+     "grados": 20
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "hawaii",
+      "color": "amarillo",
+      "op": 0.9,
+      "cara": "feliz",
+      "cara_en": "away",
+      "cara_lugar": [
+       -155.85,
+       19.75
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -169.53,
+      "lat": 16.73,
+      "nombre": "Johnston Island",
+      "aro": true,
+      "izquierda": true
+     },
+     {
+      "en": "miles",
+      "lon": -157.86,
+      "lat": 21.31,
+      "nombre": "Honolulu",
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "launched",
+      "de": [
+       -169.4,
+       17.0
+      ],
+      "a": [
+       -158.1,
+       21.1
+      ],
+      "color": "rojo",
+      "curva": 0.08
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "900",
+      "tipo": "titular",
+      "texto": "900 MILES",
+      "x": 960,
+      "y": 880,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Just after",
+    "decorado": "puerto",
+    "atardecer": true,
+    "actores": [
+     {
+      "q": "ana",
+      "traje": "civil_mujer",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "sky",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "blood",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "bob",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "11",
+        "hace": "mira_camara"
+       },
+       {
+        "en": "red",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "sky",
+      "a": "bob",
+      "texto": "Ooh, pretty!",
+      "ancho": 220
+     },
+     {
+      "en": "glowed",
+      "a": "ana",
+      "texto": "Better than fireworks!",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "11",
+      "tipo": "titular",
+      "texto": "11 P.M.",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-hawaii-johnston",
+    "encuadre": false,
+    "guia": false,
+    "en": "Then its",
+    "cam": {
+     "lon": -157.1,
+     "lat": 20.4,
+     "grados": 18
+    },
+    "hasta": {
+     "lon": -157.1,
+     "lat": 20.5,
+     "grados": 16
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "hawaii",
+      "color": "amarillo",
+      "op": 0.9,
+      "cara": "susto",
+      "cara_en": "pulse",
+      "cara_lugar": [
+       -155.85,
+       19.75
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -157.86,
+      "lat": 21.31,
+      "nombre": "Honolulu",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "electromagnetic",
+      "de": [
+       -160.3,
+       18.0
+      ],
+      "a": [
+       -158.1,
+       21.0
+      ],
+      "color": "rojo",
+      "curva": 0.05
+     },
+     {
+      "en": "pulse",
+      "de": [
+       -160.0,
+       17.6
+      ],
+      "a": [
+       -156.2,
+       19.3
+      ],
+      "color": "rojo",
+      "curva": 0.05
+     },
+     {
+      "en": "hit",
+      "de": [
+       -160.6,
+       18.6
+      ],
+      "a": [
+       -159.6,
+       21.7
+      ],
+      "color": "rojo",
+      "curva": 0.05
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "pulse",
+      "tipo": "titular",
+      "texto": "EMP",
+      "x": 960,
+      "y": 900,
+      "tam": 130
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Streetlights",
+    "decorado": "ciudad",
+    "noche": true,
+    "actores": [
+     {
+      "q": "ana",
+      "traje": "civil_mujer",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "alarms",
+        "hace": "susto"
+       },
+       {
+        "en": "phone",
+        "hace": "encoge"
+       }
+      ]
+     },
+     {
+      "q": "bob",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "dark",
+        "hace": "susto"
+       },
+       {
+        "en": "service",
+        "hace": "enfada"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "dark",
+      "a": "bob",
+      "texto": "Who unplugged Hawaii?",
+      "ancho": 250
+     },
+     {
+      "en": "phone",
+      "a": "ana",
+      "texto": "Line's dead, too.",
+      "ancho": 230
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "dark",
+      "tipo": "titular",
+      "texto": "LIGHTS OUT",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Its radiation",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "sc1",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#f2f2f2"
+      },
+      "acciones": [
+       {
+        "en": "radiation",
+        "hace": "piensa"
+       },
+       {
+        "en": "satellites",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "sc2",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#f2f2f2"
+      },
+      "acciones": [
+       {
+        "en": "cripple",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "cripple",
+      "a": "sc2",
+      "texto": "Did we break space?",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "satellites",
+      "tipo": "titular",
+      "texto": "SATELLITES",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "None of",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "ana",
+      "traje": "civil_mujer",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "None",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "bob",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "menu",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "None",
+      "a": "ana",
+      "texto": "More punch, anyone?",
+      "ancho": 250
+     }
+    ],
+    "noche": true
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-hawaii-johnston",
+   "--zona",
+   "-180",
+   "30",
+   "-146",
+   "9",
+   "--grados-min",
+   "7.8",
+   "--regiones",
+   "USA:Hawaii=hawaii"
+  ]
+ ],
+ "sources": [
+  "https://www.smithsonianmag.com/history/going-nuclear-over-the-pacific-24428997/",
+  "https://www.npr.org/sections/krulwich/2010/07/01/128170775/a-very-scary-light-show-exploding-h-bombs-in-space",
+  "https://www.wikiwand.com/en/articles/Starfish_Prime",
+  "https://www.nationalgeographic.com/science/article/why-the-us-once-set-off-a-nuclear-bomb-in-space-called-starfish-prime",
+  "https://taskandpurpose.com/history/cold-war-starfish-prime-nuclear-test/",
+  "https://www.accuweather.com/en/space-news/humans-once-triggered-aurora-with-a-nuclear-bomb-yes-its-true/1555070"
+ ],
+ "translation_es": "En 1962, en Hawái hicieron fiestas en las terrazas para ver una bomba H. Estados Unidos la hizo explotar a 250 millas (unos 400 km) de altura sobre el Pacífico. El cohete despegó de la isla Johnston, a unas 900 millas (unos 1.450 km). Pasadas las 11 de la noche, el cielo de Hawái brilló rojo sangre. Después, su pulso electromagnético golpeó las islas. Se apagaron las luces de la calle, sonaron las alarmas antirrobo y se cortó el servicio telefónico. Con el tiempo, su radiación dejó fuera de servicio a varios satélites. Nada de eso estaba en el menú cuando… en 1962, en Hawái hicieron fiestas en las terrazas para ver una bomba H.",
+ "youtube": {
+  "title": "In 1962, Hawaii threw rooftop parties for an H-bomb",
+  "category": "EDUCATION"
+ }
+}

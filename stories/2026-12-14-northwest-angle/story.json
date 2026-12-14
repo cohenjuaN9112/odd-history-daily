@@ -1,0 +1,645 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Driving here from Minnesota means going through Canada.",
+  "In 1783, the treaty ending the Revolution relied on a flawed map.",
+  "It said the border ran from this lake due west to the Mississippi.",
+  "But the Mississippi starts farther south, so that line never reaches it.",
+  "In 1818, they fixed it: straight south to the 49th parallel.",
+  "That stranded the Northwest Angle, a chunk of Minnesota across the lake.",
+  "Which is why, even today,"
+ ],
+ "hook": [
+  "MINNESOTA",
+  "*VIA CANADA"
+ ],
+ "comment": "Would you live somewhere you can only drive to through another country?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "curiosidad--investigations.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-lotw",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -95.4,
+     "lat": 49.05,
+     "grados": 12
+    },
+    "hasta": {
+     "lon": -95.35,
+     "lat": 49.12,
+     "grados": 8.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.4
+     },
+     {
+      "en": 0,
+      "id": "canada",
+      "color": "rojo",
+      "op": 0.55,
+      "cara": "malo",
+      "cara_en": "Canada",
+      "cara_lugar": [
+       -96.05,
+       49.55
+      ]
+     },
+     {
+      "en": 0,
+      "id": "mn",
+      "color": "verde",
+      "op": 0.6
+     },
+     {
+      "en": 0,
+      "id": "angle",
+      "color": "amarillo",
+      "op": 0.95,
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -95.1,
+       49.28
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "Minnesota",
+      "lon": -95.32,
+      "lat": 48.91,
+      "nombre": "Warroad, MN",
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "means",
+      "de": [
+       -95.32,
+       48.91
+      ],
+      "a": [
+       -95.62,
+       49.02
+      ],
+      "color": "rojo",
+      "puntos": true,
+      "curva": 0.05
+     },
+     {
+      "en": "going",
+      "de": [
+       -95.62,
+       49.02
+      ],
+      "a": [
+       -95.55,
+       49.3
+      ],
+      "color": "rojo",
+      "puntos": true,
+      "curva": 0.05
+     },
+     {
+      "en": "through",
+      "de": [
+       -95.55,
+       49.3
+      ],
+      "a": [
+       -95.13,
+       49.33
+      ],
+      "color": "rojo",
+      "puntos": true,
+      "curva": 0.05
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1783",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "brit",
+      "traje": "noble",
+      "x": 840,
+      "mira": 1,
+      "lleva": "mapa_abierto",
+      "acciones": [
+       {
+        "en": "treaty",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "flawed",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "yank",
+      "traje": "colono",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "Revolution",
+        "hace": "asiente"
+       },
+       {
+        "en": "map",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "treaty",
+      "a": "brit",
+      "texto": "Finest map in London!",
+      "ancho": 260
+     },
+     {
+      "en": "relied",
+      "a": "yank",
+      "texto": "Looks legit.",
+      "ancho": 220
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1783",
+      "tipo": "titular",
+      "texto": "1783",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-lotw",
+    "encuadre": false,
+    "guia": false,
+    "en": "It said",
+    "cam": {
+     "lon": -95.7,
+     "lat": 48.65,
+     "grados": 16
+    },
+    "hasta": {
+     "lon": -96.0,
+     "lat": 48.6,
+     "grados": 17
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.4
+     },
+     {
+      "en": 0,
+      "id": "canada",
+      "color": "rojo",
+      "op": 0.55
+     },
+     {
+      "en": 0,
+      "id": "minnesota",
+      "color": "verde",
+      "op": 0.6,
+      "cara": "feliz",
+      "cara_en": "border",
+      "cara_lugar": [
+       -94.4,
+       48.1
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "this",
+      "lon": -94.85,
+      "lat": 49.2,
+      "nombre": "Lake of the Woods",
+      "aro": true,
+      "izquierda": true
+     },
+     {
+      "en": "Mississippi",
+      "lon": -95.21,
+      "lat": 47.24,
+      "nombre": "Mississippi starts",
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "due",
+      "de": [
+       -95.15,
+       49.38
+      ],
+      "a": [
+       -99.6,
+       49.38
+      ],
+      "color": "rojo",
+      "curva": 0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "west",
+      "tipo": "titular",
+      "texto": "DUE WEST",
+      "x": 960,
+      "y": 950,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "But the",
+    "decorado": "rio",
+    "actores": [
+     {
+      "q": "s1",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "lleva": "mapa_abierto",
+      "acciones": [
+       {
+        "en": "starts",
+        "hace": "piensa"
+       },
+       {
+        "en": "never",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "s2",
+      "traje": "colono",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#6b4f2a"
+      },
+      "acciones": [
+       {
+        "en": "farther",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "reaches",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "south",
+      "a": "s2",
+      "texto": "River's down THERE.",
+      "ancho": 250
+     },
+     {
+      "en": "never",
+      "a": "s1",
+      "texto": "Uh-oh.",
+      "ancho": 180
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "south",
+      "tipo": "titular",
+      "texto": "WRONG WAY",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-lotw",
+    "encuadre": false,
+    "guia": false,
+    "en": "In 1818",
+    "cam": {
+     "lon": -95.7,
+     "lat": 49.05,
+     "grados": 12
+    },
+    "hasta": {
+     "lon": -95.5,
+     "lat": 49.1,
+     "grados": 10.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.4
+     },
+     {
+      "en": 0,
+      "id": "canada",
+      "color": "rojo",
+      "op": 0.55
+     },
+     {
+      "en": 0,
+      "id": "mn",
+      "color": "verde",
+      "op": 0.6
+     },
+     {
+      "en": "parallel",
+      "id": "angle",
+      "color": "amarillo",
+      "op": 0.95,
+      "modo": "crece"
+     }
+    ],
+    "pins": [
+     {
+      "en": "fixed",
+      "lon": -95.15,
+      "lat": 49.38,
+      "aro": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "straight",
+      "de": [
+       -95.15,
+       49.38
+      ],
+      "a": [
+       -95.15,
+       49.0
+      ],
+      "color": "amarillo",
+      "curva": 0
+     },
+     {
+      "en": "49th",
+      "de": [
+       -95.15,
+       49.0
+      ],
+      "a": [
+       -97.8,
+       49.0
+      ],
+      "color": "amarillo",
+      "curva": 0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1818",
+      "tipo": "titular",
+      "texto": "1818",
+      "x": 960,
+      "y": 800,
+      "tam": 110
+     },
+     {
+      "en": "49th",
+      "tipo": "titular",
+      "texto": "49th PARALLEL",
+      "x": 960,
+      "y": 800,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-lotw",
+    "encuadre": false,
+    "guia": false,
+    "en": "That stranded",
+    "cam": {
+     "lon": -95.15,
+     "lat": 49.1,
+     "grados": 10
+    },
+    "hasta": {
+     "lon": -95.1,
+     "lat": 49.15,
+     "grados": 8.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.4
+     },
+     {
+      "en": 0,
+      "id": "canada",
+      "color": "rojo",
+      "op": 0.55,
+      "cara": "feliz",
+      "cara_en": "chunk",
+      "cara_lugar": [
+       -95.9,
+       49.55
+      ]
+     },
+     {
+      "en": 0,
+      "id": "mn",
+      "color": "verde",
+      "op": 0.6,
+      "cara": "enfado",
+      "cara_en": "Minnesota",
+      "cara_lugar": [
+       -95.2,
+       48.6
+      ]
+     },
+     {
+      "en": 0,
+      "id": "angle",
+      "color": "amarillo",
+      "op": 0.95,
+      "cara": "susto",
+      "cara_en": "stranded",
+      "cara_lugar": [
+       -95.1,
+       49.28
+      ]
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Northwest",
+      "tipo": "titular",
+      "texto": "NW ANGLE",
+      "x": 960,
+      "y": 900,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Which is why",
+    "decorado": "nieve",
+    "actores": [
+     {
+      "q": "drv",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "why",
+        "hace": "encoge"
+       },
+       {
+        "en": "today",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "off",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#1f3a5f"
+      },
+      "acciones": [
+       {
+        "en": "Which",
+        "hace": "jarras"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Which",
+      "a": "off",
+      "texto": "Passport, please.",
+      "ancho": 240
+     },
+     {
+      "en": "even",
+      "a": "drv",
+      "texto": "I'm just going home!",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "today",
+      "tipo": "titular",
+      "texto": "STILL TODAY",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-lotw",
+   "--zona",
+   "-106",
+   "54",
+   "-84",
+   "44",
+   "--grados-min",
+   "4.4",
+   "--regiones",
+   "USA:Minnesota=minnesota,Alaska+Hawaii=_,*=usa",
+   "--regiones",
+   "CAN:*=canada"
+  ]
+ ],
+ "partir": {
+  "ohd-lotw": {
+   "minnesota": {
+    "angle": {
+     "norte_de": [
+      [
+       -98,
+       49.03
+      ],
+      [
+       -93,
+       49.03
+      ]
+     ]
+    },
+    "mn": {
+     "resto": true
+    }
+   }
+  }
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Northwest_Angle",
+  "https://www.mnhs.org/mnopedia/search/index/place/northwest-angle",
+  "https://www.cbsnews.com/news/minnesotas-northwest-angle-an-american-geographic-oddity"
+ ],
+ "translation_es": "Para llegar en auto hasta acá desde Minnesota hay que pasar por Canadá. En 1783, el tratado que terminó la Revolución se basó en un mapa equivocado. Decía que la frontera iba desde este lago derecho hacia el oeste hasta el Mississippi. Pero el Mississippi nace más al sur, así que esa línea nunca lo alcanza. En 1818 lo arreglaron: derecho hacia el sur hasta el paralelo 49. Eso dejó aislado al Ángulo Noroeste, un pedazo de Minnesota del otro lado del lago. Por eso, todavía hoy… para llegar en auto hasta acá desde Minnesota hay que pasar por Canadá.",
+ "youtube": {
+  "title": "Driving here from Minnesota means going through Canada",
+  "category": "EDUCATION"
+ }
+}
