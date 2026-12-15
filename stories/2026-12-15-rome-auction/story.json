@@ -1,0 +1,733 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "The Roman Empire was sold to the highest bidder.",
+  "In 193 AD, the Praetorian Guard killed their emperor and put his throne up for sale.",
+  "Two bidders showed up, one shouting offers from outside the wall.",
+  "Didius Julianus won by promising each soldier 25,000 sesterces.",
+  "Rome's crowds booed him, and the army on the Danube chose its own emperor.",
+  "General Septimius Severus marched on Rome, and the Senate turned on Julianus.",
+  "He lasted just 66 days, all because"
+ ],
+ "hook": [
+  "EMPIRE",
+  "*FOR SALE"
+ ],
+ "comment": "Would you have bid on the throne, knowing how it ended?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "antigua--teller-of-the-tales.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-roma193",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": 12.8,
+     "lat": 42.4,
+     "grados": 30
+    },
+    "hasta": {
+     "lon": 12.7,
+     "lat": 42.1,
+     "grados": 25
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "imperio",
+      "color": "naranja",
+      "op": 0.5
+     },
+     {
+      "en": 0,
+      "id": "italia",
+      "color": "amarillo",
+      "op": 0.75,
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       14.9,
+       41.0
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": 12.5,
+      "lat": 41.9,
+      "nombre": "Rome",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "sold",
+      "lon": 11.0,
+      "lat": 43.6,
+      "cosa": "monton_monedas",
+      "tam": 0.9
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "bidder",
+      "tipo": "titular",
+      "texto": "SOLD!",
+      "x": 960,
+      "y": 820,
+      "tam": 120
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 193",
+    "decorado": "campamento",
+    "actores": [
+     {
+      "q": "g1",
+      "traje": "legionario",
+      "x": 840,
+      "mira": 1,
+      "lleva": "corona",
+      "acciones": [
+       {
+        "en": "Guard",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "throne",
+        "hace": "levanta"
+       }
+      ]
+     },
+     {
+      "q": "g2",
+      "traje": "legionario",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "killed",
+        "hace": "encoge"
+       },
+       {
+        "en": "sale",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "throne",
+      "a": "g1",
+      "texto": "Crown for sale! Barely used!",
+      "ancho": 280
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "193",
+      "tipo": "titular",
+      "texto": "193 AD",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     },
+     {
+      "en": "sale",
+      "tipo": "titular",
+      "texto": "FOR SALE",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Two bidders",
+    "decorado": "campamento",
+    "actores": [
+     {
+      "q": "sul",
+      "traje": "senador",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "bidders",
+        "hace": "levanta"
+       },
+       {
+        "en": "outside",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "jul",
+      "traje": "senador",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#7a3b8f"
+      },
+      "acciones": [
+       {
+        "en": "shouting",
+        "hace": "senala",
+        "lado": -1
+       },
+       {
+        "en": "wall",
+        "hace": "levanta"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "showed",
+      "a": "sul",
+      "texto": "I bid a lot!",
+      "ancho": 220
+     },
+     {
+      "en": "offers",
+      "a": "jul",
+      "texto": "I bid a LOT more!",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "bidders",
+      "tipo": "titular",
+      "texto": "BIDDING WAR",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Didius Julianus",
+    "decorado": "campamento",
+    "actores": [
+     {
+      "q": "jul",
+      "traje": "cesar",
+      "x": 840,
+      "mira": 1,
+      "lleva": "corona",
+      "acciones": [
+       {
+        "en": "won",
+        "hace": "celebra"
+       },
+       {
+        "en": "sesterces",
+        "hace": "orgulloso"
+       }
+      ]
+     },
+     {
+      "q": "g1",
+      "traje": "legionario",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "promising",
+        "hace": "asiente"
+       },
+       {
+        "en": "sesterces",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "each",
+      "cosa": "moneda",
+      "x": 1000,
+      "y": 700,
+      "salta": -90
+     },
+     {
+      "en": "soldier",
+      "cosa": "monton_monedas",
+      "x": 1110,
+      "y": 760,
+      "salta": -90
+     },
+     {
+      "en": "sesterces",
+      "cosa": "moneda",
+      "x": 900,
+      "y": 720,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "won",
+      "a": "g1",
+      "texto": "Sold! To the guy outside!",
+      "ancho": 270
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "soldier",
+      "tipo": "titular",
+      "texto": "25,000",
+      "x": 960,
+      "y": 200,
+      "tam": 120
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": 16.5,
+    "decorado": "foro",
+    "actores": [
+     {
+      "q": "r1",
+      "traje": "romana",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "crowds",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "r2",
+      "traje": "campesino",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "booed",
+        "hace": "niega"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "crowds",
+      "a": "r2",
+      "texto": "Boooo!",
+      "ancho": 180
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-roma193",
+    "encuadre": false,
+    "guia": false,
+    "en": "and the army",
+    "cam": {
+     "lon": 16.8,
+     "lat": 46.6,
+     "grados": 25
+    },
+    "hasta": {
+     "lon": 16.9,
+     "lat": 46.8,
+     "grados": 22
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "imperio",
+      "color": "naranja",
+      "op": 0.5
+     },
+     {
+      "en": 0,
+      "id": "panonia",
+      "color": "rojo",
+      "op": 0.7,
+      "cara": "enfado",
+      "cara_en": "chose",
+      "cara_lugar": [
+       18.4,
+       46.0
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "Danube",
+      "lon": 16.88,
+      "lat": 48.11,
+      "nombre": "Carnuntum",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "emperor",
+      "lon": 16.9,
+      "lat": 47.4,
+      "cosa": "corona",
+      "tam": 0.8
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Danube",
+      "tipo": "titular",
+      "texto": "DANUBE ARMY",
+      "x": 960,
+      "y": 830,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-roma193",
+    "encuadre": false,
+    "guia": false,
+    "en": "General Septimius",
+    "cam": {
+     "lon": 15.8,
+     "lat": 45.6,
+     "grados": 26
+    },
+    "hasta": {
+     "lon": 13.9,
+     "lat": 43.6,
+     "grados": 26
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "imperio",
+      "color": "naranja",
+      "op": 0.5
+     },
+     {
+      "en": 0,
+      "id": "panonia",
+      "color": "rojo",
+      "op": 0.7
+     },
+     {
+      "en": 0,
+      "id": "italia",
+      "color": "amarillo",
+      "op": 0.75,
+      "cara": "susto",
+      "cara_en": "Rome",
+      "cara_lugar": [
+       14.9,
+       41.0
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": 12.5,
+      "lat": 41.9,
+      "nombre": "Rome",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "Severus",
+      "de": [
+       16.88,
+       48.11
+      ],
+      "a": [
+       12.6,
+       42.1
+      ],
+      "d": 1.4,
+      "color": "rojo",
+      "curva": 0.42
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "General",
+      "tipo": "titular",
+      "texto": "SEVERUS",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "and the Senate",
+    "decorado": "foro",
+    "actores": [
+     {
+      "q": "sen",
+      "traje": "senador",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "turned",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "jul",
+      "traje": "cesar",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "corona",
+      "acciones": [
+       {
+        "en": "Julianus",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Senate",
+      "a": "sen",
+      "texto": "Never liked him.",
+      "ancho": 220
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Senate",
+      "tipo": "titular",
+      "texto": "SENATE",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "He lasted",
+    "decorado": "sala_trono",
+    "actores": [
+     {
+      "q": "jul",
+      "traje": "cesar",
+      "x": 960,
+      "mira": 0,
+      "lleva": "corona",
+      "acciones": [
+       {
+        "en": "lasted",
+        "hace": "triste"
+       },
+       {
+        "en": "all",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "days",
+      "a": "jul",
+      "texto": "Any refunds?",
+      "ancho": 200
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "66",
+      "tipo": "titular",
+      "texto": "66 DAYS",
+      "x": 960,
+      "y": 200,
+      "tam": 120
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-roma193",
+   "--zona",
+   "-4",
+   "56",
+   "34",
+   "30",
+   "--grados-min",
+   "13",
+   "--hist",
+   "200:Roman Empire=imperio"
+  ]
+ ],
+ "partir": {
+  "ohd-roma193": {
+   "imperio": {
+    "italia": {
+     "dentro_de": [
+      [
+       6.6,
+       46.6
+      ],
+      [
+       10.5,
+       47.2
+      ],
+      [
+       13.7,
+       46.7
+      ],
+      [
+       13.9,
+       45.6
+      ],
+      [
+       13.0,
+       44.5
+      ],
+      [
+       14.5,
+       42.5
+      ],
+      [
+       16.5,
+       41.6
+      ],
+      [
+       18.6,
+       40.4
+      ],
+      [
+       18.9,
+       39.7
+      ],
+      [
+       17.4,
+       38.4
+      ],
+      [
+       15.9,
+       36.4
+      ],
+      [
+       12.0,
+       36.4
+      ],
+      [
+       8.0,
+       38.6
+      ],
+      [
+       7.8,
+       41.0
+      ],
+      [
+       8.3,
+       43.2
+      ],
+      [
+       7.5,
+       43.8
+      ],
+      [
+       6.6,
+       44.3
+      ]
+     ]
+    },
+    "panonia": {
+     "dentro_de": [
+      [
+       15.0,
+       48.6
+      ],
+      [
+       19.6,
+       48.6
+      ],
+      [
+       19.6,
+       47.4
+      ],
+      [
+       19.4,
+       44.6
+      ],
+      [
+       17.0,
+       44.8
+      ],
+      [
+       15.2,
+       45.5
+      ],
+      [
+       14.8,
+       46.5
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Didius_Julianus",
+  "https://www.livius.org/articles/person/didius-julianus/didius-julianus-2/",
+  "https://www.worldhistory.org/Didius_Julianus/"
+ ],
+ "translation_es": "El Imperio romano fue vendido al mejor postor. En el año 193, la Guardia Pretoriana mató a su emperador y puso su trono en venta. Aparecieron dos postores, uno gritando ofertas desde afuera de la muralla. Didio Juliano ganó prometiéndole a cada soldado 25.000 sestercios. La multitud en Roma lo abucheó, y el ejército del Danubio eligió a su propio emperador. El general Septimio Severo marchó sobre Roma, y el Senado le dio la espalda a Juliano. Duró apenas 66 días, todo porque… el Imperio romano fue vendido al mejor postor.",
+ "youtube": {
+  "title": "The Roman Empire was once sold to the highest bidder",
+  "category": "EDUCATION"
+ }
+}

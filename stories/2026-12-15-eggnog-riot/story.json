@@ -1,0 +1,540 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "West Point cadets once started a riot over eggnog.",
+  "By 1826, the academy had banned alcohol, even at Christmas.",
+  "So three cadets took a boat across the Hudson to buy whiskey.",
+  "They spiked the eggnog and partied in the barracks all night.",
+  "At 4 a.m., an officer tried to break it up, and the cadets rebelled.",
+  "Windows were smashed, banisters ripped off, and about 70 cadets got involved.",
+  "Nineteen were court-martialed, all because"
+ ],
+ "hook": [
+  "WEST POINT",
+  "*EGGNOG RIOT"
+ ],
+ "comment": "Was a court-martial too harsh for a Christmas party?",
+ "badge_line": 3,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--mischief-maker.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-hudson",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -74.5,
+     "lat": 42.1,
+     "grados": 15
+    },
+    "hasta": {
+     "lon": -74.2,
+     "lat": 41.8,
+     "grados": 12
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "ny",
+      "color": "amarillo",
+      "op": 0.75,
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -74.8,
+       42.3
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -73.956,
+      "lat": 41.391,
+      "nombre": "West Point",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "riot",
+      "lon": -74.35,
+      "lat": 41.0,
+      "cosa": "cuenco",
+      "tam": 0.9
+     },
+     {
+      "en": "eggnog",
+      "lon": -73.55,
+      "lat": 40.95,
+      "cosa": "barril",
+      "tam": 0.8
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "By 1826",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "sup",
+      "traje": "general",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "banned",
+        "hace": "niega"
+       },
+       {
+        "en": "Christmas",
+        "hace": "jarras"
+       }
+      ]
+     },
+     {
+      "q": "c1",
+      "traje": "soldado_frances",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#7d8590"
+      },
+      "acciones": [
+       {
+        "en": "alcohol",
+        "hace": "susto"
+       },
+       {
+        "en": "Christmas",
+        "hace": "triste"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "even",
+      "a": "c1",
+      "texto": "Not even eggnog?!",
+      "ancho": 230
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1826",
+      "tipo": "titular",
+      "texto": "1826",
+      "x": 960,
+      "y": 200,
+      "tam": 120
+     },
+     {
+      "en": "alcohol",
+      "tipo": "titular",
+      "texto": "NO ALCOHOL",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So three",
+    "decorado": "rio",
+    "noche": true,
+    "actores": [
+     {
+      "q": "c1",
+      "traje": "soldado_frances",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#7d8590"
+      },
+      "lleva": "barril",
+      "acciones": [
+       {
+        "en": "boat",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "whiskey",
+        "hace": "rie"
+       }
+      ]
+     },
+     {
+      "q": "c2",
+      "traje": "soldado_frances",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#7d8590"
+      },
+      "acciones": [
+       {
+        "en": "across",
+        "hace": "senala",
+        "lado": -1
+       },
+       {
+        "en": "buy",
+        "hace": "mira_camara"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Hudson",
+      "a": "c2",
+      "texto": "Shh! It's... milk.",
+      "ancho": 230
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Hudson",
+      "tipo": "titular",
+      "texto": "HUDSON RIVER",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "They spiked",
+    "decorado": "interior",
+    "noche": true,
+    "actores": [
+     {
+      "q": "c1",
+      "traje": "soldado_frances",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#7d8590"
+      },
+      "lleva": "cuenco",
+      "acciones": [
+       {
+        "en": "spiked",
+        "hace": "rie"
+       },
+       {
+        "en": "partied",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "c2",
+      "traje": "soldado_frances",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#7d8590"
+      },
+      "acciones": [
+       {
+        "en": "eggnog",
+        "hace": "celebra"
+       },
+       {
+        "en": "night",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "barracks",
+      "cosa": "barril",
+      "x": 960,
+      "y": 900,
+      "salta": -60
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "partied",
+      "a": "c2",
+      "texto": "Merry Christmas, sir!",
+      "ancho": 250
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "At 4",
+    "decorado": "interior",
+    "noche": true,
+    "actores": [
+     {
+      "q": "off",
+      "traje": "general",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#1f3a5f"
+      },
+      "acciones": [
+       {
+        "en": "officer",
+        "hace": "enfada"
+       },
+       {
+        "en": "break",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "c1",
+      "traje": "soldado_frances",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#7d8590"
+      },
+      "lleva": "cuenco",
+      "acciones": [
+       {
+        "en": "officer",
+        "hace": "susto"
+       },
+       {
+        "en": "rebelled",
+        "hace": "enfada"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "tried",
+      "a": "c1",
+      "texto": "Act natural!",
+      "ancho": 200
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "4",
+      "tipo": "titular",
+      "texto": "4 A.M.",
+      "x": 960,
+      "y": 200,
+      "tam": 120
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Windows were",
+    "decorado": "nieve",
+    "noche": true,
+    "actores": [
+     {
+      "q": "c1",
+      "traje": "soldado_frances",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#7d8590"
+      },
+      "acciones": [
+       {
+        "en": "smashed",
+        "hace": "celebra"
+       },
+       {
+        "en": "about",
+        "hace": "rie"
+       }
+      ]
+     },
+     {
+      "q": "c2",
+      "traje": "soldado_frances",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#7d8590"
+      },
+      "acciones": [
+       {
+        "en": "banisters",
+        "hace": "levanta"
+       },
+       {
+        "en": "involved",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "smashed",
+      "cosa": "libro",
+      "x": 780,
+      "y": 560,
+      "salta": -120
+     },
+     {
+      "en": "ripped",
+      "cosa": "reloj",
+      "x": 1140,
+      "y": 560,
+      "salta": -120
+     },
+     {
+      "en": "cadets",
+      "cosa": "barril",
+      "x": 960,
+      "y": 960,
+      "salta": -80
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "ripped",
+      "a": "c2",
+      "texto": "Best Christmas ever!",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "70",
+      "tipo": "titular",
+      "texto": "70 CADETS",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Nineteen were",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "sup",
+      "traje": "general",
+      "x": 1460,
+      "mira": 1,
+      "lleva": "libro",
+      "acciones": [
+       {
+        "en": "were",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "c1",
+      "traje": "soldado_frances",
+      "x": 1700,
+      "mira": -1,
+      "colores": {
+       "color": "#7d8590"
+      },
+      "acciones": [
+       {
+        "en": "were",
+        "hace": "triste"
+       },
+       {
+        "en": "because",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "all",
+      "a": "c1",
+      "texto": "Worth it?",
+      "ancho": 180
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Nineteen",
+      "tipo": "titular",
+      "texto": "19 ON TRIAL",
+      "x": 1580,
+      "y": 200,
+      "tam": 90
+     }
+    ],
+    "corte": 1580
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-hudson",
+   "--zona",
+   "-84",
+   "48",
+   "-65",
+   "36.5",
+   "--grados-min",
+   "6.5",
+   "--regiones",
+   "USA:New York=ny,Alaska+Hawaii=_,*=usa"
+  ]
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Eggnog_riot",
+  "https://www.army.mil/article/49823/the_eggnog_riot",
+  "https://www.history.com/articles/when-eggnog-sparked-a-riot-at-west-point"
+ ],
+ "translation_es": "Unos cadetes de West Point una vez armaron un motín por el ponche de huevo. Para 1826, la academia había prohibido el alcohol, incluso en Navidad. Así que tres cadetes cruzaron el río Hudson en bote para comprar whisky. Le pusieron alcohol al ponche de huevo y estuvieron de fiesta en el cuartel toda la noche. A las 4 de la mañana, un oficial intentó cortar la fiesta, y los cadetes se rebelaron. Ventanas rotas, barandas arrancadas, y unos 70 cadetes metidos en el lío. Diecinueve fueron a corte marcial, todo porque… unos cadetes de West Point una vez armaron un motín por el ponche de huevo.",
+ "youtube": {
+  "title": "West Point cadets once rioted over eggnog",
+  "category": "EDUCATION"
+ }
+}
