@@ -1,0 +1,745 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Key West once declared war on the United States.",
+  "In 1982, a Border Patrol roadblock jammed the highway to the Keys.",
+  "Traffic backed up for miles, and tourism suffered.",
+  "So Key West declared independence as the Conch Republic.",
+  "The mayor declared war by breaking stale Cuban bread over a man in Navy uniform.",
+  "One minute later, he surrendered.",
+  "Then he asked for a billion dollars in foreign aid.",
+  "The roadblock soon vanished, all because"
+ ],
+ "hook": [
+  "KEY WEST",
+  "*VS. USA"
+ ],
+ "comment": "Would you have joined the Conch Republic?",
+ "badge_line": 3,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--sneaky-snitch.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-keys-wide",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -83.5,
+     "lat": 30.0,
+     "grados": 32
+    },
+    "hasta": {
+     "lon": -83.2,
+     "lat": 29.5,
+     "grados": 29
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "morado",
+      "op": 0.55,
+      "cara": "enfado",
+      "cara_en": "United",
+      "cara_lugar": [
+       -84.8,
+       31.5
+      ]
+     },
+     {
+      "en": 0,
+      "id": "fl_resto",
+      "color": "morado",
+      "op": 0.55
+     },
+     {
+      "en": 0,
+      "id": "cayos",
+      "color": "amarillo",
+      "cara": "malo",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -81.2,
+       24.25
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -81.78,
+      "lat": 24.555,
+      "nombre": "Key West",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "war",
+      "de": [
+       -81.6,
+       24.8
+      ],
+      "a": [
+       -81.9,
+       27.6
+      ],
+      "d": 1.4,
+      "color": "amarillo"
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-keys",
+    "encuadre": false,
+    "guia": false,
+    "en": "In 1982",
+    "cam": {
+     "lon": -80.9,
+     "lat": 25.9,
+     "grados": 9
+    },
+    "hasta": {
+     "lon": -80.85,
+     "lat": 25.85,
+     "grados": 8.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "fl_resto",
+      "color": "morado",
+      "op": 0.55
+     },
+     {
+      "en": 0,
+      "id": "cayos",
+      "color": "amarillo",
+      "cara": "susto",
+      "cara_en": "jammed",
+      "cara_lugar": [
+       -81.0,
+       24.4
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -81.78,
+      "lat": 24.555,
+      "nombre": "Key West",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "roadblock",
+      "lon": -80.48,
+      "lat": 25.43,
+      "cosa": "muro",
+      "tam": 0.5
+     }
+    ],
+    "flechas": [
+     {
+      "en": "highway",
+      "de": [
+       -81.7,
+       24.65
+      ],
+      "a": [
+       -80.55,
+       25.38
+      ],
+      "curva": 0.15,
+      "color": "amarillo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1982",
+      "tipo": "titular",
+      "texto": "1982",
+      "x": 960,
+      "y": 200,
+      "tam": 120
+     },
+     {
+      "en": "roadblock",
+      "tipo": "titular",
+      "texto": "ROADBLOCK",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Traffic",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "ag",
+      "traje": "soldado_moderno",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#4b5d3a"
+      },
+      "acciones": [
+       {
+        "en": "Traffic",
+        "hace": "niega"
+       },
+       {
+        "en": "tourism",
+        "hace": "jarras"
+       }
+      ]
+     },
+     {
+      "q": "t1",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "cesta",
+      "acciones": [
+       {
+        "en": "backed",
+        "hace": "enfada"
+       },
+       {
+        "en": "suffered",
+        "hace": "triste"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "for",
+      "a": "t1",
+      "texto": "Are we there yet?",
+      "ancho": 220
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Traffic",
+      "tipo": "titular",
+      "texto": "TRAFFIC JAM",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-keys",
+    "encuadre": false,
+    "guia": false,
+    "en": "So Key",
+    "cam": {
+     "lon": -80.95,
+     "lat": 25.85,
+     "grados": 8.5
+    },
+    "hasta": {
+     "lon": -81.1,
+     "lat": 25.7,
+     "grados": 7.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "fl_resto",
+      "color": "morado",
+      "op": 0.55
+     },
+     {
+      "en": 0,
+      "id": "cayos",
+      "color": "amarillo"
+     },
+     {
+      "en": "independence",
+      "id": "cayos",
+      "color": "naranja",
+      "modo": "crece",
+      "cara": "feliz",
+      "cara_en": "independence",
+      "cara_lugar": [
+       -81.0,
+       24.4
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -81.78,
+      "lat": 24.555,
+      "nombre": "Key West",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "Conch",
+      "lon": -81.75,
+      "lat": 24.95,
+      "cosa": "isla",
+      "tam": 1.0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Conch",
+      "tipo": "titular",
+      "texto": "CONCH REPUBLIC",
+      "x": 960,
+      "y": 580,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "The mayor",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "pm",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "lleva": "trigo",
+      "acciones": [
+       {
+        "en": "declared",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "breaking",
+        "hace": "ataca"
+       }
+      ]
+     },
+     {
+      "q": "nv",
+      "traje": "soldado_moderno",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#f2f2f2"
+      },
+      "acciones": [
+       {
+        "en": "bread",
+        "hace": "susto"
+       },
+       {
+        "en": "uniform",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "over",
+      "a": "nv",
+      "texto": "Ow! Is that bread?",
+      "ancho": 230
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "war",
+      "tipo": "titular",
+      "texto": "WAR!",
+      "x": 960,
+      "y": 200,
+      "tam": 130
+     },
+     {
+      "en": "bread",
+      "tipo": "titular",
+      "texto": "STALE BREAD",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "One minute",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "pm",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "lleva": "bandera_blanca",
+      "acciones": [
+       {
+        "en": "later",
+        "hace": "agacha"
+       },
+       {
+        "en": "surrendered",
+        "hace": "quita_sombrero"
+       }
+      ]
+     },
+     {
+      "q": "nv",
+      "traje": "soldado_moderno",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#f2f2f2"
+      },
+      "acciones": [
+       {
+        "en": "minute",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "later",
+      "a": "pm",
+      "texto": "We give up!",
+      "ancho": 200
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "One",
+      "tipo": "titular",
+      "texto": "1 MINUTE",
+      "x": 960,
+      "y": 200,
+      "tam": 120
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Then he asked",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "pm",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "lleva": "billete",
+      "acciones": [
+       {
+        "en": "asked",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "aid",
+        "hace": "rie"
+       }
+      ]
+     },
+     {
+      "q": "of",
+      "traje": "ministro",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "billion",
+        "hace": "susto"
+       },
+       {
+        "en": "aid",
+        "hace": "niega"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "dollars",
+      "cosa": "monton_monedas",
+      "x": 960,
+      "y": 900,
+      "salta": -80
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "foreign",
+      "a": "pm",
+      "texto": "We take cash!",
+      "ancho": 210
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "billion",
+      "tipo": "titular",
+      "texto": "$1 BILLION",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-keys",
+    "encuadre": false,
+    "guia": false,
+    "en": "The roadblock",
+    "cam": {
+     "lon": -80.9,
+     "lat": 25.85,
+     "grados": 8.5
+    },
+    "hasta": {
+     "lon": -80.9,
+     "lat": 25.9,
+     "grados": 9
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "fl_resto",
+      "color": "morado",
+      "op": 0.55
+     },
+     {
+      "en": 0,
+      "id": "cayos",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "vanished",
+      "cara_lugar": [
+       -81.0,
+       24.4
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -81.78,
+      "lat": 24.555,
+      "nombre": "Key West",
+      "aro": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "soon",
+      "de": [
+       -81.7,
+       24.65
+      ],
+      "a": [
+       -80.55,
+       25.38
+      ],
+      "curva": 0.15,
+      "color": "amarillo"
+     },
+     {
+      "en": "vanished",
+      "de": [
+       -80.5,
+       25.45
+      ],
+      "a": [
+       -80.4,
+       26.2
+      ],
+      "color": "amarillo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "vanished",
+      "tipo": "titular",
+      "texto": "ROADBLOCK GONE",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-keys-wide",
+   "--zona",
+   "-101",
+   "40",
+   "-66",
+   "19",
+   "--grados-min",
+   "16",
+   "--regiones",
+   "USA:Florida=florida,Alaska+Hawaii=_,*=usa"
+  ],
+  [
+   "--nombre",
+   "ohd-keys",
+   "--zona",
+   "-87",
+   "30",
+   "-75",
+   "22",
+   "--grados-min",
+   "4.4",
+   "--regiones",
+   "USA:Florida=florida"
+  ]
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Conch_Republic",
+  "https://myfloridahistory.org/node/2434",
+  "https://www.cbsnews.com/miami/news/conch-republic-celebrates-40th-anniversary-of-symbolic-secession-from-us",
+  "https://ebsco.com/research-starters/history/conch-republic",
+  "https://worldatlas.com/articles/did-you-know-key-west-florida-tried-to-secede-from-the-u-s-in-1982.html"
+ ],
+ "translation_es": "Key West una vez le declaró la guerra a Estados Unidos. En 1982, un control de la Patrulla Fronteriza trabó la ruta hacia los Cayos. Se armó una fila de autos de varias millas, y el turismo sufrió. Entonces Key West declaró su independencia como la República de la Concha (Conch Republic). El intendente declaró la guerra rompiendo un pan cubano duro sobre un hombre con uniforme de la Marina. Un minuto después, se rindió. Y después pidió mil millones de dólares de ayuda externa. El control desapareció al poco tiempo, todo porque… Key West una vez le declaró la guerra a Estados Unidos.",
+ "youtube": {
+  "title": "Key West once declared war on the United States",
+  "category": "EDUCATION"
+ },
+ "partir": {
+  "ohd-keys-wide": {
+   "florida": {
+    "cayos": {
+     "dentro_de": [
+      [
+       -82.3,
+       24.3
+      ],
+      [
+       -79.9,
+       24.3
+      ],
+      [
+       -79.9,
+       25.36
+      ],
+      [
+       -80.3,
+       25.36
+      ],
+      [
+       -80.42,
+       25.25
+      ],
+      [
+       -80.55,
+       25.17
+      ],
+      [
+       -80.8,
+       25.05
+      ],
+      [
+       -81.2,
+       24.95
+      ],
+      [
+       -82.3,
+       24.95
+      ]
+     ]
+    },
+    "fl_resto": {
+     "resto": true
+    }
+   }
+  },
+  "ohd-keys": {
+   "florida": {
+    "cayos": {
+     "dentro_de": [
+      [
+       -82.3,
+       24.3
+      ],
+      [
+       -79.9,
+       24.3
+      ],
+      [
+       -79.9,
+       25.36
+      ],
+      [
+       -80.3,
+       25.36
+      ],
+      [
+       -80.42,
+       25.25
+      ],
+      [
+       -80.55,
+       25.17
+      ],
+      [
+       -80.8,
+       25.05
+      ],
+      [
+       -81.2,
+       24.95
+      ],
+      [
+       -82.3,
+       24.95
+      ]
+     ]
+    },
+    "fl_resto": {
+     "resto": true
+    }
+   }
+  }
+ }
+}

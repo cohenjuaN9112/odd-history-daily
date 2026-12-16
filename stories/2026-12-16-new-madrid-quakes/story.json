@@ -1,0 +1,736 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Witnesses swore the Mississippi River ran backward.",
+  "It started 215 years ago today, with a 2 a.m. earthquake.",
+  "Two more giant quakes hit by February 1812.",
+  "The shaking woke people as far away as Washington, D.C.",
+  "The town of New Madrid, Missouri, was wrecked.",
+  "Waves rushed upstream, making the river look like it flowed the wrong way.",
+  "In Tennessee, the ground sank and filled up into a brand-new lake.",
+  "Reelfoot Lake is still there, from the winter when"
+ ],
+ "hook": [
+  "MISSISSIPPI",
+  "*BACKWARD?"
+ ],
+ "comment": "Would you have stayed after months of earthquakes?",
+ "badge_line": 3,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "misterio--hidden-past.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-madrid",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -89.6,
+     "lat": 37.3,
+     "grados": 16
+    },
+    "hasta": {
+     "lon": -89.55,
+     "lat": 37.15,
+     "grados": 14
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.3
+     },
+     {
+      "en": 0,
+      "id": "missouri",
+      "color": "rojo",
+      "op": 0.6,
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -90.9,
+       37.3
+      ]
+     },
+     {
+      "en": 0,
+      "id": "tennessee",
+      "color": "naranja",
+      "op": 0.6,
+      "cara": "susto",
+      "cara_en": "River",
+      "cara_lugar": [
+       -88.5,
+       35.75
+      ]
+     },
+     {
+      "en": 0,
+      "id": "kentucky",
+      "color": "amarillo",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "arkansas",
+      "color": "amarillo",
+      "op": 0.35
+     }
+    ],
+    "flechas": [
+     {
+      "en": "swore",
+      "de": [
+       -90.05,
+       35.2
+      ],
+      "a": [
+       -89.95,
+       35.85
+      ],
+      "color": "amarillo"
+     },
+     {
+      "en": "Mississippi",
+      "de": [
+       -89.85,
+       35.95
+      ],
+      "a": [
+       -89.6,
+       36.45
+      ],
+      "color": "amarillo"
+     },
+     {
+      "en": "backward",
+      "de": [
+       -89.45,
+       36.75
+      ],
+      "a": [
+       -89.2,
+       37.15
+      ],
+      "color": "amarillo"
+     }
+    ],
+    "pins": [
+     {
+      "en": "ran",
+      "lon": -89.527,
+      "lat": 36.586,
+      "nombre": "New Madrid",
+      "aro": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "It started",
+    "decorado": "rio",
+    "noche": true,
+    "actores": [
+     {
+      "q": "c1",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "started",
+        "hace": "susto"
+       },
+       {
+        "en": "earthquake",
+        "hace": "agacha"
+       }
+      ]
+     },
+     {
+      "q": "c2",
+      "traje": "campesina",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "today",
+        "hace": "enfada"
+       },
+       {
+        "en": "earthquake",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "years",
+      "a": "c2",
+      "texto": "Stop shaking the bed!",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "215",
+      "tipo": "titular",
+      "texto": "215 YEARS AGO",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     },
+     {
+      "en": "2",
+      "tipo": "titular",
+      "texto": "2 A.M.",
+      "x": 960,
+      "y": 200,
+      "tam": 120
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Two more",
+    "decorado": "nieve",
+    "actores": [
+     {
+      "q": "c2",
+      "traje": "campesina",
+      "x": 820,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "Two",
+        "hace": "susto"
+       },
+       {
+        "en": "February",
+        "hace": "agacha"
+       }
+      ]
+     },
+     {
+      "q": "c1",
+      "traje": "colono",
+      "x": 1100,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "more",
+        "hace": "susto"
+       },
+       {
+        "en": "quakes",
+        "hace": "cae",
+        "lado": -1
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "hit",
+      "a": "c2",
+      "texto": "Not AGAIN?!",
+      "ancho": 200
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Two",
+      "tipo": "titular",
+      "texto": "2 MORE",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     },
+     {
+      "en": "February",
+      "tipo": "titular",
+      "texto": "FEB. 1812",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-madrid-east",
+    "encuadre": false,
+    "guia": false,
+    "en": "The shaking",
+    "cam": {
+     "lon": -87.5,
+     "lat": 38.6,
+     "grados": 30
+    },
+    "hasta": {
+     "lon": -79.0,
+     "lat": 38.6,
+     "grados": 30
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.3
+     },
+     {
+      "en": 0,
+      "id": "missouri",
+      "color": "rojo",
+      "op": 0.6,
+      "cara": "susto",
+      "cara_en": 0,
+      "cara_lugar": [
+       -91.2,
+       37.4
+      ]
+     },
+     {
+      "en": 0,
+      "id": "virginia",
+      "color": "amarillo",
+      "op": 0.6,
+      "cara": "susto",
+      "cara_en": "Washington",
+      "cara_lugar": [
+       -78.7,
+       37.5
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -89.527,
+      "lat": 36.586,
+      "nombre": "New Madrid",
+      "aro": true
+     },
+     {
+      "en": "far",
+      "lon": -77.037,
+      "lat": 38.907,
+      "nombre": "Washington",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "woke",
+      "de": [
+       -89.3,
+       36.75
+      ],
+      "a": [
+       -77.3,
+       38.85
+      ],
+      "curva": 0.15,
+      "color": "amarillo"
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "The town of",
+    "decorado": "rio",
+    "actores": [
+     {
+      "q": "c1",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "town",
+        "hace": "susto"
+       },
+       {
+        "en": "wrecked",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "c2",
+      "traje": "campesina",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "Madrid",
+        "hace": "senala",
+        "lado": -1
+       },
+       {
+        "en": "wrecked",
+        "hace": "triste"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "town",
+      "cosa": "barril",
+      "x": 760,
+      "y": 560,
+      "salta": -110
+     },
+     {
+      "en": "Missouri",
+      "cosa": "reloj",
+      "x": 1160,
+      "y": 560,
+      "salta": -110
+     },
+     {
+      "en": "wrecked",
+      "cosa": "libro",
+      "x": 960,
+      "y": 520,
+      "salta": -120
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "was",
+      "a": "c1",
+      "texto": "My house moved!",
+      "ancho": 220
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "New",
+      "tipo": "titular",
+      "texto": "NEW MADRID",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-madrid",
+    "encuadre": false,
+    "guia": false,
+    "en": "Waves rushed",
+    "cam": {
+     "lon": -89.6,
+     "lat": 36.75,
+     "grados": 9
+    },
+    "hasta": {
+     "lon": -89.55,
+     "lat": 36.7,
+     "grados": 8
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.3
+     },
+     {
+      "en": 0,
+      "id": "missouri",
+      "color": "rojo",
+      "op": 0.5,
+      "cara": "susto",
+      "cara_en": "river",
+      "cara_lugar": [
+       -90.35,
+       36.95
+      ]
+     },
+     {
+      "en": 0,
+      "id": "tennessee",
+      "color": "naranja",
+      "op": 0.5
+     },
+     {
+      "en": 0,
+      "id": "kentucky",
+      "color": "amarillo",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "arkansas",
+      "color": "amarillo",
+      "op": 0.35
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -89.527,
+      "lat": 36.586,
+      "nombre": "New Madrid",
+      "aro": true
+     }
+    ],
+    "barcos": [
+     {
+      "en": "Waves",
+      "de": [
+       -89.85,
+       35.95
+      ],
+      "a": [
+       -89.55,
+       36.45
+      ],
+      "d": 3.0,
+      "flota": 1
+     }
+    ],
+    "flechas": [
+     {
+      "en": "rushed",
+      "de": [
+       -90.0,
+       35.75
+      ],
+      "a": [
+       -89.8,
+       36.1
+      ],
+      "color": "amarillo"
+     },
+     {
+      "en": "upstream",
+      "de": [
+       -89.55,
+       36.25
+      ],
+      "a": [
+       -89.45,
+       36.5
+      ],
+      "color": "amarillo"
+     },
+     {
+      "en": "wrong",
+      "de": [
+       -89.25,
+       36.65
+      ],
+      "a": [
+       -89.15,
+       36.95
+      ],
+      "color": "amarillo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "upstream",
+      "tipo": "titular",
+      "texto": "UPSTREAM?!",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-madrid",
+    "encuadre": false,
+    "guia": false,
+    "en": "In Tennessee",
+    "cam": {
+     "lon": -89.35,
+     "lat": 36.55,
+     "grados": 7
+    },
+    "hasta": {
+     "lon": -89.38,
+     "lat": 36.5,
+     "grados": 6
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.3
+     },
+     {
+      "en": 0,
+      "id": "tennessee",
+      "color": "naranja",
+      "op": 0.5,
+      "cara": "susto",
+      "cara_en": "Tennessee",
+      "cara_lugar": [
+       -88.95,
+       36.05
+      ]
+     },
+     {
+      "en": 0,
+      "id": "missouri",
+      "color": "rojo",
+      "op": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "en": "sank",
+      "lon": -89.4,
+      "lat": 36.4,
+      "nombre": "Reelfoot Lake",
+      "aro": true
+     }
+    ],
+    "foco": {
+     "en": "filled",
+     "lon": -89.4,
+     "lat": 36.4,
+     "radio": 110
+    },
+    "rotulos": [
+     {
+      "en": "lake",
+      "tipo": "titular",
+      "texto": "NEW LAKE",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Reelfoot Lake",
+    "decorado": "laguna",
+    "actores": [
+     {
+      "q": "f1",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "lleva": "pez",
+      "acciones": [
+       {
+        "en": "still",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "winter",
+        "hace": "rie"
+       }
+      ]
+     },
+     {
+      "q": "f2",
+      "traje": "civil_mujer",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "Reelfoot",
+        "hace": "celebra"
+       },
+       {
+        "en": "there",
+        "hace": "asiente"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "is",
+      "a": "f1",
+      "texto": "Thanks, earthquake!",
+      "ancho": 230
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Reelfoot",
+      "tipo": "titular",
+      "texto": "REELFOOT LAKE",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-madrid",
+   "--zona",
+   "-99",
+   "43",
+   "-80",
+   "31",
+   "--grados-min",
+   "3.6",
+   "--regiones",
+   "USA:Missouri=missouri,Tennessee=tennessee,Kentucky=kentucky,Arkansas=arkansas,Illinois=illinois,Alaska+Hawaii=_,*=usa"
+  ],
+  [
+   "--nombre",
+   "ohd-madrid-east",
+   "--zona",
+   "-104",
+   "47",
+   "-63",
+   "29",
+   "--grados-min",
+   "16",
+   "--regiones",
+   "USA:Missouri=missouri,Virginia=virginia,Alaska+Hawaii=_,*=usa"
+  ]
+ ],
+ "sources": [
+  "https://www.usgs.gov/programs/earthquake-hazards/science/summary-1811-1812-new-madrid-earthquakes-sequence",
+  "https://science.nasa.gov/earth/earth-observatory/a-lake-born-out-of-an-earthquake-152214/",
+  "https://dps.arkansas.gov/?p=24539",
+  "https://encyclopediaofarkansas.net/entries/New-Madrid-Earthquakes-of-1811-1812-2218"
+ ],
+ "translation_es": "Hubo testigos que juraron que el río Misisipi corrió para atrás. Todo empezó hace 215 años, un día como hoy, con un terremoto a las 2 de la mañana. Para febrero de 1812 ya habían pegado dos terremotos gigantes más. El temblor despertó a gente tan lejos como Washington D.C. El pueblo de New Madrid, en Misuri, quedó destrozado. Unas olas subieron río arriba, y parecía que el río corría al revés. En Tennessee, el suelo se hundió y se llenó de agua: nació un lago nuevo. El lago Reelfoot sigue ahí, desde el invierno en que… hubo testigos que juraron que el río Misisipi corrió para atrás.",
+ "youtube": {
+  "title": "Witnesses swore the Mississippi River ran backward",
+  "category": "EDUCATION"
+ }
+}
