@@ -1,0 +1,564 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Britain made tea cheaper, so Boston dumped it.",
+  "In 1773, the Tea Act gave the East India Company a tax break.",
+  "Even with a tax, its tea was cheaper than smuggled Dutch tea.",
+  "But buying it meant accepting Parliament's right to tax the colonies.",
+  "So on December 16th, colonists dumped about 340 chests into Boston Harbor.",
+  "The only other thing they broke was a padlock.",
+  "They even replaced it, polite rebels furious that"
+ ],
+ "hook": [
+  "CHEAPER TEA",
+  "*REBELLION"
+ ],
+ "comment": "Would you have dumped the tea or drunk it?",
+ "badge_line": 2,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "barroco--procession-of-the-king.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-tea",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -71.8,
+     "lat": 42.0,
+     "grados": 22
+    },
+    "hasta": {
+     "lon": -71.4,
+     "lat": 42.1,
+     "grados": 20
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "colonias",
+      "color": "morado",
+      "op": 0.55
+     },
+     {
+      "en": 0,
+      "id": "mass",
+      "color": "amarillo",
+      "cara": "enfado",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -72.2,
+       42.35
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "lon": -71.06,
+      "lat": 42.36,
+      "nombre": "Boston",
+      "aro": true,
+      "en": 0.4
+     }
+    ],
+    "barcos": [
+     {
+      "en": 0,
+      "de": [
+       -64.0,
+       41.2
+      ],
+      "a": [
+       -70.6,
+       42.25
+      ],
+      "d": 2.4,
+      "flota": 3,
+      "color": "rojo",
+      "curva": 0.08
+     }
+    ],
+    "iconos": [
+     {
+      "en": "dumped",
+      "lon": -69.9,
+      "lat": 41.85,
+      "cosa": "te",
+      "tam": 0.8
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1773",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "min",
+      "traje": "ministro",
+      "x": 840,
+      "mira": 1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "Act",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "break",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "co",
+      "traje": "mercader",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "Company",
+        "hace": "quita_sombrero"
+       },
+       {
+        "en": "break",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "break",
+      "cosa": "monton_monedas",
+      "x": 960,
+      "y": 900,
+      "salta": -80
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "break",
+      "a": "co",
+      "texto": "Tea sale! Tea sale!",
+      "ancho": 230
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1773",
+      "tipo": "titular",
+      "texto": "1773",
+      "x": 960,
+      "y": 200,
+      "tam": 130
+     },
+     {
+      "en": "Tea",
+      "tipo": "titular",
+      "texto": "TEA ACT",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "papel",
+    "guia": false,
+    "en": "Even with",
+    "cosas": [
+     {
+      "en": "its tea",
+      "tarjeta": "COMPANY",
+      "cosa": "te",
+      "escala": 0.6,
+      "x": 835,
+      "y": 640,
+      "ancho": 230,
+      "alto": 250
+     },
+     {
+      "en": "smuggled",
+      "tarjeta": "SMUGGLED",
+      "cosa": "barril",
+      "escala": 0.6,
+      "x": 1085,
+      "y": 640,
+      "ancho": 230,
+      "alto": 250,
+      "tachar_en": "Dutch"
+     },
+     {
+      "en": "cheaper",
+      "palabra": "CHEAPER",
+      "x": 960,
+      "y": 430,
+      "tam": 70,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-tea",
+    "encuadre": false,
+    "guia": false,
+    "en": "But buying",
+    "cam": {
+     "lon": -74.6,
+     "lat": 41.2,
+     "grados": 34
+    },
+    "hasta": {
+     "lon": -74.4,
+     "lat": 40.9,
+     "grados": 32
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "colonias",
+      "color": "morado",
+      "op": 0.55,
+      "cara": "enfado",
+      "cara_en": "colonies",
+      "cara_lugar": [
+       -77.4,
+       40.9
+      ]
+     },
+     {
+      "en": 0,
+      "id": "mass",
+      "color": "amarillo"
+     }
+    ],
+    "pins": [
+     {
+      "lon": -71.06,
+      "lat": 42.36,
+      "nombre": "Boston",
+      "aro": true,
+      "en": 0,
+      "izquierda": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "accepting",
+      "lon": -71.9,
+      "lat": 37.1,
+      "cosa": "corona",
+      "tam": 1.0
+     }
+    ],
+    "flechas": [
+     {
+      "en": "right",
+      "de": [
+       -72.2,
+       37.6
+      ],
+      "a": [
+       -75.3,
+       39.4
+      ],
+      "curva": 0.1,
+      "color": "rojo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "tax",
+      "tipo": "titular",
+      "texto": "TAX",
+      "x": 960,
+      "y": 200,
+      "tam": 140
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So on December",
+    "decorado": "puerto",
+    "noche": true,
+    "actores": [
+     {
+      "q": "c1",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "colonists",
+        "hace": "levanta"
+       },
+       {
+        "en": "dumped",
+        "hace": "ataca"
+       }
+      ]
+     },
+     {
+      "q": "c2",
+      "traje": "colono",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#6b4a2b"
+      },
+      "acciones": [
+       {
+        "en": "dumped",
+        "hace": "levanta"
+       },
+       {
+        "en": "chests",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "dumped",
+      "cosa": "te",
+      "x": 900,
+      "y": 940,
+      "salta": -220,
+      "escala": 0.7
+     },
+     {
+      "en": "chests",
+      "cosa": "te",
+      "x": 1020,
+      "y": 950,
+      "salta": -220,
+      "escala": 0.7
+     },
+     {
+      "en": "Harbor",
+      "cosa": "te",
+      "x": 960,
+      "y": 960,
+      "salta": -220,
+      "escala": 0.7
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Harbor",
+      "a": "c2",
+      "texto": "Enjoy your discount!",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "December",
+      "tipo": "titular",
+      "texto": "DEC. 16, 1773",
+      "x": 960,
+      "y": 200,
+      "tam": 72
+     },
+     {
+      "en": "chests",
+      "tipo": "titular",
+      "texto": "340 CHESTS",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "The only other",
+    "decorado": "puerto",
+    "noche": true,
+    "actores": [
+     {
+      "q": "c1",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "broke",
+        "hace": "susto"
+       },
+       {
+        "en": "polite",
+        "hace": "quita_sombrero"
+       }
+      ]
+     },
+     {
+      "q": "cap",
+      "traje": "mercader",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#2f3f5c"
+      },
+      "acciones": [
+       {
+        "en": "padlock",
+        "hace": "jarras"
+       },
+       {
+        "en": "replaced",
+        "hace": "asiente"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "padlock",
+      "cosa": "cadenas",
+      "x": 960,
+      "y": 950,
+      "salta": -60,
+      "escala": 0.6
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "padlock",
+      "a": "c1",
+      "texto": "Oops. Our bad.",
+      "ancho": 200
+     },
+     {
+      "en": "polite",
+      "a": "cap",
+      "texto": "Such nice vandals!",
+      "ancho": 230
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "padlock",
+      "tipo": "titular",
+      "texto": "1 PADLOCK",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     },
+     {
+      "en": "replaced",
+      "tipo": "titular",
+      "texto": "REPLACED",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-tea",
+    "encuadre": false,
+    "guia": false,
+    "en": "furious",
+    "cam": {
+     "lon": -71.4,
+     "lat": 42.1,
+     "grados": 20
+    },
+    "hasta": {
+     "lon": -71.8,
+     "lat": 42.0,
+     "grados": 22
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "colonias",
+      "color": "morado",
+      "op": 0.55
+     },
+     {
+      "en": 0,
+      "id": "mass",
+      "color": "amarillo",
+      "cara": "enfado",
+      "cara_en": 0,
+      "cara_lugar": [
+       -72.2,
+       42.35
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "lon": -71.06,
+      "lat": 42.36,
+      "nombre": "Boston",
+      "aro": true,
+      "en": 0
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -69.9,
+      "lat": 41.85,
+      "cosa": "te",
+      "tam": 0.8
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-tea",
+   "--zona",
+   "-96",
+   "50",
+   "-54",
+   "28",
+   "--grados-min",
+   "11",
+   "--regiones",
+   "USA:Massachusetts=mass,Maine+New Hampshire+Vermont+Rhode Island+Connecticut+New York+New Jersey+Pennsylvania+Delaware+Maryland+Virginia+West Virginia+North Carolina+South Carolina+Georgia=colonias"
+  ]
+ ],
+ "sources": [
+  "https://jyfmuseums.org/learn/research-and-collections/essays/the-tea-act-and-the-boston-tea-party",
+  "https://home.nps.gov/articles/000/boston-tea-party-in-real-time.htm",
+  "https://www.history.com/articles/tea-act",
+  "https://en.wikipedia.org/wiki/Tea_Act",
+  "https://www.bostonteapartyship.com/boston-tea-party-damage"
+ ],
+ "translation_es": "Gran Bretaña abarató el té, así que Boston lo tiró al agua. En 1773, la Ley del Té le dio a la Compañía de las Indias Orientales una rebaja de impuestos. Aun con un impuesto, su té salía más barato que el té holandés de contrabando. Pero comprarlo significaba aceptar el derecho del Parlamento a cobrarles impuestos a las colonias. Así que el 16 de diciembre, los colonos tiraron unos 340 cofres al puerto de Boston. Lo único más que rompieron fue un candado. Y hasta lo repusieron: rebeldes educados, furiosos porque… Gran Bretaña abarató el té, así que Boston lo tiró al agua.",
+ "youtube": {
+  "title": "Britain made tea cheaper, so Boston dumped it",
+  "category": "EDUCATION"
+ }
+}

@@ -1,0 +1,711 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Ohio's license plate put the first airplane in reverse.",
+  "The Wright brothers were from Dayton, Ohio.",
+  "But their first flight was in North Carolina, in 1903.",
+  "Both states brag about it on their license plates.",
+  "In 2021, Ohio's new design showed their plane towing a banner.",
+  "But the banner hung from the front, so it flew backward.",
+  "North Carolina's transportation department tweeted: \"They wouldn't know. They weren't there.\"",
+  "Ohio recycled 35,000 printed plates, but nobody forgot that"
+ ],
+ "hook": [
+  "OHIO PLATE",
+  "*IN REVERSE"
+ ],
+ "comment": "Who really deserves the credit: Ohio or North Carolina?",
+ "badge_line": 3,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--mischief-maker.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wright",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -80.4,
+     "lat": 39.1,
+     "grados": 32
+    },
+    "hasta": {
+     "lon": -80.6,
+     "lat": 39.2,
+     "grados": 30
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "morado",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "ohio",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -82.7,
+       40.3
+      ]
+     },
+     {
+      "en": 0,
+      "id": "ncarolina",
+      "color": "azul"
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0.5,
+      "lon": -78.3,
+      "lat": 40.9,
+      "cosa": "avion",
+      "tam": 0.9
+     }
+    ],
+    "flechas": [
+     {
+      "en": "reverse",
+      "de": [
+       -77.6,
+       39.95
+      ],
+      "a": [
+       -80.7,
+       39.95
+      ],
+      "color": "amarillo"
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wright",
+    "encuadre": false,
+    "guia": false,
+    "en": "The Wright",
+    "cam": {
+     "lon": -82.7,
+     "lat": 40.9,
+     "grados": 20
+    },
+    "hasta": {
+     "lon": -82.7,
+     "lat": 40.8,
+     "grados": 18
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "morado",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "ohio",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "Dayton",
+      "cara_lugar": [
+       -82.3,
+       40.5
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "brothers",
+      "lon": -84.19,
+      "lat": 39.76,
+      "nombre": "Dayton",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Wright",
+      "tipo": "titular",
+      "texto": "THE WRIGHTS",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wright",
+    "encuadre": false,
+    "guia": false,
+    "en": "But their first",
+    "cam": {
+     "lon": -79.7,
+     "lat": 38.7,
+     "grados": 32
+    },
+    "hasta": {
+     "lon": -79.6,
+     "lat": 38.4,
+     "grados": 31
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "morado",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "ohio",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": "1903",
+      "cara_lugar": [
+       -82.2,
+       40.85
+      ]
+     },
+     {
+      "en": 0,
+      "id": "ncarolina",
+      "color": "azul",
+      "cara": "feliz",
+      "cara_en": "North",
+      "cara_lugar": [
+       -79.4,
+       35.6
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -84.19,
+      "lat": 39.76,
+      "nombre": "Dayton",
+      "aro": true
+     },
+     {
+      "lon": -75.67,
+      "lat": 36.02,
+      "nombre": "Kitty Hawk",
+      "aro": true,
+      "izquierda": true,
+      "en": "Carolina"
+     }
+    ],
+    "flechas": [
+     {
+      "en": "first",
+      "de": [
+       -84.1,
+       39.7
+      ],
+      "a": [
+       -75.8,
+       36.1
+      ],
+      "curva": 0.15,
+      "color": "amarillo",
+      "puntos": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "flight",
+      "lon": -76.9,
+      "lat": 37.4,
+      "cosa": "avion",
+      "tam": 0.8
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1903",
+      "tipo": "titular",
+      "texto": "1903",
+      "x": 960,
+      "y": 200,
+      "tam": 130
+     }
+    ]
+   },
+   {
+    "tipo": "papel",
+    "guia": false,
+    "en": "Both states",
+    "cosas": [
+     {
+      "en": "Both",
+      "pais": "ohd-wright:ohio",
+      "color": "rojo",
+      "x": 815,
+      "escala": 0.68,
+      "pie": "OHIO",
+      "pose": "contento",
+      "mira": 1,
+      "habla": true
+     },
+     {
+      "en": "states",
+      "pais": "ohd-wright:ncarolina",
+      "color": "azul",
+      "x": 1105,
+      "escala": 0.62,
+      "pie": "N. CAROLINA",
+      "pose": "contento",
+      "mira": -1,
+      "habla": true
+     },
+     {
+      "en": "brag",
+      "palabra": "BIRTHPLACE",
+      "x": 815,
+      "y": 400,
+      "tam": 48
+     },
+     {
+      "en": "brag",
+      "palabra": "OF AVIATION",
+      "x": 815,
+      "y": 452,
+      "tam": 48
+     },
+     {
+      "en": "license",
+      "palabra": "FIRST IN",
+      "x": 1105,
+      "y": 400,
+      "tam": 48,
+      "rojo": true
+     },
+     {
+      "en": "license",
+      "palabra": "FLIGHT",
+      "x": 1105,
+      "y": 452,
+      "tam": 48,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "papel",
+    "guia": false,
+    "en": "In 2021",
+    "cosas": [
+     {
+      "en": "plane",
+      "cosa": "avion",
+      "x": 920,
+      "y": 660,
+      "escala": 1.0
+     },
+     {
+      "en": "banner",
+      "cosa": "bandera",
+      "x": 1140,
+      "y": 650,
+      "escala": 0.9
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "2021",
+      "tipo": "titular",
+      "texto": "2021",
+      "x": 960,
+      "y": 200,
+      "tam": 130
+     },
+     {
+      "en": "design",
+      "tipo": "titular",
+      "texto": "NEW PLATE",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wright",
+    "encuadre": false,
+    "guia": false,
+    "en": "But the banner",
+    "cam": {
+     "lon": -82.7,
+     "lat": 40.7,
+     "grados": 18
+    },
+    "hasta": {
+     "lon": -82.8,
+     "lat": 40.6,
+     "grados": 16
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "morado",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "ohio",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "backward",
+      "cara_lugar": [
+       -82.6,
+       40.0
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -82.2,
+      "lat": 41.05,
+      "cosa": "avion",
+      "tam": 1.0
+     }
+    ],
+    "flechas": [
+     {
+      "en": "flew",
+      "de": [
+       -81.6,
+       40.6
+      ],
+      "a": [
+       -84.2,
+       40.6
+      ],
+      "color": "amarillo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "front",
+      "tipo": "titular",
+      "texto": "WRONG END",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     },
+     {
+      "en": "backward",
+      "tipo": "titular",
+      "texto": "BACKWARD!",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wright",
+    "encuadre": false,
+    "guia": false,
+    "en": "North",
+    "cam": {
+     "lon": -78.6,
+     "lat": 36.6,
+     "grados": 20
+    },
+    "hasta": {
+     "lon": -79.0,
+     "lat": 37.2,
+     "grados": 24
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "morado",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "ohio",
+      "color": "rojo"
+     },
+     {
+      "en": 0,
+      "id": "ncarolina",
+      "color": "azul",
+      "cara": "malo",
+      "cara_en": "North",
+      "cara_lugar": [
+       -79.0,
+       35.6
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.67,
+      "lat": 36.02,
+      "nombre": "Kitty Hawk",
+      "aro": true,
+      "izquierda": true,
+      "en": 0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "tweeted",
+      "tipo": "titular",
+      "texto": "#FIRSTINFLIGHT",
+      "x": 960,
+      "y": 200,
+      "tam": 64
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": 22.45,
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "oh",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#b8322b"
+      },
+      "acciones": [
+       {
+        "en": "know",
+        "hace": "enfada"
+       },
+       {
+        "en": "there",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "nc",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#3a6fb0"
+      },
+      "acciones": [
+       {
+        "en": 0.15,
+        "hace": "rie"
+       },
+       {
+        "en": "there",
+        "hace": "mira_camara"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "there",
+      "a": "oh",
+      "texto": "Ouch. Low blow.",
+      "ancho": 210
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "there",
+      "tipo": "titular",
+      "texto": "BURN!",
+      "x": 960,
+      "y": 200,
+      "tam": 130
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Ohio recycled",
+    "decorado": "fabrica",
+    "actores": [
+     {
+      "q": "w1",
+      "traje": "obrero",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "recycled",
+        "hace": "levanta"
+       },
+       {
+        "en": "plates",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "w2",
+      "traje": "obrero",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#3e6b8a"
+      },
+      "acciones": [
+       {
+        "en": 1.0,
+        "hace": "susto"
+       },
+       {
+        "en": "plates",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "printed",
+      "a": "w2",
+      "texto": "ALL of them?!",
+      "ancho": 200
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 1.0,
+      "tipo": "titular",
+      "texto": "35,000 PLATES",
+      "x": 960,
+      "y": 200,
+      "tam": 72
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wright",
+    "encuadre": false,
+    "guia": false,
+    "en": "but nobody",
+    "cam": {
+     "lon": -80.6,
+     "lat": 39.2,
+     "grados": 30
+    },
+    "hasta": {
+     "lon": -80.4,
+     "lat": 39.1,
+     "grados": 32
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "morado",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "ohio",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": 0,
+      "cara_lugar": [
+       -82.7,
+       40.3
+      ]
+     },
+     {
+      "en": 0,
+      "id": "ncarolina",
+      "color": "azul"
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -78.3,
+      "lat": 40.9,
+      "cosa": "avion",
+      "tam": 0.9
+     }
+    ],
+    "flechas": [
+     {
+      "en": "forgot",
+      "de": [
+       -77.6,
+       39.95
+      ],
+      "a": [
+       -80.7,
+       39.95
+      ],
+      "color": "amarillo"
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-wright",
+   "--zona",
+   "-100",
+   "50",
+   "-60",
+   "27",
+   "--grados-min",
+   "8.8",
+   "--regiones",
+   "USA:Ohio=ohio,North Carolina=ncarolina,Alaska+Hawaii=_,*=usa"
+  ]
+ ],
+ "sources": [
+  "https://www.wfae.org/charlotte-area/2021-10-24/ohio-mangles-wright-brothers-license-plate-design-prompting-twitter-shade-from-ncdot",
+  "https://www.nhpr.org/2021-10-25/ohio-reverses-course-after-its-new-license-plates-showed-the-wright-flyer-backwards",
+  "https://www.snopes.com/fact-check/ohio-license-plate/",
+  "https://www.aol.com/ohio-prints-35-000-license-220407979.html",
+  "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+  "https://www.nps.gov/articles/dayton-landscapes-in-aviation-history.htm",
+  "https://www.ncrabbithole.com/p/north-carolinas-unkillable-license-plate-1982",
+  "https://www.wral.com/3-states-tussle-over-bragging-rights-to-1st-flight/13031320/"
+ ],
+ "translation_es": "La patente de Ohio puso al primer avión en reversa. Los hermanos Wright eran de Dayton, Ohio. Pero su primer vuelo fue en Carolina del Norte, en 1903. Los dos estados se lo agrandan en sus patentes. En 2021, el nuevo diseño de Ohio mostraba su avión remolcando un cartel. Pero el cartel colgaba de la parte de adelante, así que volaba para atrás. El departamento de transporte de Carolina del Norte tuiteó: «No sabrían. No estaban ahí». Ohio recicló 35.000 patentes ya impresas, pero nadie se olvidó de que… la patente de Ohio puso al primer avión en reversa.",
+ "youtube": {
+  "title": "Ohio's license plate flew the Wright brothers backward",
+  "category": "EDUCATION"
+ }
+}
