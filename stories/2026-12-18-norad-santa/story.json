@@ -1,0 +1,722 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "A wrong number made the military track Santa.",
+  "In 1955, a Sears ad told kids to phone Santa directly.",
+  "But one call reached a command center watching for a Soviet attack.",
+  "Colonel Harry Shoup told his team to take the calls and track Santa.",
+  "That Christmas, airmen put Santa's sleigh on their glass tracking board.",
+  "Soon newspapers reported the military was tracking Santa.",
+  "In 1958, NORAD took over, and it still tracks him every Christmas Eve, because"
+ ],
+ "hook": [
+  "SANTA ON",
+  "*RADAR"
+ ],
+ "comment": "Would you have hung up or played along?",
+ "badge_line": 3,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-santa",
+   "--zona",
+   "-145",
+   "74",
+   "-55",
+   "20",
+   "--grados-min",
+   "26",
+   "--regiones",
+   "USA:Colorado=colorado,Alaska+Hawaii=_,*=usa",
+   "--regiones",
+   "CAN:*=canada"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--sneaky-snitch.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-santa",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -103,
+     "lat": 45,
+     "grados": 56
+    },
+    "hasta": {
+     "lon": -104,
+     "lat": 43,
+     "grados": 48
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.4
+     },
+     {
+      "en": 0,
+      "id": "canada",
+      "color": "rojo",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "colorado",
+      "color": "amarillo",
+      "op": 0.9,
+      "cara": "susto",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -107.3,
+       39.0
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0.4,
+      "lon": -104.82,
+      "lat": 38.83,
+      "nombre": "Colorado Springs",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0.2,
+      "lon": -104.8,
+      "lat": 42.4,
+      "cosa": "radar",
+      "tam": 0.9
+     },
+     {
+      "en": "track",
+      "lon": -100.8,
+      "lat": 48.4,
+      "cosa": "saco",
+      "tam": 0.9
+     }
+    ],
+    "flechas": [
+     {
+      "en": "military",
+      "de": [
+       -100.8,
+       47.7
+      ],
+      "a": [
+       -103.8,
+       41.6
+      ],
+      "color": "rojo",
+      "puntos": true,
+      "curva": 0.12
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1955",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "kid",
+      "traje": "nino",
+      "s": 0.6,
+      "x": 860,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "Sears",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "phone",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "mom",
+      "traje": "civil_mujer",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "kids",
+        "hace": "asiente"
+       },
+       {
+        "en": "directly",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "phone",
+      "a": "kid",
+      "texto": "Santa's private line!",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1955",
+      "tipo": "titular",
+      "texto": "1955",
+      "x": 960,
+      "y": 200,
+      "tam": 130
+     },
+     {
+      "en": "Sears",
+      "tipo": "titular",
+      "texto": "CALL SANTA!",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ],
+    "cosas": [
+     {
+      "en": "ad",
+      "cosa": "pergamino",
+      "x": 960,
+      "y": 930,
+      "salta": -120,
+      "escala": 0.7
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-santa",
+    "encuadre": false,
+    "guia": false,
+    "en": "But one call",
+    "cam": {
+     "lon": -104.6,
+     "lat": 42.5,
+     "grados": 30
+    },
+    "hasta": {
+     "lon": -104.6,
+     "lat": 43.5,
+     "grados": 36
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.4
+     },
+     {
+      "en": 0,
+      "id": "canada",
+      "color": "rojo",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "colorado",
+      "color": "amarillo",
+      "op": 0.9,
+      "cara": "susto",
+      "cara_en": "Soviet",
+      "cara_lugar": [
+       -107.3,
+       39.0
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -104.82,
+      "lat": 38.83,
+      "nombre": "Colorado Springs",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "command",
+      "lon": -104.8,
+      "lat": 40.6,
+      "cosa": "radar",
+      "tam": 1.0
+     },
+     {
+      "en": "Soviet",
+      "lon": -102.3,
+      "lat": 46.3,
+      "cosa": "avion",
+      "tam": 0.8
+     },
+     {
+      "en": "attack",
+      "lon": -107.2,
+      "lat": 45.4,
+      "cosa": "avion",
+      "tam": 0.8
+     }
+    ],
+    "flechas": [
+     {
+      "en": "watching",
+      "de": [
+       -104.8,
+       41.2
+      ],
+      "a": [
+       -104.8,
+       44.6
+      ],
+      "color": "amarillo",
+      "puntos": true,
+      "curva": 0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "command",
+      "tipo": "titular",
+      "texto": "AIR DEFENSE",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     },
+     {
+      "en": "Soviet",
+      "tipo": "titular",
+      "texto": "SOVIET ATTACK?",
+      "x": 960,
+      "y": 200,
+      "tam": 72,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Colonel",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "col",
+      "traje": "general",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#34507e",
+       "sombreroColor": "#34507e"
+      },
+      "acciones": [
+       {
+        "en": "Shoup",
+        "hace": "piensa"
+       },
+       {
+        "en": "take",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "track",
+        "hace": "asiente"
+       }
+      ]
+     },
+     {
+      "q": "air",
+      "traje": "soldado_moderno",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "team",
+        "hace": "saluda"
+       },
+       {
+        "en": "Santa",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Colonel",
+      "a": "air",
+      "texto": "Sir, a kid wants Santa.",
+      "ancho": 250
+     },
+     {
+      "en": "calls",
+      "a": "air",
+      "texto": "Ho ho... ho?",
+      "ancho": 200
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-santa",
+    "encuadre": false,
+    "guia": false,
+    "en": "That Christmas",
+    "cam": {
+     "lon": -101,
+     "lat": 49,
+     "grados": 60
+    },
+    "hasta": {
+     "lon": -102,
+     "lat": 46,
+     "grados": 54
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.4
+     },
+     {
+      "en": 0,
+      "id": "canada",
+      "color": "rojo",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "colorado",
+      "color": "amarillo",
+      "op": 0.9
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -104.82,
+      "lat": 38.83,
+      "nombre": "Colorado Springs",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "put",
+      "lon": -97,
+      "lat": 60.5,
+      "cosa": "saco",
+      "tam": 0.9
+     },
+     {
+      "en": "glass",
+      "lon": -101,
+      "lat": 50,
+      "cosa": "saco",
+      "tam": 0.9
+     },
+     {
+      "en": "board",
+      "lon": -103.5,
+      "lat": 43,
+      "cosa": "saco",
+      "tam": 0.9
+     }
+    ],
+    "flechas": [
+     {
+      "en": "sleigh",
+      "de": [
+       -97,
+       59.5
+      ],
+      "a": [
+       -101,
+       50.8
+      ],
+      "color": "rojo",
+      "puntos": true,
+      "curva": 0.1
+     },
+     {
+      "en": "glass",
+      "de": [
+       -101,
+       49.2
+      ],
+      "a": [
+       -103.5,
+       43.8
+      ],
+      "color": "rojo",
+      "puntos": true,
+      "curva": 0.1
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "sleigh",
+      "tipo": "titular",
+      "texto": "SANTA'S SLEIGH",
+      "x": 960,
+      "y": 200,
+      "tam": 72
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Soon newspapers",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "news",
+      "traje": "nino",
+      "s": 0.6,
+      "x": 860,
+      "mira": 1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "newspapers",
+        "hace": "levanta"
+       },
+       {
+        "en": "military",
+        "hace": "saluda"
+       }
+      ]
+     },
+     {
+      "q": "santa",
+      "traje": "anciano",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#c62828",
+       "ribete": "#f4f4f4"
+      },
+      "acciones": [
+       {
+        "en": "military",
+        "hace": "susto"
+       },
+       {
+        "en": "Santa",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "newspapers",
+      "a": "news",
+      "texto": "Extra! Extra!",
+      "ancho": 200
+     },
+     {
+      "en": "tracking",
+      "a": "santa",
+      "texto": "They're tracking ME?",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "reported",
+      "tipo": "titular",
+      "texto": "SANTA TRACKED",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "papel",
+    "guia": false,
+    "en": "In 1958",
+    "cosas": [
+     {
+      "en": "NORAD",
+      "pais": "ohd-santa:usa",
+      "color": "verde",
+      "x": 815,
+      "escala": 0.62,
+      "pie": "USA",
+      "pose": "contento",
+      "mira": 1,
+      "habla": true
+     },
+     {
+      "en": "took",
+      "pais": "ohd-santa:canada",
+      "color": "rojo",
+      "x": 1105,
+      "escala": 0.62,
+      "pie": "CANADA",
+      "pose": "contento",
+      "mira": -1,
+      "habla": true
+     },
+     {
+      "en": "NORAD",
+      "palabra": "NORAD",
+      "x": 960,
+      "y": 420,
+      "tam": 90,
+      "rojo": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1958",
+      "tipo": "titular",
+      "texto": "1958",
+      "x": 960,
+      "y": 200,
+      "tam": 130
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-santa",
+    "encuadre": false,
+    "guia": false,
+    "en": "still",
+    "cam": {
+     "lon": -103.5,
+     "lat": 44,
+     "grados": 50
+    },
+    "hasta": {
+     "lon": -103,
+     "lat": 45,
+     "grados": 56
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "verde",
+      "op": 0.4
+     },
+     {
+      "en": 0,
+      "id": "canada",
+      "color": "rojo",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "colorado",
+      "color": "amarillo",
+      "op": 0.9,
+      "cara": "feliz",
+      "cara_en": "tracks",
+      "cara_lugar": [
+       -107.3,
+       39.0
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -104.82,
+      "lat": 38.83,
+      "nombre": "Colorado Springs",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -104.8,
+      "lat": 42.4,
+      "cosa": "radar",
+      "tam": 0.9
+     },
+     {
+      "en": "every",
+      "lon": -100.8,
+      "lat": 48.4,
+      "cosa": "saco",
+      "tam": 0.9
+     }
+    ],
+    "flechas": [
+     {
+      "en": "Christmas",
+      "de": [
+       -100.8,
+       47.7
+      ],
+      "a": [
+       -103.8,
+       41.6
+      ],
+      "color": "rojo",
+      "puntos": true,
+      "curva": 0.12
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "every",
+      "tipo": "titular",
+      "texto": "EVERY DEC. 24",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa",
+  "https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport",
+  "https://www.af.mil/News/Article-Display/Article/132400/norad-observes-50th-anniversary-of-tracking-santa",
+  "https://abc7news.com/how-newspaper-misprint-turned-norads-santa-tracker/448262/",
+  "https://ny1.com/nyc/all-boroughs/ap-top-news/2025/12/20/norad-continues-decades-long-tradition-of-tracking-santas-trip-around-the-world",
+  "https://www.smithsonianmag.com/smart-news/how-the-north-american-aerospace-defense-command-got-into-the-business-of-tracking-santa-180948196/"
+ ],
+ "translation_es": "Un número equivocado hizo que los militares rastrearan a Papá Noel. En 1955, un aviso de Sears les decía a los chicos que llamaran directamente a Papá Noel. Pero una llamada llegó a un centro de comando que vigilaba por si había un ataque soviético. El coronel Harry Shoup le dijo a su equipo que atendiera las llamadas y siguiera a Papá Noel. Esa Navidad, los aviadores pusieron el trineo de Papá Noel en su tablero de vidrio de seguimiento. Pronto los diarios contaron que los militares estaban rastreando a Papá Noel. En 1958, NORAD se hizo cargo, y todavía lo sigue cada Nochebuena, porque… un número equivocado hizo que los militares rastrearan a Papá Noel.",
+ "youtube": {
+  "title": "A wrong number made the military track Santa",
+  "category": "EDUCATION"
+ }
+}

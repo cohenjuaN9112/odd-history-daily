@@ -1,0 +1,835 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Philadelphia was supposed to be in Maryland.",
+  "Maryland's charter ran north to the 40th parallel.",
+  "And Philadelphia sits just south of that line.",
+  "Pennsylvania claimed the same land, and the colonies feuded for over 80 years.",
+  "So both ruling families hired two Englishmen: Charles Mason and Jeremiah Dixon.",
+  "From 1763 to 1767, they surveyed 233 miles, setting stones shipped from England.",
+  "Their line ran about 15 miles south of Philadelphia.",
+  "Later, it split North from South, all because"
+ ],
+ "hook": [
+  "PHILLY IN",
+  "*MARYLAND?"
+ ],
+ "comment": "Would Philly be better off in Maryland?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-mdline",
+   "--zona",
+   "-90",
+   "47",
+   "-64",
+   "31",
+   "--grados-min",
+   "6.5",
+   "--regiones",
+   "USA:Pennsylvania=pa,Maryland=md,Delaware=de,Virginia=va,Alaska+Hawaii=_,*=usa"
+  ],
+  [
+   "--nombre",
+   "ohd-philly",
+   "--zona",
+   "-81",
+   "43",
+   "-70",
+   "36.5",
+   "--grados-min",
+   "4.1",
+   "--regiones",
+   "USA:Pennsylvania=pa,Maryland=md,Delaware=de,Virginia=va,Alaska+Hawaii=_,*=usa"
+  ]
+ ],
+ "partir": {
+  "ohd-mdline": {
+   "pa": {
+    "pa_strip": {
+     "sur_de": [
+      [
+       -82,
+       40.0
+      ],
+      [
+       -73,
+       40.0
+      ]
+     ]
+    },
+    "pa_north": {
+     "resto": true
+    }
+   }
+  },
+  "ohd-philly": {
+   "pa": {
+    "pa_strip": {
+     "sur_de": [
+      [
+       -82,
+       40.0
+      ],
+      [
+       -73,
+       40.0
+      ]
+     ]
+    },
+    "pa_north": {
+     "resto": true
+    }
+   }
+  }
+ },
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "curiosidad--investigations.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mdline",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -75.75,
+     "lat": 39.75,
+     "grados": 13
+    },
+    "hasta": {
+     "lon": -75.6,
+     "lat": 39.8,
+     "grados": 12
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "pa_north",
+      "color": "verde",
+      "op": 0.5
+     },
+     {
+      "en": 0,
+      "id": "pa_strip",
+      "color": "verde",
+      "op": 0.5
+     },
+     {
+      "en": 0,
+      "id": "de",
+      "color": "gris",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "md",
+      "color": "rojo",
+      "op": 0.6,
+      "cara": "malo",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -76.75,
+       39.35
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0.4,
+      "lon": -75.165,
+      "lat": 39.952,
+      "nombre": "Philadelphia",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "Maryland",
+      "de": [
+       -76.4,
+       39.45
+      ],
+      "a": [
+       -75.3,
+       39.9
+      ],
+      "color": "amarillo",
+      "curva": 0.15
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mdline",
+    "encuadre": false,
+    "guia": false,
+    "en": 2.45,
+    "cam": {
+     "lon": -77.0,
+     "lat": 39.85,
+     "grados": 14
+    },
+    "hasta": {
+     "lon": -76.6,
+     "lat": 39.9,
+     "grados": 13
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "pa_north",
+      "color": "verde",
+      "op": 0.5
+     },
+     {
+      "en": 0,
+      "id": "pa_strip",
+      "color": "verde",
+      "op": 0.5
+     },
+     {
+      "en": 0,
+      "id": "de",
+      "color": "gris",
+      "op": 0.35
+     },
+     {
+      "en": 0,
+      "id": "md",
+      "color": "rojo",
+      "op": 0.6,
+      "cara": "feliz",
+      "cara_en": "charter",
+      "cara_lugar": [
+       -77.25,
+       39.42
+      ]
+     },
+     {
+      "en": "parallel",
+      "id": "pa_strip",
+      "color": "rojo",
+      "op": 0.75,
+      "modo": "crece"
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -75.165,
+      "lat": 39.952,
+      "nombre": "Philadelphia",
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "40th",
+      "de": [
+       -79.7,
+       40.0
+      ],
+      "a": [
+       -74.6,
+       40.0
+      ],
+      "color": "amarillo",
+      "curva": 0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "40th",
+      "tipo": "titular",
+      "texto": "40th PARALLEL",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-philly",
+    "encuadre": false,
+    "guia": false,
+    "en": "And Philadelphia",
+    "cam": {
+     "lon": -75.35,
+     "lat": 39.95,
+     "grados": 8.5
+    },
+    "hasta": {
+     "lon": -75.25,
+     "lat": 39.95,
+     "grados": 7.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "pa_north",
+      "color": "verde",
+      "op": 0.5,
+      "cara": "susto",
+      "cara_en": "south",
+      "cara_lugar": [
+       -75.75,
+       40.32
+      ]
+     },
+     {
+      "en": 0,
+      "id": "pa_strip",
+      "color": "rojo",
+      "op": 0.75
+     },
+     {
+      "en": 0,
+      "id": "md",
+      "color": "rojo",
+      "op": 0.6
+     },
+     {
+      "en": 0,
+      "id": "de",
+      "color": "gris",
+      "op": 0.35
+     }
+    ],
+    "pins": [
+     {
+      "en": "Philadelphia",
+      "lon": -75.165,
+      "lat": 39.952,
+      "nombre": "Philadelphia",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       -77.0,
+       40.0
+      ],
+      "a": [
+       -73.8,
+       40.0
+      ],
+      "color": "amarillo",
+      "curva": 0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "south",
+      "tipo": "titular",
+      "texto": "JUST SOUTH",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Pennsylvania claimed",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "pa",
+      "traje": "colono",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#3d6b3a"
+      },
+      "acciones": [
+       {
+        "en": "claimed",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "feuded",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "md",
+      "traje": "colono",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#9b2c2c"
+      },
+      "acciones": [
+       {
+        "en": "same",
+        "hace": "jarras"
+       },
+       {
+        "en": "feuded",
+        "hace": "enfada"
+       },
+       {
+        "en": "years",
+        "hace": "niega"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "claimed",
+      "a": "pa",
+      "texto": "This farm is OURS.",
+      "ancho": 230
+     },
+     {
+      "en": "colonies",
+      "a": "md",
+      "texto": "Says who?!",
+      "ancho": 180
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "80",
+      "tipo": "titular",
+      "texto": "80+ YEARS",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So both",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "lord",
+      "traje": "noble",
+      "x": 830,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "families",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "hired",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "mason",
+      "traje": "colono",
+      "x": 985,
+      "mira": -1,
+      "colores": {
+       "color": "#2f3f5c"
+      },
+      "lleva": "mapa_abierto",
+      "acciones": [
+       {
+        "en": "Mason",
+        "hace": "quita_sombrero"
+       }
+      ]
+     },
+     {
+      "q": "dixon",
+      "traje": "colono",
+      "x": 1135,
+      "mira": -1,
+      "colores": {
+       "color": "#6b4a2b"
+      },
+      "acciones": [
+       {
+        "en": "Dixon",
+        "hace": "saluda"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "hired",
+      "a": "lord",
+      "texto": "Just draw a straight line.",
+      "ancho": 320
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Mason",
+      "texto": "MASON",
+      "x": 985,
+      "y": 830,
+      "tam": 44
+     },
+     {
+      "en": "Dixon",
+      "texto": "DIXON",
+      "x": 1135,
+      "y": 880,
+      "tam": 44
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mdline",
+    "encuadre": false,
+    "guia": false,
+    "en": "From 1763",
+    "cam": {
+     "lon": -76.7,
+     "lat": 39.75,
+     "grados": 12
+    },
+    "hasta": {
+     "lon": -78.0,
+     "lat": 39.75,
+     "grados": 15
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "pa_north",
+      "color": "verde",
+      "op": 0.5
+     },
+     {
+      "en": 0,
+      "id": "pa_strip",
+      "color": "verde",
+      "op": 0.5
+     },
+     {
+      "en": 0,
+      "id": "md",
+      "color": "rojo",
+      "op": 0.6
+     },
+     {
+      "en": 0,
+      "id": "de",
+      "color": "gris",
+      "op": 0.35
+     }
+    ],
+    "flechas": [
+     {
+      "en": "surveyed",
+      "de": [
+       -75.79,
+       39.72
+      ],
+      "a": [
+       -80.17,
+       39.72
+      ],
+      "color": "amarillo",
+      "curva": 0
+     }
+    ],
+    "iconos": [
+     {
+      "en": "stones",
+      "lon": -76.3,
+      "lat": 39.72,
+      "cosa": "tablilla",
+      "tam": 0.55
+     },
+     {
+      "en": "shipped",
+      "lon": -76.95,
+      "lat": 39.72,
+      "cosa": "tablilla",
+      "tam": 0.55
+     },
+     {
+      "en": "England",
+      "lon": -77.6,
+      "lat": 39.72,
+      "cosa": "tablilla",
+      "tam": 0.55
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1763",
+      "tipo": "titular",
+      "texto": "1763",
+      "x": 960,
+      "y": 200,
+      "tam": 130
+     },
+     {
+      "en": "1767",
+      "tipo": "titular",
+      "texto": "1763-1767",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     },
+     {
+      "en": "233",
+      "tipo": "titular",
+      "texto": "233 MILES",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     },
+     {
+      "en": "England",
+      "tipo": "titular",
+      "texto": "FROM ENGLAND",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-philly",
+    "encuadre": false,
+    "guia": false,
+    "en": "Their line",
+    "cam": {
+     "lon": -75.5,
+     "lat": 39.8,
+     "grados": 8
+    },
+    "hasta": {
+     "lon": -75.45,
+     "lat": 39.82,
+     "grados": 7.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "pa_north",
+      "color": "verde",
+      "op": 0.5,
+      "cara": "feliz",
+      "cara_en": "Philadelphia",
+      "cara_lugar": [
+       -75.85,
+       40.28
+      ]
+     },
+     {
+      "en": 0,
+      "id": "pa_strip",
+      "color": "verde",
+      "op": 0.5
+     },
+     {
+      "en": 0,
+      "id": "md",
+      "color": "rojo",
+      "op": 0.6,
+      "cara": "enfado",
+      "cara_en": "south",
+      "cara_lugar": [
+       -76.2,
+       39.5
+      ]
+     },
+     {
+      "en": 0,
+      "id": "de",
+      "color": "gris",
+      "op": 0.35
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -75.165,
+      "lat": 39.952,
+      "nombre": "Philadelphia",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       -75.79,
+       39.72
+      ],
+      "a": [
+       -77.6,
+       39.72
+      ],
+      "color": "amarillo",
+      "curva": 0
+     },
+     {
+      "en": "15",
+      "de": [
+       -75.165,
+       39.93
+      ],
+      "a": [
+       -75.165,
+       39.72
+      ],
+      "color": "rojo",
+      "puntos": true,
+      "curva": 0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "15",
+      "tipo": "titular",
+      "texto": "15 MILES",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-mdline",
+    "encuadre": false,
+    "guia": false,
+    "en": "Later",
+    "cam": {
+     "lon": -77.6,
+     "lat": 39.6,
+     "grados": 20
+    },
+    "hasta": {
+     "lon": -77.3,
+     "lat": 39.7,
+     "grados": 18
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "pa_north",
+      "color": "verde",
+      "op": 0.55,
+      "cara": "feliz",
+      "cara_en": "North",
+      "cara_lugar": [
+       -77.6,
+       40.75
+      ]
+     },
+     {
+      "en": 0,
+      "id": "pa_strip",
+      "color": "verde",
+      "op": 0.55
+     },
+     {
+      "en": 0,
+      "id": "md",
+      "color": "rojo",
+      "op": 0.65,
+      "cara": "enfado",
+      "cara_en": "South",
+      "cara_lugar": [
+       -77.0,
+       39.45
+      ]
+     },
+     {
+      "en": "South",
+      "id": "va",
+      "color": "rojo",
+      "op": 0.5,
+      "modo": "crece"
+     },
+     {
+      "en": 0,
+      "id": "de",
+      "color": "gris",
+      "op": 0.35
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       -75.79,
+       39.72
+      ],
+      "a": [
+       -80.17,
+       39.72
+      ],
+      "color": "amarillo",
+      "curva": 0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "North",
+      "tipo": "titular",
+      "texto": "NORTH",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     },
+     {
+      "en": "South",
+      "tipo": "titular",
+      "texto": "NORTH vs SOUTH",
+      "x": 960,
+      "y": 200,
+      "tam": 76
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://mdhistory.org/?p=8868",
+  "https://www.nspe.org/resources/pe-magazine/march-2014/epic-survey-mason-and-dixon",
+  "https://www.americanheritage.com/mason-dixon-their-line-and-its-legend?page=6",
+  "https://www.history.com/this-day-in-history/October-10/mason-and-dixon-draw-a-line",
+  "https://www.smithsonianmag.com/smart-news/long-violent-border-dispute-between-colonial-maryland-and-pennsylvania-eventually-required-king-step-180963333/"
+ ],
+ "translation_es": "Filadelfia tendría que haber quedado en Maryland. La carta de fundación de Maryland llegaba al norte hasta el paralelo 40. Y Filadelfia está justo al sur de esa línea. Pensilvania reclamaba las mismas tierras, y las dos colonias se pelearon durante más de 80 años. Así que las dos familias gobernantes contrataron a dos ingleses: Charles Mason y Jeremiah Dixon. De 1763 a 1767, midieron 233 millas (unos 375 km) y colocaron piedras traídas de Inglaterra. Su línea pasaba unas 15 millas (unos 24 km) al sur de Filadelfia. Después, terminó separando el Norte del Sur, todo porque… Filadelfia tendría que haber quedado en Maryland.",
+ "youtube": {
+  "title": "Philadelphia was supposed to be in Maryland",
+  "category": "EDUCATION"
+ }
+}
