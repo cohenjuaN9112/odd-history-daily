@@ -1,0 +1,631 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "A Christmas Carol sold out, and barely paid Dickens.",
+  "In 1843, deep in debt, Dickens paid to print it himself.",
+  "He wrote it in six weeks, and splurged on gold-edged pages.",
+  "Released December 19th, its 6,000 copies were gone by Christmas Eve.",
+  "He hoped for 1,000 pounds, but got about 230.",
+  "Then pirates copied it, so he sued, and won.",
+  "But the pirates went bankrupt, leaving Dickens 700 pounds in legal bills.",
+  "So, in a twist worthy of Scrooge,"
+ ],
+ "hook": [
+  "SOLD OUT,",
+  "*BARELY PAID"
+ ],
+ "comment": "Which Christmas Carol movie is the best one?",
+ "badge_line": 7,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--sneaky-snitch.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-england",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -1.6,
+     "lat": 53.3,
+     "grados": 24
+    },
+    "hasta": {
+     "lon": -1.2,
+     "lat": 52.9,
+     "grados": 21
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "uk",
+      "color": "gris",
+      "op": 0.3
+     },
+     {
+      "en": 0,
+      "id": "england",
+      "color": "rojo",
+      "op": 0.55,
+      "cara": "feliz",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -1.7,
+       52.9
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0.4,
+      "lon": -0.13,
+      "lat": 51.51,
+      "nombre": "London",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "Carol",
+      "lon": -2.6,
+      "lat": 51.4,
+      "cosa": "libro",
+      "tam": 0.8
+     },
+     {
+      "en": "paid",
+      "lon": 0.6,
+      "lat": 52.6,
+      "cosa": "moneda",
+      "tam": 0.5
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1843",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "cred",
+      "traje": "ministro",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "deep",
+        "hace": "jarras"
+       },
+       {
+        "en": "paid",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "dick",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "debt",
+        "hace": "triste"
+       },
+       {
+        "en": "print",
+        "hace": "encoge"
+       }
+      ],
+      "traje": "comisionado",
+      "colores": {
+       "color": "#3b2f4a",
+       "sombreroColor": "#1d1c1a"
+      }
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "debt",
+      "a": "cred",
+      "texto": "Pay up, Charles!",
+      "ancho": 220
+     }
+    ],
+    "cosas": [
+     {
+      "en": "print",
+      "cosa": "saco",
+      "x": 1080,
+      "y": 700,
+      "salta": -90
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1843",
+      "tipo": "titular",
+      "texto": "1843",
+      "x": 960,
+      "y": 200,
+      "tam": 130
+     },
+     {
+      "en": "debt",
+      "tipo": "titular",
+      "texto": "IN DEBT",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "He wrote",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "dick",
+      "x": 960,
+      "mira": 0,
+      "acciones": [
+       {
+        "en": "wrote",
+        "hace": "piensa"
+       },
+       {
+        "en": "splurged",
+        "hace": "celebra"
+       }
+      ],
+      "traje": "comisionado",
+      "colores": {
+       "color": "#3b2f4a",
+       "sombreroColor": "#1d1c1a"
+      }
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "on",
+      "a": "dick",
+      "texto": "Make it SHINY!",
+      "ancho": 220
+     }
+    ],
+    "cosas": [
+     {
+      "en": "wrote",
+      "cosa": "pluma",
+      "x": 1120,
+      "y": 700,
+      "salta": -90
+     },
+     {
+      "en": "weeks",
+      "cosa": "libro",
+      "x": 790,
+      "y": 720,
+      "salta": -90
+     },
+     {
+      "en": "splurged",
+      "cosa": "oro",
+      "x": 1150,
+      "y": 720,
+      "salta": -90
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "six",
+      "tipo": "titular",
+      "texto": "6 WEEKS",
+      "x": 960,
+      "y": 200,
+      "tam": 120
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-england",
+    "encuadre": false,
+    "guia": false,
+    "en": "Released",
+    "cam": {
+     "lon": -0.5,
+     "lat": 51.8,
+     "grados": 14
+    },
+    "hasta": {
+     "lon": -0.3,
+     "lat": 51.7,
+     "grados": 12
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "uk",
+      "color": "gris",
+      "op": 0.3
+     },
+     {
+      "en": 0,
+      "id": "england",
+      "color": "rojo",
+      "op": 0.55,
+      "cara": "feliz",
+      "cara_en": "gone",
+      "cara_lugar": [
+       -1.3,
+       51.95
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -0.13,
+      "lat": 51.51,
+      "nombre": "London",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "its",
+      "lon": -1.6,
+      "lat": 51.25,
+      "cosa": "libro",
+      "tam": 0.6
+     },
+     {
+      "en": "copies",
+      "lon": 0.9,
+      "lat": 51.3,
+      "cosa": "libro",
+      "tam": 0.6
+     },
+     {
+      "en": "were",
+      "lon": -0.3,
+      "lat": 51.0,
+      "cosa": "libro",
+      "tam": 0.6
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "December",
+      "tipo": "titular",
+      "texto": "DEC. 19, 1843",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     },
+     {
+      "en": "its",
+      "tipo": "titular",
+      "texto": "6,000 COPIES",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     },
+     {
+      "en": "gone",
+      "tipo": "titular",
+      "texto": "SOLD OUT",
+      "x": 960,
+      "y": 200,
+      "tam": 120
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "He hoped",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "dick",
+      "x": 960,
+      "mira": 0,
+      "acciones": [
+       {
+        "en": "hoped",
+        "hace": "celebra"
+       },
+       {
+        "en": "got",
+        "hace": "susto"
+       }
+      ],
+      "traje": "comisionado",
+      "colores": {
+       "color": "#3b2f4a",
+       "sombreroColor": "#1d1c1a"
+      }
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "230",
+      "a": "dick",
+      "texto": "That's... it?",
+      "ancho": 200
+     }
+    ],
+    "cosas": [
+     {
+      "en": "230",
+      "cosa": "moneda",
+      "x": 960,
+      "y": 700,
+      "salta": -90
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "for",
+      "tipo": "titular",
+      "texto": "£1,000?",
+      "x": 960,
+      "y": 200,
+      "tam": 130
+     },
+     {
+      "en": "230",
+      "tipo": "titular",
+      "texto": "£230",
+      "x": 960,
+      "y": 200,
+      "tam": 130,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Then pirates",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "pir",
+      "traje": "pirata",
+      "x": 840,
+      "mira": 1,
+      "lleva": "libro",
+      "acciones": [
+       {
+        "en": "copied",
+        "hace": "rie"
+       },
+       {
+        "en": "won",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "dick",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "sued",
+        "hace": "enfada"
+       },
+       {
+        "en": "won",
+        "hace": "celebra"
+       }
+      ],
+      "traje": "comisionado",
+      "colores": {
+       "color": "#3b2f4a",
+       "sombreroColor": "#1d1c1a"
+      }
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "pirates",
+      "a": "pir",
+      "texto": "Totally original. Arr.",
+      "ancho": 260
+     }
+    ],
+    "cosas": [
+     {
+      "en": "sued",
+      "cosa": "balanza",
+      "x": 960,
+      "y": 700,
+      "salta": -90
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "sued",
+      "tipo": "titular",
+      "texto": "SUED",
+      "x": 960,
+      "y": 200,
+      "tam": 130
+     },
+     {
+      "en": "won",
+      "tipo": "titular",
+      "texto": "WON!",
+      "x": 960,
+      "y": 200,
+      "tam": 130
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "But the pirates",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "pir",
+      "traje": "pirata",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "bankrupt",
+        "hace": "encoge"
+       }
+      ]
+     },
+     {
+      "q": "dick",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "leaving",
+        "hace": "susto"
+       },
+       {
+        "en": "legal",
+        "hace": "triste"
+       }
+      ],
+      "traje": "comisionado",
+      "colores": {
+       "color": "#3b2f4a",
+       "sombreroColor": "#1d1c1a"
+      }
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "bankrupt",
+      "a": "pir",
+      "texto": "We're broke. Arr.",
+      "ancho": 220
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "bankrupt",
+      "tipo": "titular",
+      "texto": "BANKRUPT",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     },
+     {
+      "en": "700",
+      "tipo": "titular",
+      "texto": "£700 BILL",
+      "x": 960,
+      "y": 200,
+      "tam": 120,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So in a",
+    "decorado": "nieve",
+    "noche": true,
+    "actores": [
+     {
+      "q": "dick",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "twist",
+        "hace": "triste"
+       }
+      ],
+      "traje": "comisionado",
+      "colores": {
+       "color": "#3b2f4a",
+       "sombreroColor": "#1d1c1a"
+      }
+     },
+     {
+      "q": "scr",
+      "traje": "anciano",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#2b2724"
+      },
+      "acciones": [
+       {
+        "en": "worthy",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Scrooge",
+      "a": "scr",
+      "texto": "Bah, humbug!",
+      "ancho": 200
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-england",
+   "--zona",
+   "-18",
+   "61",
+   "15",
+   "44",
+   "--grados-min",
+   "5.5",
+   "--regiones",
+   "GBR:England=england,*=uk"
+  ]
+ ],
+ "sources": [
+  "https://www.smithsonianmag.com/smart-news/a-christmas-carol-marvelously-captured-the-holidays-victorian-spirit-and-inspired-new-traditions-for-centuries-to-come-180985649/",
+  "https://www.penguin.co.uk/articles/2020/november/charles-dickens-a-christmas-carol-story-of",
+  "https://www.biography.com/authors-writers/a69852549/charles-dickens-a-christmas-carol-history",
+  "https://victorianweb.org/victorian/authors/dickens/pva/pva75.html",
+  "https://blog.britishnewspaperarchive.co.uk/?p=9879",
+  "https://daily.jstor.org/pirating-charles-dickens-a-christmas-carol-in-the-1840s",
+  "https://www.arts.gov/stories/blog/2020/ten-things-know-about-charles-dickens-christmas-carol"
+ ],
+ "translation_es": "Cuento de Navidad se agotó, y a Dickens casi no le dejó plata. En 1843, hundido en deudas, Dickens pagó él mismo la impresión. Lo escribió en seis semanas y se gastó de más en páginas con bordes dorados. Salió el 19 de diciembre, y sus 6.000 ejemplares se agotaron para Nochebuena. Esperaba ganar 1.000 libras, pero sacó unas 230. Después, unos piratas lo copiaron, así que los demandó, y ganó. Pero los piratas se declararon en bancarrota, y a Dickens le quedaron 700 libras en gastos legales. Así que, en un giro digno de Scrooge… Cuento de Navidad se agotó, y a Dickens casi no le dejó plata.",
+ "youtube": {
+  "title": "A Christmas Carol sold out and barely paid Dickens",
+  "category": "EDUCATION"
+ }
+}

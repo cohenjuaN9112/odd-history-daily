@@ -1,0 +1,730 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "The Dust Bowl once crashed a hearing in Congress.",
+  "In 1935, soil scientist Hugh Bennett was pushing lawmakers to protect America's farmland.",
+  "Out on the Great Plains, bare plowed fields were blowing away in giant dust storms.",
+  "Bennett knew one of those storms was rolling east, toward Washington.",
+  "As he testified, the sky outside went dark.",
+  "Dust from the Plains had reached the capital.",
+  "Weeks later, Congress created the Soil Conservation Service.",
+  "All because, at the perfect moment,"
+ ],
+ "hook": [
+  "DUST BOWL",
+  "*VS CONGRESS"
+ ],
+ "comment": "What's the worst weather you've ever lived through?",
+ "badge_line": 3,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "industrial--americana.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-dustbowl",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -98.0,
+     "lat": 37.0,
+     "grados": 36
+    },
+    "hasta": {
+     "lon": -97.5,
+     "lat": 37.2,
+     "grados": 33
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "gris",
+      "op": 0.2
+     },
+     {
+      "en": 0,
+      "id": "kansas",
+      "color": "#b5651d",
+      "op": 0.8,
+      "cara": "malo",
+      "cara_en": 0.3,
+      "cara_lugar": [
+       -98.4,
+       38.6
+      ]
+     },
+     {
+      "en": 0,
+      "id": "oklahoma",
+      "color": "#b5651d",
+      "op": 0.8,
+      "cara": "enfado",
+      "cara_en": "crashed",
+      "cara_lugar": [
+       -97.2,
+       35.5
+      ]
+     },
+     {
+      "en": 0,
+      "id": "colorado",
+      "color": "#b5651d",
+      "op": 0.8
+     },
+     {
+      "en": 0,
+      "id": "tx_pan",
+      "color": "#b5651d",
+      "op": 0.8
+     }
+    ],
+    "pins": [],
+    "flechas": [
+     {
+      "en": "crashed",
+      "de": [
+       -99.8,
+       37.4
+      ],
+      "a": [
+       -92.6,
+       38.3
+      ],
+      "color": "marron",
+      "curva": 0.15,
+      "puntos": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1935",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "ben",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "pushing",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "farmland",
+        "hace": "jarras"
+       }
+      ],
+      "traje": "civil",
+      "colores": {
+       "color": "#6b5a45",
+       "sombreroColor": "#4a3d2e"
+      }
+     },
+     {
+      "q": "law",
+      "traje": "politico",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "lawmakers",
+        "hace": "encoge"
+       },
+       {
+        "en": "farmland",
+        "hace": "piensa"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "lawmakers",
+      "a": "law",
+      "texto": "Dirt? Really?",
+      "ancho": 200
+     }
+    ],
+    "cosas": [
+     {
+      "en": "farmland",
+      "cosa": "trigo",
+      "x": 960,
+      "y": 700,
+      "salta": -90
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1935",
+      "tipo": "titular",
+      "texto": "1935",
+      "x": 960,
+      "y": 200,
+      "tam": 130
+     },
+     {
+      "en": "Hugh",
+      "tipo": "titular",
+      "texto": "HUGH BENNETT",
+      "x": 960,
+      "y": 200,
+      "tam": 85
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Out on the",
+    "decorado": "desierto",
+    "atardecer": true,
+    "actores": [
+     {
+      "q": "far",
+      "traje": "obrero",
+      "x": 960,
+      "mira": 0,
+      "colores": {
+       "color": "#3d5a80",
+       "sombreroColor": "#8a6a3a"
+      },
+      "acciones": [
+       {
+        "en": "bare",
+        "hace": "piensa"
+       },
+       {
+        "en": "blowing",
+        "hace": "susto"
+       },
+       {
+        "en": "storms",
+        "hace": "triste"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "blowing",
+      "a": "far",
+      "texto": "Where'd my farm go?",
+      "ancho": 240
+     }
+    ],
+    "cosas": [
+     {
+      "en": "fields",
+      "cosa": "trigo",
+      "x": 820,
+      "y": 700,
+      "salta": -90
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Great",
+      "tipo": "titular",
+      "texto": "GREAT PLAINS",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     },
+     {
+      "en": "dust",
+      "tipo": "titular",
+      "texto": "DUST STORMS",
+      "x": 960,
+      "y": 200,
+      "tam": 95
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-dustbowl",
+    "encuadre": false,
+    "guia": false,
+    "en": "Bennett knew",
+    "cam": {
+     "lon": -97.0,
+     "lat": 37.6,
+     "grados": 40
+    },
+    "hasta": {
+     "lon": -79.5,
+     "lat": 38.4,
+     "grados": 40
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "gris",
+      "op": 0.2
+     },
+     {
+      "en": 0,
+      "id": "kansas",
+      "color": "#b5651d",
+      "op": 0.8,
+      "cara": "malo",
+      "cara_en": "knew",
+      "cara_lugar": [
+       -98.3,
+       38.6
+      ]
+     },
+     {
+      "en": 0,
+      "id": "oklahoma",
+      "color": "#b5651d",
+      "op": 0.8
+     },
+     {
+      "en": 0,
+      "id": "colorado",
+      "color": "#b5651d",
+      "op": 0.8
+     },
+     {
+      "en": 0,
+      "id": "tx_pan",
+      "color": "#b5651d",
+      "op": 0.8
+     },
+     {
+      "en": 0,
+      "id": "dc",
+      "color": "amarillo",
+      "op": 0.9
+     }
+    ],
+    "pins": [
+     {
+      "en": "Washington",
+      "lon": -77.03,
+      "lat": 38.9,
+      "nombre": "Washington",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": "rolling",
+      "de": [
+       -97.0,
+       38.0
+      ],
+      "a": [
+       -77.4,
+       38.95
+      ],
+      "color": "marron",
+      "curva": 0.15,
+      "puntos": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "As he testified",
+    "decorado": "ciudad",
+    "cupula": true,
+    "noche": true,
+    "actores": [
+     {
+      "q": "l1",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "sky",
+        "hace": "susto"
+       },
+       {
+        "en": "dark",
+        "hace": "senala",
+        "lado": -1
+       }
+      ]
+     },
+     {
+      "q": "l2",
+      "traje": "politico",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#5a4a3a"
+      },
+      "acciones": [
+       {
+        "en": "outside",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "went",
+      "a": "l2",
+      "texto": "Who turned off the sun?",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "dark",
+      "tipo": "titular",
+      "texto": "DARK SKY",
+      "x": 960,
+      "y": 200,
+      "tam": 110
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-dustdc",
+    "encuadre": false,
+    "guia": false,
+    "en": "Dust from",
+    "cam": {
+     "lon": -77.3,
+     "lat": 38.85,
+     "grados": 9
+    },
+    "hasta": {
+     "lon": -77.1,
+     "lat": 38.85,
+     "grados": 7.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "maryland",
+      "color": "gris",
+      "op": 0.35,
+      "cara": "susto",
+      "cara_en": "Plains",
+      "cara_lugar": [
+       -76.85,
+       39.45
+      ]
+     },
+     {
+      "en": 0,
+      "id": "virginia",
+      "color": "gris",
+      "op": 0.35,
+      "cara": "susto",
+      "cara_en": "reached",
+      "cara_lugar": [
+       -77.75,
+       38.4
+      ]
+     },
+     {
+      "en": 0,
+      "id": "dc",
+      "color": "marron",
+      "op": 0.9
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -77.03,
+      "lat": 38.9,
+      "nombre": "Washington, D.C.",
+      "aro": true,
+      "izquierda": true
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       -79.8,
+       38.6
+      ],
+      "a": [
+       -77.15,
+       38.88
+      ],
+      "color": "marron",
+      "curva": 0.1,
+      "puntos": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "capital",
+      "lon": -77.0,
+      "lat": 38.62,
+      "cosa": "cupula",
+      "tam": 0.7
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "capital",
+      "tipo": "titular",
+      "texto": "THE CAPITAL",
+      "x": 960,
+      "y": 200,
+      "tam": 100
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Weeks later",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "law",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "Congress",
+        "hace": "asiente"
+       },
+       {
+        "en": "Service",
+        "hace": "orgulloso"
+       }
+      ]
+     },
+     {
+      "q": "ben",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "created",
+        "hace": "celebra"
+       }
+      ],
+      "traje": "civil",
+      "colores": {
+       "color": "#6b5a45",
+       "sombreroColor": "#4a3d2e"
+      }
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Weeks",
+      "a": "law",
+      "texto": "Fine. Dirt matters.",
+      "ancho": 230
+     }
+    ],
+    "cosas": [
+     {
+      "en": "created",
+      "cosa": "trigo",
+      "x": 960,
+      "y": 700,
+      "salta": -90
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Soil",
+      "tipo": "titular",
+      "texto": "SOIL CONSERVATION",
+      "x": 960,
+      "y": 200,
+      "tam": 70
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-dustbowl",
+    "encuadre": false,
+    "guia": false,
+    "en": "All because",
+    "cam": {
+     "lon": -97.5,
+     "lat": 37.2,
+     "grados": 33
+    },
+    "hasta": {
+     "lon": -98.0,
+     "lat": 37.0,
+     "grados": 36
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "gris",
+      "op": 0.2
+     },
+     {
+      "en": 0,
+      "id": "kansas",
+      "color": "#b5651d",
+      "op": 0.8,
+      "cara": "malo",
+      "cara_en": 0,
+      "cara_lugar": [
+       -98.4,
+       38.6
+      ]
+     },
+     {
+      "en": 0,
+      "id": "oklahoma",
+      "color": "#b5651d",
+      "op": 0.8,
+      "cara": "enfado",
+      "cara_en": "perfect",
+      "cara_lugar": [
+       -97.2,
+       35.5
+      ]
+     },
+     {
+      "en": 0,
+      "id": "colorado",
+      "color": "#b5651d",
+      "op": 0.8
+     },
+     {
+      "en": 0,
+      "id": "tx_pan",
+      "color": "#b5651d",
+      "op": 0.8
+     }
+    ],
+    "pins": [],
+    "flechas": [
+     {
+      "en": "because",
+      "de": [
+       -99.8,
+       37.4
+      ],
+      "a": [
+       -92.6,
+       38.3
+      ],
+      "color": "marron",
+      "curva": 0.15,
+      "puntos": true
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-dustbowl",
+   "--zona",
+   "-134",
+   "55",
+   "-44",
+   "12",
+   "--grados-min",
+   "20",
+   "--regiones",
+   "USA:Kansas=kansas,Oklahoma=oklahoma,Texas=texas,Colorado=colorado,District of Columbia=dc,Maryland=maryland,Virginia=virginia,Alaska+Hawaii=_,*=usa"
+  ],
+  [
+   "--nombre",
+   "ohd-dustdc",
+   "--zona",
+   "-84",
+   "43",
+   "-70",
+   "35",
+   "--grados-min",
+   "4",
+   "--regiones",
+   "USA:Kansas=kansas,Oklahoma=oklahoma,Texas=texas,Colorado=colorado,District of Columbia=dc,Maryland=maryland,Virginia=virginia,Alaska+Hawaii=_,*=usa"
+  ]
+ ],
+ "partir": {
+  "ohd-dustbowl": {
+   "texas": {
+    "tx_pan": {
+     "norte_de": [
+      [
+       -108,
+       34.0
+      ],
+      [
+       -92,
+       34.0
+      ]
+     ]
+    },
+    "tx_rest": {
+     "resto": true
+    }
+   }
+  },
+  "ohd-dustdc": {
+   "texas": {
+    "tx_pan": {
+     "norte_de": [
+      [
+       -108,
+       34.0
+      ],
+      [
+       -92,
+       34.0
+      ]
+     ]
+    },
+    "tx_rest": {
+     "resto": true
+    }
+   }
+  }
+ },
+ "sources": [
+  "https://www.nrcs.usda.gov/news/april-is-a-time-to-celebrate-natural-resource-conservation-history",
+  "https://boundarystones.weta.org/node/75",
+  "https://mallhistory.org/items/show/167.html",
+  "https://ageconsearch.umn.edu/record/62080/files/HelmsD.pdf",
+  "https://www.nrcs.usda.gov/about/history/brief-history-nrcs/hugh-hammond-bennett-biography"
+ ],
+ "translation_es": "El Dust Bowl (la gran sequía de polvo) una vez se coló en una audiencia del Congreso. En 1935, el científico de suelos Hugh Bennett presionaba a los legisladores para proteger las tierras de cultivo de Estados Unidos. Allá en las Grandes Llanuras, los campos arados y pelados se volaban en gigantescas tormentas de polvo. Bennett sabía que una de esas tormentas avanzaba hacia el este, rumbo a Washington. Mientras él declaraba, el cielo afuera se oscureció. El polvo de las Llanuras había llegado a la capital. Unas semanas después, el Congreso creó el Servicio de Conservación de Suelos. Todo porque, en el momento justo… el Dust Bowl se coló en una audiencia del Congreso.",
+ "youtube": {
+  "title": "The Dust Bowl once crashed a hearing in Congress",
+  "category": "EDUCATION"
+ }
+}
