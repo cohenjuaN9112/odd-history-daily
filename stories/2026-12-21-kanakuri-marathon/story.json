@@ -1,0 +1,587 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "One Olympic marathon took a man 54 years.",
+  "In 1912, Japan's Shizo Kanakuri ran it in Stockholm, in brutal heat.",
+  "Partway through, he quit and joined a garden party for orange juice.",
+  "Embarrassed, he went home to Japan without telling race officials.",
+  "So Sweden listed him as missing, even as he ran two more Olympics.",
+  "In 1967, Swedish TV invited him back to finish.",
+  "At 75, he crossed the line: 54 years, 8 months and 6 days.",
+  "Which means, officially,"
+ ],
+ "hook": [
+  "54-YEAR",
+  "*MARATHON"
+ ],
+ "comment": "Would you have gone back to finish the race?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--mischief-maker.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-europa-k",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": 16.5,
+     "lat": 61.5,
+     "grados": 40
+    },
+    "hasta": {
+     "lon": 17.3,
+     "lat": 60.6,
+     "grados": 34
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "suecia",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": "Olympic",
+      "cara_lugar": [
+       15.3,
+       62.3
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": 18.07,
+      "lat": 59.33,
+      "nombre": "Stockholm",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "took",
+      "lon": 13.2,
+      "lat": 58.2,
+      "cosa": "reloj",
+      "tam": 1
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-japon",
+    "encuadre": false,
+    "guia": false,
+    "en": "In 1912",
+    "cam": {
+     "lon": 137.5,
+     "lat": 37,
+     "grados": 44
+    },
+    "hasta": {
+     "lon": 137.8,
+     "lat": 36.6,
+     "grados": 40
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "japon",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "1912",
+      "cara_lugar": [
+       138.4,
+       36.6
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": "Shizo",
+      "lon": 140.6,
+      "lat": 39.6,
+      "cosa": "bandera_japon",
+      "tam": 1
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1912",
+      "x": 960,
+      "y": 860,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "ran it",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "kanakuri",
+      "x": 960,
+      "mira": 1,
+      "traje": "campesino",
+      "colores": {
+       "color": "#f4f1ea",
+       "ribete": "#c8102e",
+       "pelo": "#1d1814",
+       "piel": "#ecc9a0"
+      },
+      "acciones": [
+       {
+        "en": "Stockholm",
+        "hace": "susto"
+       },
+       {
+        "en": "heat",
+        "hace": "triste"
+       }
+      ],
+      "s": 1.15
+     }
+    ],
+    "cosas": [
+     {
+      "en": "Stockholm",
+      "cosa": "sol",
+      "x": 1190,
+      "y": 390,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "brutal",
+      "a": "kanakuri",
+      "texto": "Who turned up the sun?",
+      "ancho": 290
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Partway",
+    "decorado": "campo",
+    "actores": [
+     {
+      "q": "kanakuri",
+      "x": 840,
+      "mira": 1,
+      "traje": "campesino",
+      "colores": {
+       "color": "#f4f1ea",
+       "ribete": "#c8102e",
+       "pelo": "#1d1814",
+       "piel": "#ecc9a0"
+      },
+      "acciones": [
+       {
+        "en": "quit",
+        "hace": "agacha"
+       },
+       {
+        "en": "joined",
+        "hace": "camina",
+        "a": 880
+       },
+       {
+        "en": "juice",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "host",
+      "traje": "civil_mujer",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "cuenco",
+      "colores": {
+       "color": "#d9c27a",
+       "ribete": "#f4efe3"
+      },
+      "acciones": [
+       {
+        "en": "garden",
+        "hace": "asiente"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "garden",
+      "a": "host",
+      "texto": "Stay a while!",
+      "ancho": 260
+     },
+     {
+      "en": "juice",
+      "a": "kanakuri",
+      "texto": "Race? What race?",
+      "ancho": 270
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Embarrassed",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "kanakuri",
+      "x": 840,
+      "mira": -1,
+      "traje": "campesino",
+      "colores": {
+       "color": "#f4f1ea",
+       "ribete": "#c8102e",
+       "pelo": "#1d1814",
+       "piel": "#ecc9a0"
+      },
+      "acciones": [
+       {
+        "en": "Embarrassed",
+        "hace": "triste"
+       },
+       {
+        "en": "went home",
+        "hace": "sale",
+        "a": 300
+       }
+      ]
+     },
+     {
+      "q": "juez",
+      "traje": "comisionado",
+      "x": 1080,
+      "mira": 1,
+      "lleva": "reloj",
+      "acciones": [
+       {
+        "en": "telling",
+        "hace": "piensa"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "officials",
+      "a": "juez",
+      "texto": "Any minute now...",
+      "ancho": 280
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-europa-k",
+    "encuadre": false,
+    "guia": false,
+    "en": "So Sweden",
+    "cam": {
+     "lon": 9,
+     "lat": 55.5,
+     "grados": 66
+    },
+    "hasta": {
+     "lon": 9.3,
+     "lat": 55.3,
+     "grados": 62
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "suecia",
+      "color": "amarillo",
+      "cara": "susto",
+      "cara_en": "Sweden",
+      "cara_lugar": [
+       14.6,
+       57.6
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "two",
+      "lon": 4.4,
+      "lat": 51.22,
+      "nombre": "Antwerp 1920",
+      "aro": true
+     },
+     {
+      "en": "Olympics",
+      "lon": 2.35,
+      "lat": 48.86,
+      "nombre": "Paris 1924",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "missing",
+      "texto": "MISSING",
+      "x": 960,
+      "y": 560,
+      "tam": 72,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1967",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "tv",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "invited",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "kanakuri",
+      "x": 1080,
+      "mira": -1,
+      "traje": "anciano",
+      "colores": {
+       "color": "#3a3d45",
+       "ribete": "#26282e",
+       "pelo": "#d6d6d6",
+       "barba": "#d6d6d6",
+       "piel": "#ecc9a0"
+      },
+      "acciones": [
+       {
+        "en": "back",
+        "hace": "susto"
+       },
+       {
+        "en": "finish",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "invited",
+      "a": "tv",
+      "texto": "Fancy finishing?",
+      "ancho": 260
+     },
+     {
+      "en": "finish",
+      "a": "kanakuri",
+      "texto": "Let me stretch!",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1967",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "At 75",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "kanakuri",
+      "x": 840,
+      "mira": 1,
+      "traje": "anciano",
+      "colores": {
+       "color": "#3a3d45",
+       "ribete": "#26282e",
+       "pelo": "#d6d6d6",
+       "barba": "#d6d6d6",
+       "piel": "#ecc9a0"
+      },
+      "acciones": [
+       {
+        "en": "crossed",
+        "hace": "camina",
+        "a": 900
+       },
+       {
+        "en": "days",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "juez",
+      "traje": "comisionado",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "reloj",
+      "acciones": [
+       {
+        "en": "years",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "days",
+      "a": "juez",
+      "texto": "Slowest. Ever.",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "years",
+      "texto": "54Y 8M 6D",
+      "x": 960,
+      "y": 200,
+      "tam": 80
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-europa-k",
+    "encuadre": false,
+    "guia": false,
+    "en": "Which means",
+    "cam": {
+     "lon": 17.3,
+     "lat": 60.6,
+     "grados": 36
+    },
+    "hasta": {
+     "lon": 16.5,
+     "lat": 61.5,
+     "grados": 40
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "suecia",
+      "color": "amarillo",
+      "cara": "feliz",
+      "cara_en": "Which",
+      "cara_lugar": [
+       15.3,
+       62.3
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": 18.07,
+      "lat": 59.33,
+      "nombre": "Stockholm",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "officially",
+      "lon": 13.2,
+      "lat": 58.2,
+      "cosa": "reloj",
+      "tam": 1
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-europa-k",
+   "--zona",
+   "-26",
+   "68.5",
+   "44",
+   "42",
+   "--grados-min",
+   "18.5",
+   "--paises",
+   "SWE=suecia"
+  ],
+  [
+   "--nombre",
+   "ohd-japon",
+   "--zona",
+   "112",
+   "48",
+   "162",
+   "24",
+   "--grados-min",
+   "22",
+   "--paises",
+   "JPN=japon"
+  ]
+ ],
+ "sources": [
+  "https://www.guinnessworldrecords.com/news/2019/8/longest-marathon-in-history-the-athlete-that-took-more-than-half-a-century",
+  "https://www.olympedia.org/athletes/72486",
+  "https://en.wikipedia.org/wiki/Shizo_Kanakuri",
+  "https://run.outsideonline.com/news/the-olympic-marathoner-who-went-missing/",
+  "https://www.tokyoweekender.com/art_and_culture/japanese-culture/shizo-kanakuris-54-year-marathon-on-this-day/"
+ ],
+ "translation_es": "Un maratón olímpico le llevó a un hombre 54 años. En 1912, el japonés Shizo Kanakuri lo corrió en Estocolmo, con un calor brutal. A mitad de carrera abandonó y se sumó a una fiesta en un jardín a tomar jugo de naranja. Avergonzado, se volvió a Japón sin avisarles a los organizadores. Entonces Suecia lo dio por desaparecido, mientras él corría dos Juegos Olímpicos más. En 1967, la televisión sueca lo invitó a volver a terminarlo. A los 75 años cruzó la meta: 54 años, 8 meses y 6 días. O sea que, oficialmente… un maratón olímpico le llevó a un hombre 54 años.",
+ "youtube": {
+  "title": "One Olympic marathon took a man 54 years",
+  "description": "In 1912, Japan's Shizo Kanakuri left the Stockholm Olympic marathon for a garden party and went home without telling anyone. In 1967, at 75, he came back and finished.",
+  "tags": [
+   "history",
+   "olympics",
+   "marathon",
+   "shizo kanakuri",
+   "stockholm 1912",
+   "1912 olympics",
+   "japan",
+   "sweden",
+   "funny history",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}

@@ -1,0 +1,681 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Britain's mail ships took two weeks longer to America.",
+  "Around 1769, merchant ships kept beating them across the Atlantic.",
+  "Ben Franklin, who helped run colonial mail, asked his cousin, a Nantucket captain.",
+  "His answer: the Gulf Stream, pushing against them at three miles an hour.",
+  "Whalers knew it, and had warned the British captains.",
+  "But they were too proud to take advice from American fishermen.",
+  "So Franklin printed a chart of the current, which they also ignored.",
+  "No wonder"
+ ],
+ "hook": [
+  "SLOW MAIL",
+  "*2 WEEKS"
+ ],
+ "comment": "Who would you trust at sea: whalers or the official captains?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "curiosidad--investigations.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-atl-f",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -6,
+     "lat": 52,
+     "grados": 50
+    },
+    "hasta": {
+     "lon": -6.3,
+     "lat": 51.6,
+     "grados": 46
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "uk",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": "mail",
+      "cara_lugar": [
+       -1.6,
+       52.8
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -11.2,
+      "lat": 53.4,
+      "cosa": "pergamino",
+      "tam": 0.8
+     }
+    ],
+    "barcos": [
+     {
+      "en": 0,
+      "de": [
+       -5.07,
+       49.95
+      ],
+      "a": [
+       -15,
+       48.8
+      ],
+      "d": 3.2,
+      "flota": 1,
+      "color": "rojo"
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-atl-f",
+    "encuadre": false,
+    "guia": false,
+    "en": "Around",
+    "cam": {
+     "lon": -13,
+     "lat": 48.5,
+     "grados": 80
+    },
+    "hasta": {
+     "lon": -66,
+     "lat": 41.5,
+     "grados": 80
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "uk",
+      "color": "rojo"
+     },
+     {
+      "en": 0,
+      "id": "colonias",
+      "color": "verde"
+     }
+    ],
+    "barcos": [
+     {
+      "en": 0,
+      "de": [
+       -5.3,
+       49.9
+      ],
+      "a": [
+       -73.4,
+       40.3
+      ],
+      "d": 4.3,
+      "flota": 1,
+      "color": "rojo",
+      "curva": 0.06
+     },
+     {
+      "en": "merchant",
+      "de": [
+       -5.0,
+       50.6
+      ],
+      "a": [
+       -71.2,
+       41.1
+      ],
+      "d": 2.4,
+      "flota": 2,
+      "color": "verde",
+      "curva": 0.08
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1769",
+      "texto": "1769",
+      "x": 960,
+      "y": 840,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Ben Franklin",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "franklin",
+      "traje": "colono",
+      "colores": {
+       "color": "#6b4a2e",
+       "ribete": "#d9c89a",
+       "gafas": true,
+       "sombrero": "ninguno",
+       "peinado": "melena",
+       "pelo": "#d7d2c8"
+      },
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "mail",
+        "hace": "piensa"
+       },
+       {
+        "en": "asked",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "folger",
+      "traje": "mercader",
+      "colores": {
+       "color": "#2b3a55",
+       "ribete": "#d9c89a",
+       "sombreroColor": "#2b2724"
+      },
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "captain",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "captain",
+      "a": "folger",
+      "texto": "Ask any whale!",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-gulf",
+    "encuadre": false,
+    "guia": false,
+    "en": "His answer",
+    "cam": {
+     "lon": -72,
+     "lat": 36,
+     "grados": 70
+    },
+    "hasta": {
+     "lon": -72,
+     "lat": 36.5,
+     "grados": 66
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "colonias",
+      "color": "verde"
+     }
+    ],
+    "flechas": [
+     {
+      "en": "Gulf",
+      "de": [
+       -80.2,
+       25.4
+      ],
+      "a": [
+       -75.3,
+       35.2
+      ],
+      "curva": 0.05,
+      "color": "naranja"
+     },
+     {
+      "en": "Stream",
+      "de": [
+       -75.3,
+       35.2
+      ],
+      "a": [
+       -66,
+       39.6
+      ],
+      "curva": 0.08,
+      "color": "naranja"
+     },
+     {
+      "en": "pushing",
+      "de": [
+       -66,
+       39.6
+      ],
+      "a": [
+       -56,
+       41.2
+      ],
+      "curva": 0.05,
+      "color": "naranja"
+     }
+    ],
+    "barcos": [
+     {
+      "en": "against",
+      "de": [
+       -58.5,
+       40.6
+      ],
+      "a": [
+       -65.5,
+       39.5
+      ],
+      "d": 3.2,
+      "flota": 1,
+      "color": "rojo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Gulf",
+      "texto": "GULF STREAM",
+      "x": 1000,
+      "y": 740,
+      "tam": 58
+     },
+     {
+      "en": "three",
+      "texto": "3 MPH",
+      "x": 960,
+      "y": 900,
+      "tam": 80,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-gulf",
+    "encuadre": false,
+    "guia": false,
+    "en": "Whalers",
+    "cam": {
+     "lon": -69.5,
+     "lat": 40.6,
+     "grados": 30
+    },
+    "hasta": {
+     "lon": -69.3,
+     "lat": 40.4,
+     "grados": 27
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "colonias",
+      "color": "verde"
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       -80.2,
+       25.4
+      ],
+      "a": [
+       -75.3,
+       35.2
+      ],
+      "curva": 0.05,
+      "color": "naranja"
+     },
+     {
+      "en": 0,
+      "de": [
+       -75.3,
+       35.2
+      ],
+      "a": [
+       -66,
+       39.6
+      ],
+      "curva": 0.08,
+      "color": "naranja"
+     },
+     {
+      "en": 0,
+      "de": [
+       -66,
+       39.6
+      ],
+      "a": [
+       -56,
+       41.2
+      ],
+      "curva": 0.05,
+      "color": "naranja"
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -70.1,
+      "lat": 41.28,
+      "nombre": "Nantucket",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "knew",
+      "lon": -68.0,
+      "lat": 40.25,
+      "cosa": "pez",
+      "tam": 1
+     }
+    ],
+    "barcos": [
+     {
+      "en": "Whalers",
+      "de": [
+       -70.0,
+       41.0
+      ],
+      "a": [
+       -67.8,
+       38.95
+      ],
+      "d": 2.2,
+      "flota": 2,
+      "color": "verde"
+     },
+     {
+      "en": "warned",
+      "de": [
+       -64.6,
+       39.35
+      ],
+      "a": [
+       -67.0,
+       39.15
+      ],
+      "d": 2.5,
+      "flota": 1,
+      "color": "rojo"
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "But they",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "whaler",
+      "traje": "mercader",
+      "colores": {
+       "color": "#4a5a3a",
+       "ribete": "#d9c89a",
+       "pelo": "#6b4425",
+       "barba": "#6b4425"
+      },
+      "x": 840,
+      "mira": 1,
+      "lleva": "pez",
+      "acciones": [
+       {
+        "en": "But",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "fishermen",
+        "hace": "encoge"
+       }
+      ]
+     },
+     {
+      "q": "captain",
+      "traje": "noble",
+      "colores": {
+       "sombrero": "tricornio",
+       "sombreroColor": "#26201c",
+       "color": "#1f2f5f"
+      },
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "proud",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "fishermen",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "But",
+      "a": "whaler",
+      "texto": "Wrong way, sir!",
+      "ancho": 260
+     },
+     {
+      "en": "advice",
+      "a": "captain",
+      "texto": "Ha! Amateurs.",
+      "ancho": 250
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So Franklin",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "franklin",
+      "traje": "colono",
+      "colores": {
+       "color": "#6b4a2e",
+       "ribete": "#d9c89a",
+       "gafas": true,
+       "sombrero": "ninguno",
+       "peinado": "melena",
+       "pelo": "#d7d2c8"
+      },
+      "x": 840,
+      "mira": 1,
+      "lleva": "mapa_abierto",
+      "acciones": [
+       {
+        "en": "chart",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "ignored",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "captain",
+      "traje": "noble",
+      "colores": {
+       "sombrero": "tricornio",
+       "sombreroColor": "#26201c",
+       "color": "#1f2f5f"
+      },
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "current",
+        "hace": "niega"
+       },
+       {
+        "en": "ignored",
+        "hace": "jarras"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "ignored",
+      "cosa": "mapa_enrollado",
+      "x": 990,
+      "y": 900,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "which",
+      "a": "captain",
+      "texto": "Nice doodle.",
+      "ancho": 230
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-atl-f",
+    "encuadre": false,
+    "guia": false,
+    "en": "No wonder",
+    "cam": {
+     "lon": -6.3,
+     "lat": 51.6,
+     "grados": 46
+    },
+    "hasta": {
+     "lon": -6,
+     "lat": 52,
+     "grados": 50
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "uk",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": "No",
+      "cara_lugar": [
+       -1.6,
+       52.8
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -11.2,
+      "lat": 53.4,
+      "cosa": "pergamino",
+      "tam": 0.8
+     }
+    ],
+    "barcos": [
+     {
+      "en": 0,
+      "de": [
+       -5.07,
+       49.95
+      ],
+      "a": [
+       -15,
+       48.8
+      ],
+      "d": 3.2,
+      "flota": 1,
+      "color": "rojo"
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-atl-f",
+   "--zona",
+   "-108",
+   "63",
+   "29",
+   "20",
+   "--grados-min",
+   "25.5",
+   "--paises",
+   "GBR=uk",
+   "--regiones",
+   "USA:Maine+New Hampshire+Vermont+Massachusetts+Rhode Island+Connecticut+New York+New Jersey+Pennsylvania+Delaware+Maryland+Virginia+West Virginia+North Carolina+South Carolina+Georgia=colonias"
+  ],
+  [
+   "--nombre",
+   "ohd-gulf",
+   "--zona",
+   "-109",
+   "52",
+   "-35",
+   "16",
+   "--grados-min",
+   "15",
+   "--regiones",
+   "USA:Maine+New Hampshire+Vermont+Massachusetts+Rhode Island+Connecticut+New York+New Jersey+Pennsylvania+Delaware+Maryland+Virginia+West Virginia+North Carolina+South Carolina+Georgia=colonias"
+  ]
+ ],
+ "sources": [
+  "https://www.oceanexplorer.noaa.gov/history/docs/gulf.html",
+  "https://www.smithsonianmag.com/smart-news/benjamin-franklin-was-first-chart-gulf-stream-180963066/",
+  "https://blogs.loc.gov/maps/2016/01/charting-the-gulf-stream/",
+  "https://mappingmovement.newberry.org/mapping-communication/1768-chart-gulf-stream/"
+ ],
+ "translation_es": "Los barcos correo británicos tardaban dos semanas más en llegar a América. Alrededor de 1769, los barcos mercantes les ganaban una y otra vez cruzando el Atlántico. Ben Franklin, que ayudaba a dirigir el correo de las colonias, le preguntó a su primo, un capitán de Nantucket. Su respuesta: la Corriente del Golfo, que los frenaba de frente a tres millas por hora (unos 5 km/h). Los balleneros la conocían y hasta les habían avisado a los capitanes británicos. Pero ellos eran demasiado orgullosos para aceptar consejos de pescadores americanos. Así que Franklin imprimió una carta náutica de la corriente, y también la ignoraron. Con razón… los barcos correo británicos tardaban dos semanas más en llegar a América.",
+ "youtube": {
+  "title": "Why British mail ships were two weeks slow",
+  "description": "Around 1769, British mail ships took about two weeks longer to reach America than merchant ships. Franklin's Nantucket cousin blamed the Gulf Stream, but the mail captains ignored the advice, and Franklin's chart.",
+  "tags": [
+   "history",
+   "benjamin franklin",
+   "gulf stream",
+   "colonial america",
+   "mail",
+   "sailing",
+   "ocean",
+   "nantucket",
+   "whalers",
+   "maps",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}
