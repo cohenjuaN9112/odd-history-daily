@@ -115,6 +115,14 @@ SendUserMessage in Spanish (rioplatense), plus a push notification. For each vid
 - The Spanish translation of the narration and one line on why the story was chosen.
 End with the fixed upload checklist: "No, no es contenido para niños" · contenido alterado: No · visibilidad
 Pública (o Programar) · después de publicar, pegar el comentario y fijarlo.
+Then one last line: "Cuando subas uno, avisame acá (1, 2 o los dos, y el link si lo tenés) y lo anoto en el registro."
 If a Short was already pending in Metricool for today, say which one and that he must NOT upload that one.
 If any step failed (story not verifiable, push refused), still send what there is and explain plainly what
 failed. Never hand over anything unverified.
+
+## 6. When Juan says he uploaded a video (Juan's rule, 2026-12-21)
+Mark it in `log.csv` right away, **without asking him which one**: status `published <link>` if he gives the
+YouTube link, otherwise `uploaded to YouTube by Juan (link pending)`. If he says which video (1, 2, both, or the
+title), use that. If he does not say, it is the first of today's videos not yet marked (video 1 before video 2).
+Commit and push to `main`, then confirm in one line in Spanish which video you marked, and remind him of any
+video still left to upload. If he later sends a link for a video already marked, replace `(link pending)` with it.
