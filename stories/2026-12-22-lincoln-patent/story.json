@@ -1,0 +1,565 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Abraham Lincoln is the only president with a patent.",
+  "In 1831, his flatboat got stuck on an Illinois mill dam.",
+  "In 1848, he saw a steamboat run aground, its crew shoving barrels underneath.",
+  "So Lincoln designed inflatable chambers to lift boats over shallow water.",
+  "In 1849, with a wooden model, he got Patent 6,469.",
+  "It was never built, and a curator doubts it was even practical.",
+  "But the model is still at the Smithsonian, proof that"
+ ],
+ "hook": [
+  "LINCOLN'S",
+  "*PATENT"
+ ],
+ "comment": "If you could patent one invention, what would it be?",
+ "badge_line": 3,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sources": [
+  "https://www.smithsonianmag.com/history/abraham-lincoln-only-president-have-patent-131184751/",
+  "https://www.uspto.gov/learning-and-resources/journeys-innovation/abraham-lincoln",
+  "https://en.wikipedia.org/wiki/Abraham_Lincoln%27s_patent"
+ ],
+ "translation_es": "Abraham Lincoln es el único presidente con una patente. En 1831, su barcaza quedó trabada en el dique de un molino en Illinois. En 1848, vio a un barco de vapor encallar, y a su tripulación metiéndole barriles por debajo. Así que Lincoln diseñó unas cámaras inflables para levantar los barcos por encima del agua poco profunda. En 1849, con un modelo de madera, obtuvo la patente 6.469. Nunca se fabricó, y un curador duda de que fuera siquiera práctica. Pero el modelo sigue en el Smithsonian, la prueba de que… Abraham Lincoln es el único presidente con una patente.",
+ "youtube": {
+  "title": "Abraham Lincoln is the only president with a patent",
+  "description": "After watching boats get stuck in shallow water, Abraham Lincoln designed inflatable chambers to lift them over shoals. He got Patent 6,469 in 1849, but the device was never built.",
+  "tags": [
+   "history",
+   "abraham lincoln",
+   "patent",
+   "inventions",
+   "presidents",
+   "steamboat",
+   "illinois",
+   "smithsonian",
+   "american history",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ },
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "industrial--americana.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": 0,
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "abe",
+      "traje": "comisionado",
+      "colores": {
+       "color": "#1d1c1a",
+       "ribete": "#ececec",
+       "pelo": "#1d1814",
+       "barba": "#1d1814",
+       "sombrero": "copa",
+       "sombreroColor": "#1d1814"
+      },
+      "x": 850,
+      "mira": 1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "only",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "patent",
+        "hace": "mira_camara"
+       }
+      ],
+      "s": 1.15
+     },
+     {
+      "q": "rival",
+      "traje": "politico",
+      "colores": {
+       "color": "#5a3d2e",
+       "pelo": "#9a9a9a",
+       "bigote": "#9a9a9a"
+      },
+      "x": 1090,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "only",
+        "hace": "susto"
+       },
+       {
+        "en": "patent",
+        "hace": "enfada"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Lincoln",
+      "a": "abe",
+      "texto": "Read it and weep!",
+      "ancho": 270
+     },
+     {
+      "en": "patent",
+      "a": "rival",
+      "texto": "Show-off.",
+      "ancho": 200
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-lincoln",
+    "encuadre": false,
+    "guia": false,
+    "en": "In 1831",
+    "cam": {
+     "lon": -89.4,
+     "lat": 40.0,
+     "grados": 24
+    },
+    "hasta": {
+     "lon": -89.5,
+     "lat": 39.9,
+     "grados": 21
+    },
+    "capas": [
+     {
+      "id": "illinois",
+      "color": "naranja",
+      "en": 0,
+      "cara": "susto",
+      "cara_en": "stuck",
+      "cara_lugar": [
+       -89.1,
+       38.6
+      ]
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1831",
+      "texto": "1831",
+      "x": 960,
+      "y": 400,
+      "tam": 90
+     }
+    ],
+    "barcos": [
+     {
+      "en": "flatboat",
+      "de": [
+       -89.35,
+       39.62
+      ],
+      "a": [
+       -89.8,
+       39.96
+      ],
+      "d": 1.0,
+      "flota": 1,
+      "color": "marron"
+     }
+    ],
+    "pins": [
+     {
+      "en": "Illinois",
+      "lon": -89.84,
+      "lat": 39.98,
+      "nombre": "Sangamon River",
+      "izquierda": false
+     }
+    ],
+    "iconos": [
+     {
+      "en": "dam",
+      "lon": -89.84,
+      "lat": 40.3,
+      "cosa": "muro",
+      "tam": 0.6
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1848",
+    "decorado": "puerto",
+    "barco": "barco_vapor",
+    "actores": [
+     {
+      "q": "crew",
+      "traje": "obrero",
+      "x": 800,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "aground",
+        "hace": "susto"
+       },
+       {
+        "en": "shoving",
+        "hace": "agacha"
+       },
+       {
+        "en": "underneath",
+        "hace": "levanta"
+       }
+      ]
+     },
+     {
+      "q": "abe",
+      "traje": "comisionado",
+      "colores": {
+       "color": "#2b2724",
+       "ribete": "#ececec",
+       "pelo": "#1d1814",
+       "sombrero": "copa",
+       "sombreroColor": "#1d1814"
+      },
+      "x": 1120,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "steamboat",
+        "hace": "senala",
+        "lado": -1
+       },
+       {
+        "en": "barrels",
+        "hace": "piensa"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "barrels",
+      "cosa": "barril",
+      "x": 960,
+      "y": 900,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "aground",
+      "a": "crew",
+      "texto": "Grab the barrels!",
+      "ancho": 260
+     },
+     {
+      "en": "barrels",
+      "a": "abe",
+      "texto": "Hmm... interesting.",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1848",
+      "texto": "1848",
+      "x": 960,
+      "y": 200,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So Lincoln",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "abe",
+      "traje": "comisionado",
+      "colores": {
+       "color": "#2b2724",
+       "ribete": "#ececec",
+       "pelo": "#1d1814",
+       "sombrero": "copa",
+       "sombreroColor": "#1d1814"
+      },
+      "x": 960,
+      "mira": 1,
+      "lleva": "mapa_abierto",
+      "acciones": [
+       {
+        "en": "designed",
+        "hace": "piensa"
+       },
+       {
+        "en": "lift",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "chambers",
+      "cosa": "pluma",
+      "x": 1110,
+      "y": 880,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "inflatable",
+      "a": "abe",
+      "texto": "Boat floaties!",
+      "ancho": 240
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-lincoln",
+    "encuadre": false,
+    "guia": false,
+    "en": "In 1849",
+    "cam": {
+     "lon": -83.3,
+     "lat": 39.3,
+     "grados": 52
+    },
+    "hasta": {
+     "lon": -83.3,
+     "lat": 39.2,
+     "grados": 50
+    },
+    "capas": [
+     {
+      "id": "illinois",
+      "color": "naranja",
+      "en": 0,
+      "cara": "feliz",
+      "cara_en": "1849",
+      "cara_lugar": [
+       -88.6,
+       40.3
+      ]
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1849",
+      "texto": "1849",
+      "x": 960,
+      "y": 400,
+      "tam": 90
+     },
+     {
+      "en": "Patent",
+      "texto": "No. 6,469",
+      "x": 960,
+      "y": 780,
+      "tam": 90,
+      "rojo": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "wooden",
+      "lon": -88.3,
+      "lat": 38.6,
+      "cosa": "barco_vapor",
+      "tam": 0.8
+     }
+    ],
+    "flechas": [
+     {
+      "en": "model",
+      "de": [
+       -88.6,
+       39.4
+      ],
+      "a": [
+       -77.3,
+       38.95
+      ],
+      "curva": 0.15
+     }
+    ],
+    "pins": [
+     {
+      "en": "he got",
+      "lon": -77.03,
+      "lat": 38.9,
+      "nombre": "Patent Office",
+      "izquierda": true,
+      "aro": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "It was never",
+    "decorado": "rio",
+    "actores": [
+     {
+      "q": "abe",
+      "traje": "comisionado",
+      "colores": {
+       "color": "#2b2724",
+       "ribete": "#ececec",
+       "pelo": "#1d1814",
+       "sombrero": "copa",
+       "sombreroColor": "#1d1814"
+      },
+      "x": 960,
+      "mira": 1,
+      "lleva": "mapa_abierto",
+      "acciones": [
+       {
+        "en": "never",
+        "hace": "triste"
+       },
+       {
+        "en": "practical",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "curator",
+      "a": "abe",
+      "texto": "Everyone's a critic.",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "built",
+      "texto": "NEVER BUILT",
+      "x": 960,
+      "y": 200,
+      "tam": 80,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-lincoln",
+    "encuadre": false,
+    "guia": false,
+    "en": "But the model",
+    "cam": {
+     "lon": -77.3,
+     "lat": 39.0,
+     "grados": 22
+    },
+    "hasta": {
+     "lon": -77.1,
+     "lat": 38.95,
+     "grados": 18
+    },
+    "capas": [],
+    "iconos": [
+     {
+      "en": "model",
+      "lon": -77.6,
+      "lat": 39.55,
+      "cosa": "barco_vapor",
+      "tam": 0.8
+     }
+    ],
+    "pins": [
+     {
+      "en": "Smithsonian",
+      "lon": -77.03,
+      "lat": 38.891,
+      "nombre": "Smithsonian",
+      "aro": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "proof",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "abe",
+      "traje": "comisionado",
+      "colores": {
+       "color": "#1d1c1a",
+       "ribete": "#ececec",
+       "pelo": "#1d1814",
+       "barba": "#1d1814",
+       "sombrero": "copa",
+       "sombreroColor": "#1d1814"
+      },
+      "x": 850,
+      "mira": 1,
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "that",
+        "hace": "orgulloso"
+       }
+      ],
+      "s": 1.15
+     },
+     {
+      "q": "rival",
+      "traje": "politico",
+      "colores": {
+       "color": "#5a3d2e",
+       "pelo": "#9a9a9a",
+       "bigote": "#9a9a9a"
+      },
+      "x": 1090,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "that",
+        "hace": "enfada"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-lincoln",
+   "--zona",
+   "-110",
+   "50.5",
+   "-57",
+   "26",
+   "--grados-min",
+   "10",
+   "--regiones",
+   "USA:Illinois=illinois"
+  ]
+ ],
+ "sin_lagos": true
+}

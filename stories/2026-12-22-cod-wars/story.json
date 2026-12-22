@@ -1,0 +1,639 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "A country with no army beat Britain three times.",
+  "The fight was over cod, in the waters around Iceland.",
+  "From 1958, Iceland stretched its fishing zone to 12 nautical miles, then 50, then 200.",
+  "Britain sent warships to protect its trawlers.",
+  "Iceland's coast guard answered with cutters that sliced their nets.",
+  "Ships rammed each other, and Iceland threatened to quit NATO.",
+  "Britain backed down every time, and today 200 miles is the world standard.",
+  "That's how"
+ ],
+ "hook": [
+  "NO ARMY,",
+  "*WON 3 WARS"
+ ],
+ "comment": "Who would you have backed: Iceland or Britain?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sources": [
+  "https://www.iwm.org.uk/history/the-cod-wars-explained-the-conflict-between-iceland-and-britain",
+  "https://nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/iceland-and-nato",
+  "https://www.usni.org/magazines/proceedings/2023/february/cod-wars-and-lessons-maritime-counterinsurgency",
+  "https://www.atlasobscura.com/articles/what-were-cod-wars",
+  "https://en.wikipedia.org/wiki/Defence_of_Iceland"
+ ],
+ "translation_es": "Un país sin ejército le ganó a Gran Bretaña tres veces. La pelea era por el bacalao, en las aguas alrededor de Islandia. Desde 1958, Islandia fue ampliando su zona de pesca a 12 millas náuticas, después a 50 y después a 200. Gran Bretaña mandó buques de guerra para proteger a sus barcos pesqueros. La guardia costera de Islandia respondió con cortadores que les cortaban las redes. Los barcos se embestían entre sí, e Islandia amenazó con irse de la OTAN. Gran Bretaña cedió todas las veces, y hoy las 200 millas son la norma en todo el mundo. Así es como… un país sin ejército le ganó a Gran Bretaña tres veces.",
+ "youtube": {
+  "title": "A country with no army beat Britain three times",
+  "description": "From 1958 to 1976, Iceland, which has no army, pushed its fishing zone out to 200 nautical miles. Britain sent warships, Iceland's coast guard cut trawler nets, and Britain backed down each time.",
+  "tags": [
+   "history",
+   "cod wars",
+   "iceland",
+   "britain",
+   "royal navy",
+   "fishing",
+   "nato",
+   "cold war",
+   "maps",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ },
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--sneaky-snitch.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-cod",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -11,
+     "lat": 62.6,
+     "grados": 104
+    },
+    "hasta": {
+     "lon": -11.3,
+     "lat": 62.4,
+     "grados": 98
+    },
+    "capas": [
+     {
+      "id": "islandia",
+      "color": "naranja",
+      "en": 0,
+      "cara": "feliz",
+      "cara_en": "country"
+     },
+     {
+      "id": "uk",
+      "color": "rojo",
+      "en": 0,
+      "cara": "susto",
+      "cara_en": "army"
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "The fight",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "isl",
+      "traje": "mercader",
+      "colores": {
+       "color": "#8c2f2f",
+       "ribete": "#e9e1cf",
+       "pelo": "#d9b36a",
+       "barba": "#d9b36a",
+       "sombrero": "gorro",
+       "sombreroColor": "#2b3a55"
+      },
+      "x": 840,
+      "mira": 1,
+      "lleva": "pez",
+      "acciones": [
+       {
+        "en": "waters",
+        "hace": "orgulloso"
+       }
+      ]
+     },
+     {
+      "q": "brit",
+      "traje": "obrero",
+      "colores": {
+       "color": "#d9a520",
+       "ribete": "#a87b12",
+       "pelo": "#6b4425",
+       "sombrero": "gorra",
+       "sombreroColor": "#3a3d45"
+      },
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "cod",
+        "hace": "senala",
+        "lado": -1
+       },
+       {
+        "en": "Iceland",
+        "hace": "enfada"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "cod",
+      "a": "brit",
+      "texto": "Oi! That's my cod!",
+      "ancho": 270
+     },
+     {
+      "en": "around",
+      "a": "isl",
+      "texto": "Our sea, our fish!",
+      "ancho": 270
+     }
+    ],
+    "barco": "barco_vapor"
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-cod",
+    "encuadre": false,
+    "guia": false,
+    "en": "From 1958",
+    "cam": {
+     "lon": -19,
+     "lat": 65,
+     "grados": 46
+    },
+    "hasta": {
+     "lon": -19,
+     "lat": 65,
+     "grados": 50
+    },
+    "capas": [
+     {
+      "id": "islandia",
+      "color": "naranja",
+      "en": 0,
+      "cara": "feliz",
+      "cara_en": "From"
+     }
+    ],
+    "foco": {
+     "en": "zone",
+     "lon": -18.7,
+     "lat": 65,
+     "radio": 250
+    },
+    "barcos": [
+     {
+      "en": "stretched",
+      "de": [
+       -11.5,
+       62.8
+      ],
+      "a": [
+       -14.6,
+       63.9
+      ],
+      "d": 2.5,
+      "flota": 1,
+      "color": "rojo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1958",
+      "texto": "1958",
+      "x": 960,
+      "y": 370,
+      "tam": 90
+     },
+     {
+      "en": "12",
+      "texto": "12",
+      "x": 960,
+      "y": 770,
+      "tam": 120,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-cod",
+    "encuadre": false,
+    "guia": false,
+    "en": "then 50",
+    "cam": {
+     "lon": -18,
+     "lat": 64.6,
+     "grados": 52
+    },
+    "hasta": {
+     "lon": -16,
+     "lat": 63.6,
+     "grados": 78
+    },
+    "capas": [
+     {
+      "id": "islandia",
+      "color": "naranja",
+      "en": 0,
+      "cara": "feliz",
+      "cara_en": "then"
+     }
+    ],
+    "foco": {
+     "en": "200",
+     "lon": -18.7,
+     "lat": 65,
+     "radio": 200
+    },
+    "barcos": [
+     {
+      "en": "50",
+      "de": [
+       -14.6,
+       63.9
+      ],
+      "a": [
+       -9.5,
+       61.6
+      ],
+      "d": 1.6,
+      "flota": 1,
+      "color": "rojo"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "50",
+      "texto": "50",
+      "x": 960,
+      "y": 700,
+      "tam": 100
+     },
+     {
+      "en": "200",
+      "texto": "200",
+      "x": 960,
+      "y": 830,
+      "tam": 130,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-cod",
+    "encuadre": false,
+    "guia": false,
+    "en": "Britain sent",
+    "cam": {
+     "lon": -10.5,
+     "lat": 62.5,
+     "grados": 92
+    },
+    "hasta": {
+     "lon": -11,
+     "lat": 62.7,
+     "grados": 88
+    },
+    "capas": [
+     {
+      "id": "islandia",
+      "color": "naranja",
+      "en": 0
+     },
+     {
+      "id": "uk",
+      "color": "rojo",
+      "en": 0,
+      "cara": "enfado",
+      "cara_en": "Britain"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "sent",
+      "lon": -5.5,
+      "lat": 61.9,
+      "cosa": "acorazado",
+      "tam": 1.0
+     },
+     {
+      "en": "warships",
+      "lon": -14.6,
+      "lat": 62.1,
+      "cosa": "acorazado",
+      "tam": 1.0
+     }
+    ],
+    "barcos": [
+     {
+      "en": "protect",
+      "de": [
+       -3.5,
+       58.7
+      ],
+      "a": [
+       -12.0,
+       63.1
+      ],
+      "d": 1.8,
+      "flota": 2,
+      "color": "rojo",
+      "curva": -0.06
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "coast guard",
+    "decorado": "puerto",
+    "barco": "barco_vapor",
+    "actores": [
+     {
+      "q": "cg",
+      "traje": "soldado_moderno",
+      "colores": {
+       "color": "#1f2f4f",
+       "ribete": "#e8b74a",
+       "sombrero": "gorra",
+       "sombreroColor": "#1f2f4f",
+       "pelo": "#d9b36a"
+      },
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "answered",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "nets",
+        "hace": "rie"
+       }
+      ]
+     },
+     {
+      "q": "brit",
+      "traje": "obrero",
+      "colores": {
+       "color": "#d9a520",
+       "ribete": "#a87b12",
+       "pelo": "#6b4425",
+       "sombrero": "gorra",
+       "sombreroColor": "#3a3d45"
+      },
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "sliced",
+        "hace": "susto"
+       },
+       {
+        "en": "nets",
+        "hace": "triste"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "nets",
+      "cosa": "pez",
+      "x": 1010,
+      "y": 860,
+      "salta": -90
+     },
+     {
+      "en": "nets",
+      "cosa": "pez",
+      "x": 1150,
+      "y": 860,
+      "salta": -110
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "cutters",
+      "a": "cg",
+      "texto": "Snip, snip!",
+      "ancho": 220
+     },
+     {
+      "en": "nets",
+      "a": "brit",
+      "texto": "Not again!",
+      "ancho": 220
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-cod",
+    "encuadre": false,
+    "guia": false,
+    "en": "Ships rammed",
+    "cam": {
+     "lon": -15,
+     "lat": 64.8,
+     "grados": 40
+    },
+    "hasta": {
+     "lon": -15.2,
+     "lat": 64.9,
+     "grados": 43
+    },
+    "capas": [
+     {
+      "id": "islandia",
+      "color": "naranja",
+      "en": 0,
+      "cara": "enfado",
+      "cara_en": "threatened"
+     }
+    ],
+    "barcos": [
+     {
+      "en": "Ships",
+      "de": [
+       -12.4,
+       65.6
+      ],
+      "a": [
+       -11.9,
+       64.75
+      ],
+      "d": 1.0,
+      "flota": 1,
+      "color": "naranja"
+     },
+     {
+      "en": "Ships",
+      "de": [
+       -10.0,
+       64.0
+      ],
+      "a": [
+       -11.6,
+       64.6
+      ],
+      "d": 1.0,
+      "flota": 1,
+      "color": "#5b6470",
+      "vela": "#c9ced6"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "other",
+      "texto": "BAM!",
+      "x": 1093,
+      "y": 470,
+      "tam": 70
+     },
+     {
+      "en": "NATO",
+      "texto": "NATO",
+      "x": 960,
+      "y": 780,
+      "tam": 110,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Britain backed",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "min",
+      "traje": "ministro",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "backed",
+        "hace": "encoge"
+       },
+       {
+        "en": "every",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "isl",
+      "traje": "mercader",
+      "colores": {
+       "color": "#8c2f2f",
+       "ribete": "#e9e1cf",
+       "pelo": "#d9b36a",
+       "barba": "#d9b36a",
+       "sombrero": "gorro",
+       "sombreroColor": "#2b3a55"
+      },
+      "x": 1080,
+      "mira": -1,
+      "lleva": "pez",
+      "acciones": [
+       {
+        "en": "today",
+        "hace": "celebra"
+       },
+       {
+        "en": "standard",
+        "hace": "orgulloso"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "down",
+      "a": "min",
+      "texto": "Fine. Keep your cod.",
+      "ancho": 280
+     },
+     {
+      "en": "world",
+      "a": "isl",
+      "texto": "Takk fyrir!",
+      "ancho": 220
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "200",
+      "texto": "200",
+      "x": 960,
+      "y": 200,
+      "tam": 100,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-cod",
+    "encuadre": false,
+    "guia": false,
+    "en": "how",
+    "cam": {
+     "lon": -11,
+     "lat": 62.6,
+     "grados": 104
+    },
+    "hasta": {
+     "lon": -11.3,
+     "lat": 62.4,
+     "grados": 98
+    },
+    "capas": [
+     {
+      "id": "islandia",
+      "color": "naranja",
+      "en": 0,
+      "cara": "feliz",
+      "cara_en": "how"
+     },
+     {
+      "id": "uk",
+      "color": "rojo",
+      "en": 0,
+      "cara": "susto",
+      "cara_en": "how"
+     }
+    ]
+   }
+  ]
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-cod",
+   "--zona",
+   "-66",
+   "75",
+   "44",
+   "44",
+   "--grados-min",
+   "22",
+   "--paises",
+   "ISL=islandia,GBR=uk"
+  ]
+ ]
+}
