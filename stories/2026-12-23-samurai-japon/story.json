@@ -1,0 +1,634 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Hundreds of Spaniards have the last name Japan.",
+  "In 1613, a samurai named Hasekura sailed from Japan seeking trade.",
+  "He crossed the Pacific, then Mexico, then the Atlantic to Spain.",
+  "He met the king of Spain, then the Pope in Rome.",
+  "Rome even made him an honorary citizen.",
+  "But he never got his trade deal.",
+  "When he sailed home, some of his men stayed in Coria del Río, near Seville.",
+  "Many believe that's why, four centuries later,"
+ ],
+ "hook": [
+  "LAST NAME:",
+  "*JAPAN"
+ ],
+ "comment": "Would you have stayed in Spain or sailed home?",
+ "badge_line": 5,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sources": [
+  "https://media.unesco.org/sites/default/files/webform/mow001/japan_spain_keicho.pdf",
+  "https://japantimes.co.jp/news/2003/12/11/national/spains-japon-clan-has-reunion-to-trace-its-17th-century-roots",
+  "https://www.thelocal.com/20130615/japan-prince-honours-spains-samurai-past",
+  "https://www.taipeitimes.com/News/world/archives/2005/04/10/2003249897",
+  "https://www.eldiario.es/spin/ocurrio-1614-hoy-dia-cientos-vecinos-localidad-sevillana-apelliden-japon-pm_1_12917440.amp.html",
+  "https://tokyoweekender.com/art_and_culture/japanese-culture/the-samurai-who-met-the-pope",
+  "https://www.openculture.com/2026/02/the-samurai-who-became-a-roman-citizen.html"
+ ],
+ "translation_es": "Cientos de españoles tienen el apellido Japón. En 1613, un samurái llamado Hasekura zarpó de Japón buscando comercio. Cruzó el Pacífico, después México y después el Atlántico hasta España. Se reunió con el rey de España y después con el Papa en Roma. Roma incluso lo hizo ciudadano honorario. Pero nunca consiguió su acuerdo comercial. Cuando volvió a casa, algunos de sus hombres se quedaron en Coria del Río, cerca de Sevilla. Muchos creen que por eso, cuatro siglos después… cientos de españoles tienen el apellido Japón.",
+ "youtube": {
+  "title": "Why hundreds of Spaniards have the last name Japan",
+  "tags": [
+   "history",
+   "samurai",
+   "hasekura tsunenaga",
+   "japan",
+   "spain",
+   "coria del rio",
+   "seville",
+   "japon surname",
+   "maps",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION",
+  "description": "In 1613, the samurai Hasekura Tsunenaga sailed from Japan to Spain and Rome seeking trade. Some of his men are believed to have stayed in Coria del Río, where hundreds now carry the surname Japón."
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-atl",
+   "--zona",
+   "-122",
+   "58",
+   "45",
+   "-5",
+   "--grados-min",
+   "18",
+   "--paises",
+   "ESP=espana,MEX=mexico,ITA=italia"
+  ],
+  [
+   "--nombre",
+   "ohd-japon",
+   "--zona",
+   "110",
+   "54",
+   "172",
+   "18",
+   "--grados-min",
+   "16",
+   "--paises",
+   "JPN=japon"
+  ],
+  [
+   "--nombre",
+   "ohd-sevilla",
+   "--zona",
+   "-17",
+   "45",
+   "5",
+   "29",
+   "--grados-min",
+   "6",
+   "--paises",
+   "ESP=espana"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "epica--call-to-adventure.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-atl",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -4.6,
+     "lat": 38.6,
+     "grados": 30
+    },
+    "hasta": {
+     "lon": -4.9,
+     "lat": 38.4,
+     "grados": 27
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "espana",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "Hundreds",
+      "cara_lugar": [
+       -3.6,
+       40.2
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "Spaniards",
+      "lon": -6.05,
+      "lat": 37.29,
+      "nombre": "Coria del Río",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Japan",
+      "texto": "JAPÓN",
+      "x": 960,
+      "y": 790,
+      "tam": 110,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1613",
+    "decorado": "puerto",
+    "barco": "carabela",
+    "actores": [
+     {
+      "q": "sam",
+      "traje": "samurai",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "samurai",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "sailed",
+        "hace": "saluda"
+       }
+      ]
+     },
+     {
+      "q": "mar",
+      "traje": "japones",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "named",
+        "hace": "piensa"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "named",
+      "a": "mar",
+      "texto": "Spain? Is it far?",
+      "ancho": 250
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1613",
+      "x": 960,
+      "y": 400,
+      "tam": 64
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-japon",
+    "encuadre": false,
+    "guia": false,
+    "en": "sailed from",
+    "cam": {
+     "lon": 139.8,
+     "lat": 37.4,
+     "grados": 34
+    },
+    "hasta": {
+     "lon": 141.2,
+     "lat": 37.3,
+     "grados": 36
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "japon",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "sailed",
+      "cara_lugar": [
+       139.2,
+       36.4
+      ]
+     }
+    ],
+    "barcos": [
+     {
+      "en": "from",
+      "de": [
+       141.7,
+       38.3
+      ],
+      "a": [
+       148.6,
+       36.8
+      ],
+      "d": 1.8,
+      "flota": 1,
+      "color": "naranja"
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-atl",
+    "encuadre": false,
+    "guia": false,
+    "en": "He crossed",
+    "cam": {
+     "lon": -101.0,
+     "lat": 19.5,
+     "grados": 36
+    },
+    "hasta": {
+     "lon": -99.0,
+     "lat": 20.0,
+     "grados": 38
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "mexico",
+      "color": "verde",
+      "cara": "susto",
+      "cara_en": "Mexico",
+      "cara_lugar": [
+       -101.5,
+       22.6
+      ]
+     }
+    ],
+    "barcos": [
+     {
+      "en": "crossed",
+      "de": [
+       -107.5,
+       14.6
+      ],
+      "a": [
+       -99.9,
+       16.7
+      ],
+      "d": 1.0,
+      "flota": 1,
+      "color": "naranja"
+     }
+    ],
+    "flechas": [
+     {
+      "en": "Mexico",
+      "de": [
+       -99.9,
+       16.9
+      ],
+      "a": [
+       -96.2,
+       19.1
+      ],
+      "color": "naranja",
+      "curva": 0.2
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-atl",
+    "encuadre": false,
+    "guia": false,
+    "en": "then the Atlantic",
+    "cam": {
+     "lon": -17.0,
+     "lat": 33.0,
+     "grados": 94
+    },
+    "hasta": {
+     "lon": -13.0,
+     "lat": 34.5,
+     "grados": 88
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "mexico",
+      "color": "verde"
+     },
+     {
+      "en": 0,
+      "id": "espana",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "Atlantic",
+      "cara_lugar": [
+       -6.0,
+       39.6
+      ]
+     }
+    ],
+    "barcos": [
+     {
+      "en": "then",
+      "de": [
+       -37.5,
+       29.5
+      ],
+      "a": [
+       -6.7,
+       36.6
+      ],
+      "d": 1.4,
+      "flota": 1,
+      "color": "naranja",
+      "curva": -0.06
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "He met",
+    "decorado": "sala_trono",
+    "actores": [
+     {
+      "q": "sam",
+      "traje": "samurai",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "met",
+        "hace": "agacha"
+       },
+       {
+        "en": "Pope",
+        "hace": "agacha"
+       }
+      ]
+     },
+     {
+      "q": "rey",
+      "traje": "rey",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "king",
+        "hace": "saluda"
+       },
+       {
+        "en": "then",
+        "hace": "sale",
+        "a": 1500
+       }
+      ]
+     },
+     {
+      "q": "papa",
+      "traje": "papa",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "Pope",
+        "hace": "entra",
+        "desde": 1500
+       },
+       {
+        "en": "Rome",
+        "hace": "saluda"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Spain",
+      "a": "rey",
+      "texto": "Nice helmet!",
+      "ancho": 220
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-atl",
+    "encuadre": false,
+    "guia": false,
+    "en": "Rome even",
+    "cam": {
+     "lon": 12.5,
+     "lat": 42.2,
+     "grados": 28
+    },
+    "hasta": {
+     "lon": 12.5,
+     "lat": 42.0,
+     "grados": 25
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "italia",
+      "color": "amarillo"
+     }
+    ],
+    "pins": [
+     {
+      "en": "Rome",
+      "lon": 12.49,
+      "lat": 41.9,
+      "nombre": "Rome",
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "honorary",
+      "lon": 15.0,
+      "lat": 43.4,
+      "cosa": "pergamino",
+      "tam": 0.8
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "citizen",
+      "texto": "CITIZEN",
+      "x": 960,
+      "y": 800,
+      "tam": 100,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "But he never",
+    "decorado": "sala_trono",
+    "actores": [
+     {
+      "q": "sam",
+      "traje": "samurai",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "never",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "rey",
+      "traje": "rey",
+      "x": 1080,
+      "mira": -1,
+      "acciones": [
+       {
+        "en": "got",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "got",
+      "a": "rey",
+      "texto": "Let's... keep in touch.",
+      "ancho": 270
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-sevilla",
+    "encuadre": false,
+    "guia": false,
+    "en": "When he sailed",
+    "cam": {
+     "lon": -6.3,
+     "lat": 37.4,
+     "grados": 14
+    },
+    "hasta": {
+     "lon": -6.15,
+     "lat": 37.35,
+     "grados": 12
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "espana",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "some",
+      "cara_lugar": [
+       -5.2,
+       38.2
+      ]
+     }
+    ],
+    "barcos": [
+     {
+      "en": "sailed",
+      "de": [
+       -6.45,
+       36.75
+      ],
+      "a": [
+       -8.1,
+       36.0
+      ],
+      "d": 1.6,
+      "flota": 1,
+      "color": "naranja"
+     }
+    ],
+    "pins": [
+     {
+      "en": "Coria",
+      "lon": -6.05,
+      "lat": 37.29,
+      "nombre": "Coria del Río",
+      "aro": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Many believe",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "a",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#2f5d8a",
+       "sombrero": "ninguno"
+      },
+      "acciones": [
+       {
+        "en": "believe",
+        "hace": "saluda"
+       }
+      ]
+     },
+     {
+      "q": "b",
+      "traje": "civil_mujer",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#b5452f"
+      },
+      "acciones": [
+       {
+        "en": "centuries",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "believe",
+      "a": "a",
+      "texto": "Hi! I'm a Japón.",
+      "ancho": 250
+     },
+     {
+      "en": "centuries",
+      "a": "b",
+      "texto": "Me too!",
+      "ancho": 180
+     }
+    ]
+   }
+  ]
+ }
+}

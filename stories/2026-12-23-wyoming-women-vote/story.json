@@ -1,0 +1,577 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Wyoming refused statehood unless women could vote.",
+  "In 1869, men there outnumbered women six to one.",
+  "Partly to lure more women west, the territory let them vote.",
+  "In 1870, Louisa Swain became the first woman to vote there.",
+  "Twenty years later, Wyoming asked to join the Union.",
+  "Some in Congress wanted the women's vote dropped first.",
+  "Wyoming wired back that it would stay out a hundred years rather than come in without the women.",
+  "Congress caved in 1890, because"
+ ],
+ "hook": [
+  "NO WOMEN,",
+  "*NO STATE"
+ ],
+ "comment": "Was Wyoming bluffing about waiting 100 years?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "sources": [
+  "https://www.history.com/articles/the-state-where-women-voted-long-before-the-19th-amendment",
+  "https://prologue.blogs.archives.gov/2019/08/15/rightfully-hers-woman-suffrage-before-the-19th-amendment/",
+  "https://www.smithsonianmag.com/travel/women-voting-wyoming-150-years-here-how-state-celebrating-180971263/",
+  "https://wyomuseum.wyo.gov/suffrage/Suffrage.html",
+  "https://www.intermountainhistories.org/items/show/256"
+ ],
+ "translation_es": "Wyoming se negó a ser estado si las mujeres no podían votar. En 1869, ahí los hombres superaban a las mujeres seis a uno. En parte para atraer más mujeres al oeste, el territorio les dio el voto. En 1870, Louisa Swain fue la primera mujer en votar ahí. Veinte años después, Wyoming pidió entrar a la Unión. Algunos en el Congreso querían que primero eliminara el voto femenino. Wyoming respondió por telegrama que se quedaría afuera cien años antes que entrar sin las mujeres. El Congreso cedió en 1890, porque… Wyoming se negó a ser estado si las mujeres no podían votar.",
+ "youtube": {
+  "title": "Wyoming refused statehood unless women could vote",
+  "tags": [
+   "history",
+   "wyoming",
+   "women's suffrage",
+   "women's history",
+   "statehood",
+   "congress",
+   "wild west",
+   "maps",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION",
+  "description": "In 1869, Wyoming Territory gave women the vote. When Congress pushed back in 1890, Wyoming said it would stay out of the Union 100 years rather than come in without the women."
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-wyo",
+   "--zona",
+   "-137",
+   "56",
+   "-66",
+   "22",
+   "--grados-min",
+   "14",
+   "--regiones",
+   "USA:Wyoming=wyoming"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "industrial--americana.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wyo",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -107.6,
+     "lat": 42.6,
+     "grados": 34
+    },
+    "hasta": {
+     "lon": -107.6,
+     "lat": 42.8,
+     "grados": 30
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "wyoming",
+      "color": "naranja",
+      "cara": "enfado",
+      "cara_en": "Wyoming"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "statehood",
+      "lon": -107.6,
+      "lat": 40.3,
+      "cosa": "bandera_eeuu",
+      "tam": 0.9
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1869",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "c1",
+      "traje": "minero",
+      "x": 790,
+      "mira": 1,
+      "colores": {
+       "color": "#8a5a3c",
+       "ribete": "#2a1d14",
+       "sombrero": "sombrero",
+       "sombreroColor": "#5a3a22"
+      },
+      "acciones": [
+       {
+        "en": "outnumbered",
+        "hace": "quita_sombrero"
+       }
+      ]
+     },
+     {
+      "q": "c2",
+      "traje": "civil",
+      "x": 920,
+      "mira": 1,
+      "colores": {
+       "color": "#6b4a2e",
+       "ribete": "#2a1d14",
+       "sombrero": "sombrero",
+       "sombreroColor": "#2a1d14"
+      },
+      "acciones": [
+       {
+        "en": "women",
+        "hace": "saluda"
+       }
+      ]
+     },
+     {
+      "q": "m",
+      "traje": "civil_mujer",
+      "x": 1120,
+      "mira": -1,
+      "colores": {
+       "color": "#7a3b4f",
+       "ribete": "#f0e6d8"
+      },
+      "acciones": [
+       {
+        "en": "six",
+        "hace": "susto"
+       },
+       {
+        "en": "one",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "outnumbered",
+      "a": "c2",
+      "texto": "Howdy, ma'am!",
+      "ancho": 240
+     },
+     {
+      "en": "one",
+      "a": "m",
+      "texto": "Oh, dear.",
+      "ancho": 200
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "1869",
+      "x": 960,
+      "y": 400,
+      "tam": 60
+     },
+     {
+      "en": "six",
+      "texto": "6 TO 1",
+      "x": 960,
+      "y": 520,
+      "tam": 90,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wyo",
+    "encuadre": false,
+    "guia": false,
+    "en": "Partly",
+    "cam": {
+     "lon": -104.5,
+     "lat": 42.2,
+     "grados": 40
+    },
+    "hasta": {
+     "lon": -106.2,
+     "lat": 42.4,
+     "grados": 36
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "wyoming",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "lure"
+     }
+    ],
+    "flechas": [
+     {
+      "en": "west",
+      "de": [
+       -97.5,
+       41.0
+      ],
+      "a": [
+       -104.6,
+       42.1
+      ],
+      "color": "rosa",
+      "curva": 0.15
+     }
+    ],
+    "iconos": [
+     {
+      "en": "vote",
+      "lon": -110.3,
+      "lat": 41.3,
+      "cosa": "pergamino",
+      "tam": 0.8
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "In 1870",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "louisa",
+      "traje": "civil_mujer",
+      "x": 860,
+      "mira": 1,
+      "colores": {
+       "color": "#3f4a6b",
+       "ribete": "#e8e2d4",
+       "pelo": "#d8d8d8"
+      },
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "Swain",
+        "hace": "camina",
+        "a": 900
+       },
+       {
+        "en": "first",
+        "hace": "orgulloso"
+       }
+      ]
+     },
+     {
+      "q": "clerk",
+      "traje": "civil",
+      "x": 1070,
+      "mira": -1,
+      "colores": {
+       "color": "#5a5f6a",
+       "ribete": "#2a1d14",
+       "sombrero": "sombrero",
+       "sombreroColor": "#3a3530"
+      },
+      "acciones": [
+       {
+        "en": "became",
+        "hace": "quita_sombrero"
+       },
+       {
+        "en": "there",
+        "hace": "asiente"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "became",
+      "a": "clerk",
+      "texto": "After you, ma'am.",
+      "ancho": 260
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "texto": "LARAMIE, 1870",
+      "x": 960,
+      "y": 400,
+      "tam": 52
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wyo",
+    "encuadre": false,
+    "guia": false,
+    "en": "Twenty years",
+    "cam": {
+     "lon": -104.0,
+     "lat": 41.6,
+     "grados": 54
+    },
+    "hasta": {
+     "lon": -103.0,
+     "lat": 41.3,
+     "grados": 58
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "wyoming",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "Twenty"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "asked",
+      "lon": -98.6,
+      "lat": 39.3,
+      "cosa": "bandera_eeuu",
+      "tam": 1.1
+     }
+    ],
+    "flechas": [
+     {
+      "en": "join",
+      "de": [
+       -104.6,
+       41.6
+      ],
+      "a": [
+       -99.4,
+       39.6
+      ],
+      "color": "naranja",
+      "curva": -0.1
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Some in Congress",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "p1",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#2b2f38",
+       "ribete": "#ececec",
+       "sombrero": "copa",
+       "sombreroColor": "#1c1c20"
+      },
+      "acciones": [
+       {
+        "en": "wanted",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "p2",
+      "traje": "politico",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#3d3328",
+       "ribete": "#ececec",
+       "pelo": "#bdbdbd",
+       "barba": "#bdbdbd",
+       "sombrero": "copa",
+       "sombreroColor": "#1c1c20"
+      },
+      "acciones": [
+       {
+        "en": "vote",
+        "hace": "niega"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "Congress",
+      "a": "p1",
+      "texto": "Ladies VOTING?!",
+      "ancho": 250
+     },
+     {
+      "en": "dropped",
+      "a": "p2",
+      "texto": "Out of the question!",
+      "ancho": 270
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Wyoming wired",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "tel",
+      "traje": "civil",
+      "x": 960,
+      "mira": 0.3,
+      "colores": {
+       "color": "#5a5f6a",
+       "ribete": "#2a1d14",
+       "sombrero": "gorra",
+       "sombreroColor": "#2b2f38"
+      },
+      "lleva": "pergamino",
+      "acciones": [
+       {
+        "en": "wired",
+        "hace": "levanta"
+       },
+       {
+        "en": "back",
+        "hace": "mira_camara"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "back",
+      "a": "tel",
+      "texto": "That's a LOT of words.",
+      "ancho": 280
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-wyo",
+    "encuadre": false,
+    "guia": false,
+    "en": "a hundred",
+    "cam": {
+     "lon": -107.6,
+     "lat": 42.8,
+     "grados": 30
+    },
+    "hasta": {
+     "lon": -107.6,
+     "lat": 42.9,
+     "grados": 26
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "wyoming",
+      "color": "naranja",
+      "cara": "enfado",
+      "cara_en": "hundred"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "hundred",
+      "texto": "100 YEARS",
+      "x": 960,
+      "y": 830,
+      "tam": 100,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Congress caved",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "p1",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#2b2f38",
+       "ribete": "#ececec",
+       "sombrero": "copa",
+       "sombreroColor": "#1c1c20"
+      },
+      "acciones": [
+       {
+        "en": "caved",
+        "hace": "encoge"
+       }
+      ]
+     },
+     {
+      "q": "p2",
+      "traje": "politico",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#3d3328",
+       "ribete": "#ececec",
+       "pelo": "#bdbdbd",
+       "barba": "#bdbdbd",
+       "sombrero": "copa",
+       "sombreroColor": "#1c1c20"
+      },
+      "acciones": [
+       {
+        "en": "1890",
+        "hace": "triste"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "caved",
+      "a": "p1",
+      "texto": "Fine. FINE.",
+      "ancho": 210
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1890",
+      "texto": "1890",
+      "x": 960,
+      "y": 400,
+      "tam": 70,
+      "rojo": true
+     }
+    ]
+   }
+  ]
+ }
+}
