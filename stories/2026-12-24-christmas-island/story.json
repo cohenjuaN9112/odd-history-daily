@@ -1,0 +1,529 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Christmas comes first to an island named Christmas.",
+  "Captain Cook reached it on Christmas Eve, 1777, and named it Christmas Island.",
+  "Today it's spelled Kiritimati, but locals still say it like Christmas.",
+  "Yet it used to be one of the last places to reach Christmas.",
+  "Then, in 1995, its government moved the International Date Line, and the island skipped a whole day.",
+  "Now it's in the world's earliest time zone, so every December,"
+ ],
+ "hook": [
+  "FIRST TO",
+  "*CHRISTMAS"
+ ],
+ "comment": "Would you rather get Christmas first or last?",
+ "badge_line": 3,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sources": [
+  "https://science.nasa.gov/earth/earth-observatory/kiritimati-kiribati-christmas-island-2301/",
+  "https://names.ku.dk/selectednames/christmas-island/",
+  "https://en.wikipedia.org/wiki/Kiritimati",
+  "https://en.wikipedia.org/wiki/Time_in_Kiribati",
+  "https://www.timeanddate.com/time/change/kiribati/christmas-island?year=1995",
+  "https://www.iflscience.com/in-1994-december-31-was-wiped-from-existence-in-kiribati-82086"
+ ],
+ "translation_es": "La Navidad llega primero a una isla que se llama Navidad. El capitán Cook llegó a ella en Nochebuena de 1777 y la bautizó Isla de Navidad (Christmas Island). Hoy se escribe Kiritimati, pero los locales la siguen pronunciando como “Christmas”. Sin embargo, antes era uno de los últimos lugares del mundo en llegar a la Navidad. Después, en 1995, su gobierno corrió la Línea Internacional de Cambio de Fecha, y la isla se salteó un día entero. Ahora está en el huso horario más adelantado del mundo, así que cada diciembre… la Navidad llega primero a una isla que se llama Navidad.",
+ "youtube": {
+  "title": "Christmas comes first to an island named Christmas",
+  "tags": [
+   "history",
+   "christmas",
+   "christmas island",
+   "kiritimati",
+   "kiribati",
+   "captain cook",
+   "international date line",
+   "time zones",
+   "christmas eve",
+   "maps",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION",
+  "description": "Captain Cook named Kiritimati \"Christmas Island\" on Christmas Eve, 1777. In 1995 the date line moved around it, so it now reaches Christmas before almost anywhere on Earth."
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-kiri",
+   "--zona",
+   "-178",
+   "16",
+   "-132",
+   "-26",
+   "--grados-min",
+   "7.5",
+   "--paises",
+   "KIR=kiribati"
+  ],
+  [
+   "--nombre",
+   "ohd-kiri-cerca",
+   "--zona",
+   "-163.5",
+   "7.5",
+   "-151",
+   "-3.5",
+   "--grados-min",
+   "4.4",
+   "--paises",
+   "KIR=kiribati"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "barroco--procession-of-the-king.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-kiri-cerca",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -157.4,
+     "lat": 1.85,
+     "grados": 9
+    },
+    "hasta": {
+     "lon": -157.4,
+     "lat": 1.85,
+     "grados": 8
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "kiribati",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "comes",
+      "cara_lugar": [
+       -157.38,
+       1.92
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": "first",
+      "lon": -156.6,
+      "lat": 2.75,
+      "cosa": "sol",
+      "tam": 1.0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "named",
+      "texto": "CHRISTMAS ISLAND",
+      "x": 960,
+      "y": 780,
+      "tam": 78,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-kiri",
+    "encuadre": false,
+    "guia": false,
+    "en": "Captain Cook",
+    "cam": {
+     "lon": -156.2,
+     "lat": -1.0,
+     "grados": 30
+    },
+    "hasta": {
+     "lon": -156.6,
+     "lat": -0.5,
+     "grados": 27
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "kiribati",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "reached",
+      "cara_lugar": [
+       -157.38,
+       1.92
+      ]
+     }
+    ],
+    "barcos": [
+     {
+      "en": "Cook",
+      "de": [
+       -152.4,
+       -5.0
+      ],
+      "a": [
+       -157.0,
+       1.25
+      ],
+      "d": 1.8,
+      "flota": 1,
+      "color": "#6b4a2e"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Christmas Eve",
+      "texto": "DEC 24, 1777",
+      "x": 960,
+      "y": 900,
+      "tam": 84,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "1777",
+    "decorado": "laguna",
+    "actores": [
+     {
+      "q": "cook",
+      "traje": "general",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#1f3a68",
+       "ribete": "#e8c46a"
+      },
+      "acciones": [
+       {
+        "en": "1777",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "named",
+        "hace": "senala",
+        "lado": 1
+       }
+      ]
+     },
+     {
+      "q": "mar",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#e9e4d8",
+       "ribete": "#2f4f8f",
+       "sombrero": "ninguno"
+      },
+      "acciones": [
+       {
+        "en": "1777",
+        "hace": "celebra"
+       },
+       {
+        "en": "Island",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "and named",
+      "a": "mar",
+      "texto": "Best present ever!",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-kiri-cerca",
+    "encuadre": false,
+    "guia": false,
+    "en": "Today",
+    "cam": {
+     "lon": -157.4,
+     "lat": 1.85,
+     "grados": 10
+    },
+    "hasta": {
+     "lon": -157.4,
+     "lat": 1.85,
+     "grados": 8.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "kiribati",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "Today",
+      "cara_lugar": [
+       -157.38,
+       1.92
+      ]
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "spelled",
+      "texto": "KIRITIMATI",
+      "x": 960,
+      "y": 760,
+      "tam": 100
+     },
+     {
+      "en": "like Christmas",
+      "texto": "= CHRISTMAS",
+      "x": 960,
+      "y": 870,
+      "tam": 80,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Yet",
+    "decorado": "laguna",
+    "noche": true,
+    "actores": [
+     {
+      "q": "a",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#2e8b57",
+       "ribete": "#f0e6d8",
+       "sombrero": "ninguno"
+      },
+      "acciones": [
+       {
+        "en": "used",
+        "hace": "piensa"
+       },
+       {
+        "en": "last",
+        "hace": "triste"
+       }
+      ]
+     },
+     {
+      "q": "b",
+      "traje": "civil_mujer",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#d2691e",
+       "ribete": "#f0e6d8"
+      },
+      "acciones": [
+       {
+        "en": "last",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "used",
+      "a": "a",
+      "texto": "Is it Christmas yet?",
+      "ancho": 260
+     },
+     {
+      "en": "places",
+      "a": "b",
+      "texto": "Everyone's done already!",
+      "ancho": 280
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-kiri",
+    "encuadre": false,
+    "guia": false,
+    "en": "Then in 1995",
+    "cam": {
+     "lon": -155.3,
+     "lat": 1.5,
+     "grados": 24
+    },
+    "hasta": {
+     "lon": -155.8,
+     "lat": 1.6,
+     "grados": 21
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "kiribati",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "1995",
+      "cara_lugar": [
+       -157.38,
+       1.92
+      ]
+     }
+    ],
+    "flechas": [
+     {
+      "en": "moved",
+      "de": [
+       -158.5,
+       -0.6
+      ],
+      "a": [
+       -153.3,
+       -0.6
+      ],
+      "color": "amarillo",
+      "curva": 0
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1995",
+      "texto": "1995",
+      "x": 960,
+      "y": 400,
+      "tam": 70
+     },
+     {
+      "en": "International",
+      "texto": "DATE LINE",
+      "x": 960,
+      "y": 860,
+      "tam": 86,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Line and the",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "a",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "lleva": "pergamino",
+      "colores": {
+       "color": "#2f6f8f",
+       "ribete": "#f0e6d8",
+       "sombrero": "ninguno"
+      },
+      "acciones": [
+       {
+        "en": "skipped",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "b",
+      "traje": "civil_mujer",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#b5452f",
+       "ribete": "#f0e6d8"
+      },
+      "acciones": [
+       {
+        "en": "whole",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "island",
+      "a": "a",
+      "texto": "Where did Saturday go?",
+      "ancho": 280
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-kiri-cerca",
+    "encuadre": false,
+    "guia": false,
+    "en": "Now",
+    "cam": {
+     "lon": -157.4,
+     "lat": 1.85,
+     "grados": 8
+    },
+    "hasta": {
+     "lon": -157.4,
+     "lat": 1.85,
+     "grados": 9.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "kiribati",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "Now",
+      "cara_lugar": [
+       -157.38,
+       1.92
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": "earliest",
+      "lon": -156.6,
+      "lat": 2.75,
+      "cosa": "sol",
+      "tam": 1.0
+     },
+     {
+      "en": "time zone",
+      "lon": -158.2,
+      "lat": 2.75,
+      "cosa": "reloj",
+      "tam": 0.75
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "earliest",
+      "texto": "FIRST",
+      "x": 960,
+      "y": 780,
+      "tam": 110,
+      "rojo": true
+     }
+    ]
+   }
+  ]
+ }
+}

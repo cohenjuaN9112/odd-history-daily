@@ -1,0 +1,597 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Dozens of ships are buried under downtown San Francisco.",
+  "In 1849, the Gold Rush filled the bay with ships.",
+  "Then the crews ran off to dig for gold.",
+  "Hundreds of ships were left empty in the harbor.",
+  "So people turned them into warehouses, saloons, a hotel, even a jail.",
+  "As the city filled in the cove, the ships were buried under new land.",
+  "Today, trains run right through the hull of one, because"
+ ],
+ "hook": [
+  "SHIPS UNDER",
+  "*THE CITY"
+ ],
+ "comment": "Would you have jumped ship for the gold?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sources": [
+  "https://www.nps.gov/safr/learn/historyculture/buried-ships-of-san-francisco.htm",
+  "https://www.nps.gov/safr/learn/historyculture/niantic.htm",
+  "https://www.nationalgeographic.com/history/article/map-ships-buried-san-francisco",
+  "https://kqed.org/news/11633087/the-buried-ships-of-san-francisco"
+ ],
+ "translation_es": "Hay decenas de barcos enterrados bajo el centro de San Francisco. En 1849, la fiebre del oro llenó la bahía de barcos. Después, las tripulaciones se escaparon a buscar oro. Cientos de barcos quedaron vacíos en el puerto. Así que la gente los convirtió en depósitos, bares, un hotel y hasta una cárcel. A medida que la ciudad rellenó la ensenada, los barcos quedaron enterrados bajo tierra nueva. Hoy, los trenes pasan justo a través del casco de uno, porque… hay decenas de barcos enterrados bajo el centro de San Francisco.",
+ "youtube": {
+  "title": "Dozens of ships are buried under San Francisco",
+  "tags": [
+   "history",
+   "san francisco",
+   "gold rush",
+   "1849",
+   "buried ships",
+   "california",
+   "shipwrecks",
+   "muni",
+   "maps",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION",
+  "description": "In 1849, Gold Rush crews abandoned their ships in San Francisco Bay. Many became warehouses, saloons, a hotel, even a jail, and were buried as the city filled in the cove."
+ },
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-cal",
+   "--zona",
+   "-146",
+   "47",
+   "-104",
+   "19",
+   "--grados-min",
+   "8",
+   "--regiones",
+   "USA:California=california"
+  ],
+  [
+   "--nombre",
+   "ohd-sf",
+   "--zona",
+   "-128.5",
+   "42",
+   "-116.5",
+   "33.5",
+   "--grados-min",
+   "4.4",
+   "--regiones",
+   "USA:California=california"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "misterio--hidden-past.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-cal",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -122.1,
+     "lat": 37.8,
+     "grados": 16
+    },
+    "hasta": {
+     "lon": -122.2,
+     "lat": 37.8,
+     "grados": 14
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "california",
+      "color": "naranja",
+      "cara": "susto",
+      "cara_en": "Dozens",
+      "cara_lugar": [
+       -121.0,
+       38.7
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "lon": -122.42,
+      "lat": 37.77,
+      "nombre": "San Francisco",
+      "aro": true,
+      "en": "San"
+     }
+    ],
+    "iconos": [
+     {
+      "en": "ships",
+      "lon": -123.2,
+      "lat": 37.45,
+      "cosa": "carabela",
+      "tam": 0.9
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "buried",
+      "texto": "BURIED",
+      "x": 960,
+      "y": 780,
+      "tam": 110,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-cal",
+    "encuadre": false,
+    "guia": false,
+    "en": "In 1849",
+    "cam": {
+     "lon": -123.4,
+     "lat": 34.4,
+     "grados": 30
+    },
+    "hasta": {
+     "lon": -123.0,
+     "lat": 35.6,
+     "grados": 27
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "california",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "Gold",
+      "cara_lugar": [
+       -119.9,
+       35.6
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "lon": -122.42,
+      "lat": 37.77,
+      "nombre": "San Francisco",
+      "aro": true,
+      "en": 0
+     }
+    ],
+    "iconos": [
+     {
+      "en": "Gold",
+      "lon": -120.1,
+      "lat": 36.9,
+      "cosa": "oro",
+      "tam": 0.9
+     }
+    ],
+    "barcos": [
+     {
+      "en": "1849",
+      "de": [
+       -119.8,
+       31.6
+      ],
+      "a": [
+       -122.6,
+       37.65
+      ],
+      "d": 1.9,
+      "flota": 3,
+      "color": "#6b4a2e"
+     },
+     {
+      "en": "the Gold",
+      "de": [
+       -127.6,
+       31.5
+      ],
+      "a": [
+       -122.7,
+       37.7
+      ],
+      "d": 1.8,
+      "flota": 3,
+      "color": "#8a5a3c"
+     },
+     {
+      "en": "Rush",
+      "de": [
+       -127.4,
+       39.6
+      ],
+      "a": [
+       -122.7,
+       37.8
+      ],
+      "d": 1.5,
+      "flota": 2,
+      "color": "#5a3a22"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1849",
+      "texto": "1849",
+      "x": 960,
+      "y": 820,
+      "tam": 72
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "with ships",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "cap",
+      "traje": "general",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#1f2f4f",
+       "ribete": "#e8c46a"
+      },
+      "acciones": [
+       {
+        "en": "ran",
+        "hace": "susto"
+       },
+       {
+        "en": "gold",
+        "hace": "enfada"
+       }
+      ]
+     },
+     {
+      "q": "mar",
+      "traje": "civil",
+      "x": 1080,
+      "mira": 1,
+      "lleva": "pico",
+      "colores": {
+       "color": "#2f4f8f",
+       "ribete": "#f0e6d8",
+       "sombrero": "ninguno"
+      },
+      "acciones": [
+       {
+        "en": "crews",
+        "hace": "celebra"
+       },
+       {
+        "en": "ran",
+        "hace": "sale",
+        "a": 1750
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "crews",
+      "a": "mar",
+      "texto": "Bye, Captain!",
+      "ancho": 220
+     },
+     {
+      "en": "dig",
+      "a": "cap",
+      "texto": "Who sails it home?!",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-sf",
+    "encuadre": false,
+    "guia": false,
+    "en": "Hundreds",
+    "cam": {
+     "lon": -122.62,
+     "lat": 37.72,
+     "grados": 11
+    },
+    "hasta": {
+     "lon": -122.62,
+     "lat": 37.72,
+     "grados": 10
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "california",
+      "color": "naranja",
+      "cara": "susto",
+      "cara_en": "empty",
+      "cara_lugar": [
+       -121.95,
+       38.05
+      ]
+     }
+    ],
+    "iconos": [
+     {
+      "en": "Hundreds",
+      "lon": -122.34,
+      "lat": 37.81,
+      "cosa": "carabela",
+      "tam": 0.4
+     },
+     {
+      "en": "of ships",
+      "lon": -122.27,
+      "lat": 37.69,
+      "cosa": "carabela",
+      "tam": 0.4
+     },
+     {
+      "en": "were",
+      "lon": -122.4,
+      "lat": 37.95,
+      "cosa": "carabela",
+      "tam": 0.4
+     },
+     {
+      "en": "left",
+      "lon": -122.72,
+      "lat": 37.98,
+      "cosa": "carabela",
+      "tam": 0.4
+     },
+     {
+      "en": "empty",
+      "lon": -122.95,
+      "lat": 37.8,
+      "cosa": "carabela",
+      "tam": 0.4
+     },
+     {
+      "en": "empty",
+      "lon": -122.78,
+      "lat": 37.58,
+      "cosa": "carabela",
+      "tam": 0.4
+     },
+     {
+      "en": "in the",
+      "lon": -123.15,
+      "lat": 37.98,
+      "cosa": "carabela",
+      "tam": 0.4
+     },
+     {
+      "en": "harbor",
+      "lon": -123.1,
+      "lat": 37.55,
+      "cosa": "carabela",
+      "tam": 0.4
+     },
+     {
+      "en": "harbor",
+      "lon": -122.62,
+      "lat": 37.4,
+      "cosa": "carabela",
+      "tam": 0.4
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Hundreds",
+      "texto": "HUNDREDS",
+      "x": 960,
+      "y": 800,
+      "tam": 100,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So people",
+    "decorado": "puerto",
+    "actores": [
+     {
+      "q": "tab",
+      "traje": "mercader",
+      "x": 840,
+      "mira": 1,
+      "lleva": "barril",
+      "colores": {
+       "color": "#7a4a2a",
+       "ribete": "#e8c46a"
+      },
+      "acciones": [
+       {
+        "en": "saloons",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "hotel",
+        "hace": "saluda"
+       }
+      ]
+     },
+     {
+      "q": "car",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "cadenas",
+      "colores": {
+       "color": "#3b3b3b",
+       "ribete": "#c9a570",
+       "sombrero": "sombrero",
+       "sombreroColor": "#222222"
+      },
+      "acciones": [
+       {
+        "en": "jail",
+        "hace": "senala",
+        "lado": -1
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "saloons",
+      "a": "tab",
+      "texto": "Drinks below deck!",
+      "ancho": 250
+     },
+     {
+      "en": "jail",
+      "a": "car",
+      "texto": "Cells with a view!",
+      "ancho": 250
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "As the city",
+    "decorado": "calle",
+    "actores": [
+     {
+      "q": "obr",
+      "traje": "obrero",
+      "x": 840,
+      "mira": 1,
+      "lleva": "pico",
+      "acciones": [
+       {
+        "en": "filled",
+        "hace": "agacha"
+       },
+       {
+        "en": "land",
+        "hace": "orgulloso"
+       }
+      ]
+     },
+     {
+      "q": "ten",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#6b4a2e",
+       "ribete": "#f0e6d8",
+       "sombrero": "sombrero",
+       "sombreroColor": "#2a1d14"
+      },
+      "acciones": [
+       {
+        "en": "ships were",
+        "hace": "piensa"
+       }
+      ]
+     }
+    ],
+    "cosas": [
+     {
+      "en": "cove",
+      "cosa": "saco",
+      "x": 960,
+      "y": 990,
+      "salta": -90
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "ships were",
+      "a": "ten",
+      "texto": "Wasn't there a ship here?",
+      "ancho": 280
+     },
+     {
+      "en": "new land",
+      "a": "obr",
+      "texto": "What ship?",
+      "ancho": 180
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-sf",
+    "encuadre": false,
+    "guia": false,
+    "en": "Today",
+    "cam": {
+     "lon": -122.4,
+     "lat": 37.8,
+     "grados": 9
+    },
+    "hasta": {
+     "lon": -122.4,
+     "lat": 37.8,
+     "grados": 10.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "california",
+      "color": "naranja"
+     }
+    ],
+    "iconos": [
+     {
+      "en": 0,
+      "lon": -122.42,
+      "lat": 37.8,
+      "cosa": "carabela",
+      "tam": 0.85
+     },
+     {
+      "en": "trains",
+      "lon": -122.38,
+      "lat": 37.74,
+      "cosa": "tren",
+      "tam": 0.85
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Today",
+      "texto": "SAN FRANCISCO",
+      "x": 960,
+      "y": 800,
+      "tam": 80
+     }
+    ]
+   }
+  ]
+ },
+ "sin_lagos": true
+}
