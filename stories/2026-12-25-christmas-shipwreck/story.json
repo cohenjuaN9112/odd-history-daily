@@ -1,0 +1,575 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "On Christmas 1492, a boy ran Columbus's flagship aground.",
+  "The Santa María was sailing off today's Haiti.",
+  "Columbus went to bed, and so did the helmsman.",
+  "He left a ship's boy at the tiller, which Columbus had forbidden.",
+  "Around midnight, the ship ran aground and couldn't be freed.",
+  "So the crew took it apart and built a fort with its timbers.",
+  "Columbus named it La Navidad, Spanish for Christmas.",
+  "Spain's first settlement in the Americas began because"
+ ],
+ "hook": [
+  "CHRISTMAS",
+  "*SHIPWRECK"
+ ],
+ "comment": "Who's to blame: the boy, the helmsman or Columbus?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": false,
+ "sources": [
+  "https://www.history.com/articles/christopher-columbus-ships",
+  "https://www.americanheritage.com/columbus-la-navidad",
+  "https://en.wikipedia.org/wiki/Santa_Mar%C3%ADa_(ship)",
+  "https://www.euronews.com/2026/10/12/mystery-of-la-navidad-site-of-first-spanish-settlement-in-americas-unknown"
+ ],
+ "translation_es": "En la Navidad de 1492, un chico hizo encallar el barco insignia de Colón. La Santa María navegaba frente a lo que hoy es Haití. Colón se fue a dormir, y el timonel también. Dejó a un grumete al timón, algo que Colón había prohibido. Cerca de la medianoche, el barco encalló y no hubo forma de sacarlo. Así que la tripulación lo desarmó y construyó un fuerte con sus maderas. Colón lo llamó La Navidad. El primer asentamiento español en América empezó porque… en la Navidad de 1492, un chico hizo encallar el barco insignia de Colón.",
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-hisp",
+   "--zona",
+   "-86",
+   "28",
+   "-59",
+   "11",
+   "--grados-min",
+   "7.5",
+   "--paises",
+   "HTI=haiti,DOM=dominicana"
+  ],
+  [
+   "--nombre",
+   "ohd-cap",
+   "--zona",
+   "-78",
+   "23.5",
+   "-66.5",
+   "15.5",
+   "--grados-min",
+   "3.8",
+   "--paises",
+   "HTI=haiti,DOM=dominicana"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--sneaky-snitch.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-hisp",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -72.6,
+     "lat": 19.4,
+     "grados": 18
+    },
+    "hasta": {
+     "lon": -72.4,
+     "lat": 19.5,
+     "grados": 15
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "haiti",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "Christmas",
+      "cara_lugar": [
+       -72.6,
+       18.9
+      ]
+     },
+     {
+      "en": 0,
+      "id": "dominicana",
+      "color": "amarillo",
+      "op": 0.35
+     }
+    ],
+    "barcos": [
+     {
+      "en": 0,
+      "de": [
+       -70.2,
+       20.4
+      ],
+      "a": [
+       -72.05,
+       19.88
+      ],
+      "d": 3.6,
+      "flota": 1,
+      "color": "#8a5a3c"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1492",
+      "texto": "1492",
+      "x": 960,
+      "y": 840,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-cap",
+    "encuadre": false,
+    "guia": false,
+    "en": "The Santa",
+    "cam": {
+     "lon": -72.4,
+     "lat": 19.55,
+     "grados": 9
+    },
+    "hasta": {
+     "lon": -72.25,
+     "lat": 19.6,
+     "grados": 8
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "haiti",
+      "color": "rojo",
+      "etiqueta": "HAITI"
+     },
+     {
+      "en": 0,
+      "id": "dominicana",
+      "color": "amarillo",
+      "op": 0.35
+     }
+    ],
+    "barcos": [
+     {
+      "en": 0,
+      "de": [
+       -71.2,
+       20.2
+      ],
+      "a": [
+       -72.2,
+       19.95
+      ],
+      "d": 2.8,
+      "flota": 1,
+      "color": "#8a5a3c"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Santa",
+      "texto": "SANTA MARÍA",
+      "x": 960,
+      "y": 860,
+      "tam": 72
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Columbus went",
+    "decorado": "interior",
+    "noche": true,
+    "actores": [
+     {
+      "q": "colon",
+      "traje": "colon",
+      "x": 840,
+      "mira": 1,
+      "ojos": "cerrados",
+      "acciones": [
+       {
+        "en": "bed",
+        "hace": "agacha"
+       }
+      ]
+     },
+     {
+      "q": "tim",
+      "traje": "campesino",
+      "x": 1080,
+      "mira": -1,
+      "ojos": "entornados",
+      "colores": {
+       "color": "#8a3b2e",
+       "ribete": "#f0e6d8"
+      },
+      "acciones": [
+       {
+        "en": "so did",
+        "hace": "encoge"
+       },
+       {
+        "en": "helmsman",
+        "hace": "agacha"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "bed",
+      "a": "colon",
+      "texto": "Zzz...",
+      "ancho": 160
+     },
+     {
+      "en": "helmsman",
+      "a": "tim",
+      "texto": "Me too. Zzz...",
+      "ancho": 230
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "He left",
+    "decorado": "interior",
+    "noche": true,
+    "actores": [
+     {
+      "q": "tim",
+      "traje": "campesino",
+      "x": 840,
+      "mira": 1,
+      "ojos": "entornados",
+      "colores": {
+       "color": "#8a3b2e",
+       "ribete": "#f0e6d8"
+      },
+      "acciones": [
+       {
+        "en": "left",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "tiller",
+        "hace": "sale",
+        "a": -300
+       }
+      ]
+     },
+     {
+      "q": "boy",
+      "traje": "nino",
+      "s": 0.6,
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#2f4f6f",
+       "ribete": "#f0e6d8"
+      },
+      "acciones": [
+       {
+        "en": "boy",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "forbidden",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "boy at",
+      "a": "boy",
+      "texto": "How hard can it be?",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-cap",
+    "encuadre": false,
+    "guia": false,
+    "en": "Around midnight",
+    "cam": {
+     "lon": -72.2,
+     "lat": 19.55,
+     "grados": 8
+    },
+    "hasta": {
+     "lon": -72.12,
+     "lat": 19.6,
+     "grados": 7
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "haiti",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "aground",
+      "cara_lugar": [
+       -72.35,
+       19.2
+      ]
+     },
+     {
+      "en": 0,
+      "id": "dominicana",
+      "color": "amarillo",
+      "op": 0.35
+     }
+    ],
+    "barcos": [
+     {
+      "en": 0,
+      "de": [
+       -71.75,
+       20.15
+      ],
+      "a": [
+       -72.08,
+       19.84
+      ],
+      "d": 1.6,
+      "flota": 1,
+      "color": "#8a5a3c"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "midnight",
+      "texto": "MIDNIGHT",
+      "x": 960,
+      "y": 860,
+      "tam": 84,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "So the crew",
+    "decorado": "selva",
+    "actores": [
+     {
+      "q": "m1",
+      "traje": "campesino",
+      "x": 840,
+      "mira": 1,
+      "lleva": "barril",
+      "colores": {
+       "color": "#8a3b2e",
+       "ribete": "#f0e6d8"
+      },
+      "acciones": [
+       {
+        "en": "apart",
+        "hace": "agacha"
+       },
+       {
+        "en": "fort",
+        "hace": "orgulloso"
+       }
+      ]
+     },
+     {
+      "q": "m2",
+      "traje": "campesino",
+      "x": 1080,
+      "mira": -1,
+      "lleva": "pico",
+      "colores": {
+       "color": "#2f4f6f",
+       "ribete": "#f0e6d8"
+      },
+      "acciones": [
+       {
+        "en": "built",
+        "hace": "levanta"
+       },
+       {
+        "en": "timbers",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "apart",
+      "a": "m1",
+      "texto": "Some assembly required.",
+      "ancho": 280
+     },
+     {
+      "en": "timbers",
+      "a": "m2",
+      "texto": "Looks sturdy!",
+      "ancho": 220
+     }
+    ],
+    "piramide": false
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-cap",
+    "encuadre": false,
+    "guia": false,
+    "en": "Columbus named",
+    "cam": {
+     "lon": -72.15,
+     "lat": 19.55,
+     "grados": 8.5
+    },
+    "hasta": {
+     "lon": -72.1,
+     "lat": 19.6,
+     "grados": 7.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "haiti",
+      "color": "rojo",
+      "cara": "feliz",
+      "cara_en": "Christmas",
+      "cara_lugar": [
+       -72.35,
+       19.15
+      ]
+     },
+     {
+      "en": 0,
+      "id": "dominicana",
+      "color": "amarillo",
+      "op": 0.35
+     }
+    ],
+    "iconos": [
+     {
+      "en": "named",
+      "lon": -72.42,
+      "lat": 19.9,
+      "cosa": "castillo",
+      "tam": 0.8
+     }
+    ],
+    "pins": [
+     {
+      "en": "La",
+      "lon": -72.08,
+      "lat": 19.7,
+      "nombre": "La Navidad",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Christmas",
+      "texto": "CHRISTMAS",
+      "x": 960,
+      "y": 860,
+      "tam": 90,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": 23.85,
+    "decorado": "selva",
+    "atardecer": true,
+    "actores": [
+     {
+      "q": "colon",
+      "traje": "colon",
+      "x": 840,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "first",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "because",
+        "hace": "mira_camara"
+       }
+      ]
+     },
+     {
+      "q": "boy",
+      "traje": "nino",
+      "s": 0.6,
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#2f4f6f",
+       "ribete": "#f0e6d8"
+      },
+      "acciones": [
+       {
+        "en": "Americas",
+        "hace": "celebra"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "settlement",
+      "a": "boy",
+      "texto": "You're welcome!",
+      "ancho": 230
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0,
+      "tipo": "fecha",
+      "texto": "La Navidad, 1492"
+     }
+    ],
+    "piramide": false
+   }
+  ]
+ },
+ "youtube": {
+  "title": "A boy ran Columbus's flagship aground on Christmas",
+  "description": "On Christmas Eve 1492, a ship's boy was steering the Santa María when it ran aground off today's Haiti. Its timbers became La Navidad, Spain's first settlement in the Americas.",
+  "tags": [
+   "history",
+   "christopher columbus",
+   "santa maria",
+   "christmas",
+   "1492",
+   "la navidad",
+   "haiti",
+   "shipwreck",
+   "maps",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}

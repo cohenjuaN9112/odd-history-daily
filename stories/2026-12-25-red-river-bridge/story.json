@@ -1,0 +1,612 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "Texas and Oklahoma fought over a free bridge.",
+  "In 1931, the two states built it together across the Red River.",
+  "But the toll bridge next door got a judge to block it.",
+  "Texas barricaded its end, guarded by Texas Rangers.",
+  "Oklahoma's governor declared martial law and sent the National Guard.",
+  "He even showed up himself, carrying a revolver.",
+  "The only shots fired came from bored Rangers doing target practice.",
+  "The bridge finally opened that September, ending the summer"
+ ],
+ "hook": [
+  "TEXAS VS.",
+  "*OKLAHOMA"
+ ],
+ "comment": "Texas or Oklahoma: who wins the rematch?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Red_River_Bridge_War",
+  "https://www.okhistory.org/publications/enc/entry.php?entry=TU022",
+  "https://www.tsl.texas.gov/exhibits/highways/depressionwar/page2.html",
+  "https://oklahomatoday.com/history-culture/battle-of-the-bilge",
+  "https://texasstandard.org/stories/a-red-river-rivalry-that-has-nothing-to-do-with-football/"
+ ],
+ "translation_es": "Texas y Oklahoma se pelearon por un puente gratis. En 1931, los dos estados lo construyeron juntos sobre el río Rojo. Pero el puente de peaje de al lado consiguió que un juez lo bloqueara. Texas puso barricadas en su lado, custodiadas por los Rangers de Texas. El gobernador de Oklahoma declaró la ley marcial y mandó a la Guardia Nacional. Hasta se apareció él mismo, con un revólver. Los únicos tiros los dispararon Rangers aburridos practicando puntería. El puente por fin se abrió ese septiembre, y así terminó el verano en que… Texas y Oklahoma se pelearon por un puente gratis.",
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-txok",
+   "--zona",
+   "-114",
+   "46",
+   "-81",
+   "21",
+   "--grados-min",
+   "11",
+   "--regiones",
+   "USA:Texas=texas,Oklahoma=oklahoma"
+  ],
+  [
+   "--nombre",
+   "ohd-redriver",
+   "--zona",
+   "-101.8",
+   "37.8",
+   "-91.2",
+   "29.8",
+   "--grados-min",
+   "3.5",
+   "--regiones",
+   "USA:Texas=texas,Oklahoma=oklahoma"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--mischief-maker.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-txok",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -97.6,
+     "lat": 33.9,
+     "grados": 28
+    },
+    "hasta": {
+     "lon": -97.4,
+     "lat": 33.9,
+     "grados": 24
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "texas",
+      "color": "naranja",
+      "cara": "enfado",
+      "cara_en": "Texas",
+      "cara_lugar": [
+       -98.3,
+       31.9
+      ]
+     },
+     {
+      "en": 0,
+      "id": "oklahoma",
+      "color": "azul",
+      "cara": "enfado",
+      "cara_en": "Oklahoma",
+      "cara_lugar": [
+       -97.6,
+       35.6
+      ]
+     }
+    ],
+    "flechas": [
+     {
+      "en": "fought",
+      "de": [
+       -97.4,
+       32.6
+      ],
+      "a": [
+       -96.62,
+       33.7
+      ],
+      "color": "naranja"
+     },
+     {
+      "en": "fought",
+      "de": [
+       -96.4,
+       35.0
+      ],
+      "a": [
+       -96.52,
+       33.95
+      ],
+      "color": "azul"
+     }
+    ],
+    "pins": [
+     {
+      "en": "bridge",
+      "lon": -96.55,
+      "lat": 33.82,
+      "aro": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-redriver",
+    "encuadre": false,
+    "guia": false,
+    "en": "In 1931",
+    "cam": {
+     "lon": -96.6,
+     "lat": 34.0,
+     "grados": 8
+    },
+    "hasta": {
+     "lon": -96.55,
+     "lat": 33.95,
+     "grados": 7
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "texas",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "together",
+      "cara_lugar": [
+       -96.85,
+       33.4
+      ]
+     },
+     {
+      "en": 0,
+      "id": "oklahoma",
+      "color": "azul",
+      "cara": "feliz",
+      "cara_en": "two states",
+      "cara_lugar": [
+       -96.75,
+       34.45
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "built",
+      "lon": -96.55,
+      "lat": 33.82,
+      "nombre": "Free bridge",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1931",
+      "texto": "1931",
+      "x": 960,
+      "y": 880,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "But the toll",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "own",
+      "traje": "banquero",
+      "x": 840,
+      "mira": 1,
+      "lleva": "monton_monedas",
+      "acciones": [
+       {
+        "en": "toll",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "block",
+        "hace": "rie"
+       }
+      ]
+     },
+     {
+      "q": "jue",
+      "traje": "politico",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#1d1d24",
+       "ribete": "#e8e8e8"
+      },
+      "acciones": [
+       {
+        "en": "judge",
+        "hace": "asiente"
+       },
+       {
+        "en": "block",
+        "hace": "senala",
+        "lado": -1
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "toll",
+      "a": "own",
+      "texto": "Free? Not on my river!",
+      "ancho": 280
+     },
+     {
+      "en": "block",
+      "a": "jue",
+      "texto": "Closed!",
+      "ancho": 170
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-redriver",
+    "encuadre": false,
+    "guia": false,
+    "en": "Texas barricaded",
+    "cam": {
+     "lon": -96.6,
+     "lat": 33.9,
+     "grados": 7.5
+    },
+    "hasta": {
+     "lon": -96.55,
+     "lat": 33.85,
+     "grados": 6.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "texas",
+      "color": "naranja",
+      "cara": "enfado",
+      "cara_en": "barricaded",
+      "cara_lugar": [
+       -96.9,
+       33.35
+      ]
+     },
+     {
+      "en": 0,
+      "id": "oklahoma",
+      "color": "azul"
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -96.55,
+      "lat": 33.82,
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "barricaded",
+      "lon": -96.56,
+      "lat": 33.74,
+      "cosa": "muro",
+      "tam": 0.55
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "guarded",
+      "de": [
+       -97.25,
+       33.2
+      ],
+      "a": [
+       -96.62,
+       33.68
+      ],
+      "d": 1.4,
+      "color": "naranja"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Rangers",
+      "texto": "TEXAS RANGERS",
+      "x": 960,
+      "y": 900,
+      "tam": 64
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-redriver",
+    "encuadre": false,
+    "guia": false,
+    "en": 13.65,
+    "cam": {
+     "lon": -97.0,
+     "lat": 34.85,
+     "grados": 9
+    },
+    "hasta": {
+     "lon": -96.95,
+     "lat": 34.8,
+     "grados": 8.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "oklahoma",
+      "color": "azul",
+      "cara": "enfado",
+      "cara_en": "governor",
+      "cara_lugar": [
+       -97.4,
+       35.25
+      ]
+     },
+     {
+      "en": 0,
+      "id": "texas",
+      "color": "naranja"
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -96.55,
+      "lat": 33.82,
+      "aro": true
+     }
+    ],
+    "ejercitos": [
+     {
+      "en": "sent",
+      "de": [
+       -97.5,
+       35.45
+      ],
+      "a": [
+       -96.62,
+       33.98
+      ],
+      "d": 1.4,
+      "color": "azul"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "martial",
+      "texto": "MARTIAL LAW",
+      "x": 960,
+      "y": 900,
+      "tam": 72,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "He even",
+    "decorado": "rio",
+    "actores": [
+     {
+      "q": "gov",
+      "traje": "civil",
+      "x": 780,
+      "mira": 1,
+      "acciones": [
+       {
+        "en": "showed",
+        "hace": "orgulloso"
+       },
+       {
+        "en": "revolver",
+        "hace": "senala",
+        "lado": 1
+       }
+      ],
+      "colores": {
+       "color": "#3a3f4a",
+       "ribete": "#f0e6d8",
+       "sombrero": "sombrero",
+       "sombreroColor": "#2a2a2a"
+      }
+     },
+     {
+      "q": "sol",
+      "traje": "soldado_1914",
+      "x": 1000,
+      "mira": -1,
+      "lleva": "fusil",
+      "acciones": [
+       {
+        "en": "himself",
+        "hace": "saluda"
+       },
+       {
+        "en": "revolver",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "carrying",
+      "a": "sol",
+      "texto": "It's a bridge!",
+      "ancho": 300
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "The only shots",
+    "decorado": "campamento",
+    "actores": [
+     {
+      "q": "r1",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "lleva": "fusil",
+      "colores": {
+       "color": "#c9a570",
+       "ribete": "#5a3a22",
+       "sombrero": "sombrero",
+       "sombreroColor": "#e8dcc0"
+      },
+      "acciones": [
+       {
+        "en": "fired",
+        "hace": "ataca"
+       },
+       {
+        "en": "practice",
+        "hace": "celebra"
+       }
+      ]
+     },
+     {
+      "q": "r2",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#c9a570",
+       "ribete": "#5a3a22",
+       "sombrero": "sombrero",
+       "sombreroColor": "#e8dcc0"
+      },
+      "acciones": [
+       {
+        "en": "bored",
+        "hace": "encoge"
+       },
+       {
+        "en": "target",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "bored",
+      "a": "r2",
+      "texto": "Is the war over yet?",
+      "ancho": 260
+     },
+     {
+      "en": "practice",
+      "a": "r1",
+      "texto": "Bullseye!",
+      "ancho": 190
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-txok",
+    "encuadre": false,
+    "guia": false,
+    "en": "The bridge finally",
+    "cam": {
+     "lon": -97.4,
+     "lat": 33.9,
+     "grados": 22
+    },
+    "hasta": {
+     "lon": -97.5,
+     "lat": 33.9,
+     "grados": 26
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "texas",
+      "color": "naranja",
+      "cara": "feliz",
+      "cara_en": "opened",
+      "cara_lugar": [
+       -98.2,
+       32.1
+      ]
+     },
+     {
+      "en": 0,
+      "id": "oklahoma",
+      "color": "azul",
+      "cara": "feliz",
+      "cara_en": "finally",
+      "cara_lugar": [
+       -97.5,
+       35.3
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -96.55,
+      "lat": 33.82,
+      "nombre": "Free bridge",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "September",
+      "texto": "SEPTEMBER",
+      "x": 960,
+      "y": 900,
+      "tam": 84
+     }
+    ]
+   }
+  ]
+ },
+ "youtube": {
+  "title": "Texas and Oklahoma fought over a free bridge",
+  "description": "In 1931, a toll bridge company got a court order that kept a new free bridge over the Red River closed. Texas sent Rangers, Oklahoma sent the National Guard, and nobody got hurt.",
+  "tags": [
+   "history",
+   "red river bridge war",
+   "texas",
+   "oklahoma",
+   "red river",
+   "alfalfa bill murray",
+   "texas rangers",
+   "1931",
+   "maps",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}
