@@ -1,0 +1,598 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "In 1998, America briefly had six Great Lakes.",
+  "A Vermont senator slipped one line into a research bill.",
+  "It said the Great Lakes include Lake Champlain.",
+  "The prize: Great Lakes research money for Vermont schools.",
+  "The president signed it, and the Midwest was not amused.",
+  "Even the smallest Great Lake is about 15 times bigger.",
+  "Within three weeks, lawmakers agreed to take the title back.",
+  "But Vermont could still get the money, all because"
+ ],
+ "hook": [
+  "SIX GREAT",
+  "*LAKES?"
+ ],
+ "comment": "Should Lake Champlain get to be a Great Lake?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "sin_lagos": true,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-lagos6",
+   "--zona",
+   "-116",
+   "57.5",
+   "-44",
+   "26",
+   "--grados-min",
+   "11",
+   "--regiones",
+   "USA:Vermont=vermont,Michigan=michigan,Ohio=ohio,New York=newyork,Wisconsin=wisconsin"
+  ],
+  [
+   "--nombre",
+   "ohd-champ",
+   "--zona",
+   "-81",
+   "47.5",
+   "-65",
+   "41",
+   "--grados-min",
+   "6.5",
+   "--regiones",
+   "USA:Vermont=vermont,New York=newyork"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "gracia--sneaky-snitch.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-lagos6",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": -79.6,
+     "lat": 43.4,
+     "grados": 70
+    },
+    "hasta": {
+     "lon": -79.4,
+     "lat": 43.4,
+     "grados": 66
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "michigan",
+      "color": "rojo"
+     },
+     {
+      "en": 0,
+      "id": "ohio",
+      "color": "naranja"
+     },
+     {
+      "en": 0,
+      "id": "wisconsin",
+      "color": "amarillo",
+      "op": 0.55
+     },
+     {
+      "en": 0,
+      "id": "newyork",
+      "color": "morado",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "vermont",
+      "color": "verde",
+      "cara": "feliz",
+      "cara_en": "1998",
+      "cara_lugar": [
+       -72.55,
+       43.25
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "1998",
+      "lon": -87.6,
+      "lat": 47.6,
+      "nombre": "1"
+     },
+     {
+      "en": "America",
+      "lon": -87.1,
+      "lat": 43.9,
+      "nombre": "2"
+     },
+     {
+      "en": "briefly",
+      "lon": -82.3,
+      "lat": 44.8,
+      "nombre": "3"
+     },
+     {
+      "en": "had",
+      "lon": -81.4,
+      "lat": 42.2,
+      "nombre": "4"
+     },
+     {
+      "en": "six",
+      "lon": -77.9,
+      "lat": 43.6,
+      "nombre": "5"
+     },
+     {
+      "en": "Great",
+      "lon": -73.33,
+      "lat": 44.55,
+      "nombre": "6?",
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1998",
+      "texto": "1998",
+      "x": 960,
+      "y": 860,
+      "tam": 90
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "A Vermont",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "sen",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "lleva": "pergamino",
+      "colores": {
+       "color": "#2b3a55",
+       "ribete": "#e8e8e8"
+      },
+      "acciones": [
+       {
+        "en": "slipped",
+        "hace": "agacha"
+       },
+       {
+        "en": "bill",
+        "hace": "rie"
+       }
+      ]
+     },
+     {
+      "q": "clerk",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#6b4f3a",
+       "ribete": "#f0e6d8",
+       "sombrero": "ninguno"
+      },
+      "acciones": [
+       {
+        "en": "line",
+        "hace": "piensa"
+       },
+       {
+        "en": "bill",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "into",
+      "a": "clerk",
+      "texto": "Who reads page 40?",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-champ",
+    "encuadre": false,
+    "guia": false,
+    "en": "It said",
+    "cam": {
+     "lon": -73.0,
+     "lat": 44.2,
+     "grados": 14
+    },
+    "hasta": {
+     "lon": -73.1,
+     "lat": 44.3,
+     "grados": 12
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "vermont",
+      "color": "verde",
+      "cara": "feliz",
+      "cara_en": "include",
+      "cara_lugar": [
+       -72.55,
+       43.85
+      ]
+     },
+     {
+      "en": 0,
+      "id": "newyork",
+      "color": "morado",
+      "op": 0.45
+     }
+    ],
+    "pins": [
+     {
+      "en": "Lake",
+      "lon": -73.33,
+      "lat": 44.55,
+      "aro": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "Champlain",
+      "texto": "LAKE CHAMPLAIN",
+      "x": 960,
+      "y": 880,
+      "tam": 66,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "The prize",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "a",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "lleva": "monton_monedas",
+      "colores": {
+       "color": "#2e6b4f",
+       "ribete": "#f0e6d8",
+       "sombrero": "ninguno"
+      },
+      "acciones": [
+       {
+        "en": "prize",
+        "hace": "celebra"
+       },
+       {
+        "en": "schools",
+        "hace": "orgulloso"
+       }
+      ]
+     },
+     {
+      "q": "b",
+      "traje": "civil_mujer",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#b5452f",
+       "ribete": "#f0e6d8"
+      },
+      "acciones": [
+       {
+        "en": "money",
+        "hace": "rie"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "research",
+      "a": "a",
+      "texto": "Surf's up, Vermont!",
+      "ancho": 260
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-lagos6",
+    "encuadre": false,
+    "guia": false,
+    "en": "The president",
+    "cam": {
+     "lon": -84.0,
+     "lat": 43.0,
+     "grados": 46
+    },
+    "hasta": {
+     "lon": -84.2,
+     "lat": 43.0,
+     "grados": 42
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "michigan",
+      "color": "rojo",
+      "cara": "enfado",
+      "cara_en": "Midwest",
+      "cara_lugar": [
+       -84.7,
+       43.4
+      ]
+     },
+     {
+      "en": 0,
+      "id": "ohio",
+      "color": "naranja",
+      "cara": "enfado",
+      "cara_en": "amused",
+      "cara_lugar": [
+       -82.8,
+       40.3
+      ]
+     },
+     {
+      "en": 0,
+      "id": "wisconsin",
+      "color": "amarillo",
+      "op": 0.55
+     },
+     {
+      "en": 0,
+      "id": "newyork",
+      "color": "morado",
+      "op": 0.45
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "signed",
+      "texto": "SIGNED",
+      "x": 960,
+      "y": 880,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-lagos6",
+    "encuadre": false,
+    "guia": false,
+    "en": "Even the",
+    "cam": {
+     "lon": -75.0,
+     "lat": 44.0,
+     "grados": 23
+    },
+    "hasta": {
+     "lon": -75.0,
+     "lat": 44.0,
+     "grados": 21
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "newyork",
+      "color": "morado",
+      "op": 0.45
+     },
+     {
+      "en": 0,
+      "id": "vermont",
+      "color": "verde",
+      "cara": "susto",
+      "cara_en": "15",
+      "cara_lugar": [
+       -72.8,
+       43.6
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "smallest",
+      "lon": -77.3,
+      "lat": 43.65,
+      "nombre": "Ontario",
+      "aro": true
+     },
+     {
+      "en": "about",
+      "lon": -73.33,
+      "lat": 44.55,
+      "nombre": "Champlain",
+      "izquierda": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "15",
+      "texto": "15× BIGGER",
+      "x": 960,
+      "y": 880,
+      "tam": 90,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Within three",
+    "decorado": "despacho",
+    "actores": [
+     {
+      "q": "m1",
+      "traje": "politico",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#5a2a2a",
+       "ribete": "#e8e8e8"
+      },
+      "acciones": [
+       {
+        "en": "lawmakers",
+        "hace": "jarras"
+       },
+       {
+        "en": "agreed",
+        "hace": "asiente"
+       }
+      ]
+     },
+     {
+      "q": "m2",
+      "traje": "politico",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#1d1d24",
+       "ribete": "#e8e8e8"
+      },
+      "acciones": [
+       {
+        "en": "agreed",
+        "hace": "asiente"
+       },
+       {
+        "en": "back",
+        "hace": "senala",
+        "lado": -1
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "weeks",
+      "a": "m1",
+      "texto": "Five was plenty.",
+      "ancho": 240
+     },
+     {
+      "en": "title",
+      "a": "m2",
+      "texto": "Nice try, Vermont.",
+      "ancho": 250
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-champ",
+    "encuadre": false,
+    "guia": false,
+    "en": "But Vermont",
+    "cam": {
+     "lon": -73.0,
+     "lat": 44.2,
+     "grados": 12.5
+    },
+    "hasta": {
+     "lon": -73.0,
+     "lat": 44.2,
+     "grados": 14
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "vermont",
+      "color": "verde",
+      "cara": "feliz",
+      "cara_en": "still",
+      "cara_lugar": [
+       -72.55,
+       43.85
+      ]
+     },
+     {
+      "en": 0,
+      "id": "newyork",
+      "color": "morado",
+      "op": 0.45
+     }
+    ],
+    "pins": [
+     {
+      "en": 0,
+      "lon": -73.33,
+      "lat": 44.55,
+      "aro": true
+     }
+    ],
+    "iconos": [
+     {
+      "en": "money",
+      "lon": -72.45,
+      "lat": 43.05,
+      "cosa": "monton_monedas",
+      "tam": 0.9
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://vermontpublic.org/podcast/brave-little-state/2025-09-25/a-good-not-great-lake-lake-champlains-short-stint-as-the-sixth-great-lake",
+  "https://www.worldatlas.com/bodies-of-water/why-congress-made-lake-champlain-a-great-lake-for-18-days.html",
+  "https://spokesman.com/stories/1998/mar/25/great-debate-ends-chlain-isnt-compromise",
+  "https://www.npr.org/1998/03/24/1035628/back-to-5-great-lakes"
+ ],
+ "translation_es": "En 1998, Estados Unidos tuvo seis Grandes Lagos por un rato. Un senador de Vermont metió una sola línea en una ley de investigación. Decía que los Grandes Lagos incluían el lago Champlain. El premio: la plata para investigar los Grandes Lagos, para las universidades de Vermont. El presidente la firmó, y al Medio Oeste no le hizo ninguna gracia. Hasta el más chico de los Grandes Lagos es unas 15 veces más grande. En menos de tres semanas, los legisladores acordaron sacarle el título. Pero Vermont igual pudo conseguir la plata, todo porque… en 1998, Estados Unidos tuvo seis Grandes Lagos por un rato.",
+ "youtube": {
+  "title": "In 1998, America briefly had six Great Lakes",
+  "description": "In 1998, one line in a federal research bill made Vermont's Lake Champlain a Great Lake. The Midwest objected, and within three weeks lawmakers agreed to take the title back.",
+  "tags": [
+   "history",
+   "great lakes",
+   "lake champlain",
+   "vermont",
+   "michigan",
+   "ohio",
+   "congress",
+   "1998",
+   "maps",
+   "geography",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}

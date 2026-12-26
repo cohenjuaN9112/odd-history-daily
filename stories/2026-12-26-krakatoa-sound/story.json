@@ -1,0 +1,681 @@
+{
+ "format": "animado",
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+8%",
+ "gap": 0.2,
+ "lines": [
+  "This volcano was heard nearly 3,000 miles away.",
+  "In August 1883, Krakatoa exploded between Java and Sumatra.",
+  "Sailors 40 miles away had their eardrums shattered.",
+  "On Rodrigues Island, near Mauritius, people thought a ship was firing cannons.",
+  "That's farther than New York to Los Angeles.",
+  "Barometers around the world caught its air wave circling Earth for five days.",
+  "No wonder it's called history's loudest sound, because"
+ ],
+ "hook": [
+  "HEARD 3,000",
+  "*MILES AWAY"
+ ],
+ "comment": "What's the loudest thing you've ever heard?",
+ "badge_line": 4,
+ "cap_y": 500,
+ "badge_y": 385,
+ "hook_y": 250,
+ "mapas": [
+  [
+   "--nombre",
+   "ohd-indico",
+   "--zona",
+   "8",
+   "31",
+   "161",
+   "-51",
+   "--grados-min",
+   "33",
+   "--paises",
+   "IDN=indonesia,MUS=mauritius"
+  ],
+  [
+   "--nombre",
+   "ohd-sunda",
+   "--zona",
+   "97",
+   "-1",
+   "114",
+   "-11.5",
+   "--grados-min",
+   "6.5",
+   "--regiones",
+   "IDN:Lampung+Sumatera Selatan+Bengkulu+Jambi=sumatra,Banten+Jawa Barat+Jakarta Raya+Jawa Tengah=java"
+  ],
+  [
+   "--nombre",
+   "ohd-rodri",
+   "--zona",
+   "44",
+   "-11",
+   "77",
+   "-29",
+   "--grados-min",
+   "14",
+   "--regiones",
+   "MUS:Rodrigues=rodrigues,*=mauricio"
+  ],
+  [
+   "--nombre",
+   "ohd-usa",
+   "--zona",
+   "-180",
+   "69",
+   "-10",
+   "-9",
+   "--grados-min",
+   "90",
+   "--paises",
+   "USA=usa"
+  ]
+ ],
+ "plan": {
+  "cola": 1.2,
+  "musica": [
+   {
+    "desde": 0,
+    "pista": "guerra--impending-boom.mp3",
+    "volumen": 3
+   }
+  ],
+  "planos": [
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-indico",
+    "encuadre": false,
+    "guia": false,
+    "en": 0,
+    "cam": {
+     "lon": 100.5,
+     "lat": -5.0,
+     "grados": 88
+    },
+    "hasta": {
+     "lon": 100.2,
+     "lat": -5.3,
+     "grados": 84
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "indonesia",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "volcano",
+      "cara_lugar": [
+       101.5,
+       -1.5
+      ]
+     },
+     {
+      "en": 0,
+      "id": "mauritius",
+      "color": "amarillo"
+     }
+    ],
+    "fuegos": [
+     {
+      "en": 0,
+      "lon": 105.42,
+      "lat": -6.1,
+      "tam": 1.2
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-indico",
+    "encuadre": false,
+    "guia": false,
+    "en": "heard",
+    "cam": {
+     "lon": 100.2,
+     "lat": -5.3,
+     "grados": 84
+    },
+    "hasta": {
+     "lon": 72.0,
+     "lat": -16.0,
+     "grados": 110
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "indonesia",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": 0,
+      "cara_lugar": [
+       101.5,
+       -1.5
+      ]
+     },
+     {
+      "en": 0,
+      "id": "mauritius",
+      "color": "amarillo"
+     }
+    ],
+    "fuegos": [
+     {
+      "en": 0,
+      "lon": 105.42,
+      "lat": -6.1,
+      "tam": 1.2
+     }
+    ],
+    "flechas": [
+     {
+      "en": 0,
+      "de": [
+       104.42,
+       -6.8999999999999995
+      ],
+      "a": [
+       64.22,
+       -19.52
+      ],
+      "color": "amarillo",
+      "curva": 0.12
+     }
+    ],
+    "pins": [
+     {
+      "en": "miles",
+      "lon": 63.42,
+      "lat": -19.72,
+      "nombre": "Rodrigues",
+      "aro": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-sunda",
+    "encuadre": false,
+    "guia": false,
+    "en": "In August",
+    "cam": {
+     "lon": 105.5,
+     "lat": -6.2,
+     "grados": 16
+    },
+    "hasta": {
+     "lon": 105.45,
+     "lat": -6.15,
+     "grados": 12.5
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "sumatra",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "Sumatra",
+      "cara_lugar": [
+       104.4,
+       -5.3
+      ]
+     },
+     {
+      "en": 0,
+      "id": "java",
+      "color": "naranja",
+      "cara": "susto",
+      "cara_en": "Java",
+      "cara_lugar": [
+       106.4,
+       -6.75
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "Krakatoa",
+      "lon": 105.42,
+      "lat": -6.1,
+      "nombre": "Krakatoa",
+      "aro": true
+     }
+    ],
+    "fuegos": [
+     {
+      "en": "exploded",
+      "lon": 105.42,
+      "lat": -6.1,
+      "tam": 1.4
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "1883",
+      "texto": "AUG 1883",
+      "x": 960,
+      "y": 880,
+      "tam": 84
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Sailors",
+    "decorado": "puerto",
+    "barco": "barco_vapor",
+    "actores": [
+     {
+      "q": "s1",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#1f3a68",
+       "ribete": "#f0e6d8",
+       "sombrero": "sombrero",
+       "sombreroColor": "#1f2a3a"
+      },
+      "acciones": [
+       {
+        "en": "40",
+        "hace": "senala",
+        "lado": -1
+       },
+       {
+        "en": "eardrums",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "s2",
+      "traje": "civil",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#e9e4d8",
+       "ribete": "#1f3a68",
+       "sombrero": "ninguno"
+      },
+      "acciones": [
+       {
+        "en": "had",
+        "hace": "susto"
+       },
+       {
+        "en": "shattered",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "miles",
+      "a": "s1",
+      "texto": "Hear that?",
+      "ancho": 200
+     },
+     {
+      "en": "eardrums",
+      "a": "s2",
+      "texto": "WHAT?!",
+      "ancho": 160
+     }
+    ],
+    "barcos": 1
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-rodri",
+    "encuadre": false,
+    "guia": false,
+    "en": "On Rodrigues",
+    "cam": {
+     "lon": 60.5,
+     "lat": -20.0,
+     "grados": 30
+    },
+    "hasta": {
+     "lon": 60.6,
+     "lat": -20.0,
+     "grados": 27
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "rodrigues",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "Island",
+      "cara_lugar": [
+       63.42,
+       -20.3
+      ]
+     },
+     {
+      "en": 0,
+      "id": "mauricio",
+      "color": "amarillo"
+     }
+    ],
+    "pins": [
+     {
+      "en": "Rodrigues",
+      "lon": 63.42,
+      "lat": -19.68,
+      "nombre": "Rodrigues",
+      "aro": true,
+      "izquierda": true
+     },
+     {
+      "en": "Mauritius",
+      "lon": 57.55,
+      "lat": -20.3,
+      "nombre": "Mauritius"
+     }
+    ],
+    "flechas": [
+     {
+      "en": "Island",
+      "de": [
+       68.5,
+       -17.4
+      ],
+      "a": [
+       64.0,
+       -19.45
+      ],
+      "color": "amarillo",
+      "curva": 0.1
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "people thought",
+    "decorado": "laguna",
+    "actores": [
+     {
+      "q": "a",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "colores": {
+       "color": "#c9a570",
+       "ribete": "#5a3a22",
+       "sombrero": "sombrero",
+       "sombreroColor": "#e8dcc0"
+      },
+      "acciones": [
+       {
+        "en": "ship",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "cannons",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "b",
+      "traje": "civil_mujer",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#2e8b57",
+       "ribete": "#f0e6d8"
+      },
+      "acciones": [
+       {
+        "en": "thought",
+        "hace": "piensa"
+       },
+       {
+        "en": "firing",
+        "hace": "susto"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "ship",
+      "a": "a",
+      "texto": "Pirates again?!",
+      "ancho": 230
+     },
+     {
+      "en": "cannons",
+      "a": "b",
+      "texto": "Lock the doors!",
+      "ancho": 230
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-usa",
+    "encuadre": false,
+    "guia": false,
+    "en": 16.28,
+    "cam": {
+     "lon": -95.9,
+     "lat": 38.0,
+     "grados": 168
+    },
+    "hasta": {
+     "lon": -95.9,
+     "lat": 38.0,
+     "grados": 167
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "usa",
+      "color": "amarillo",
+      "cara": "susto",
+      "cara_en": "farther",
+      "cara_lugar": [
+       -99.0,
+       44.0
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "en": "New York",
+      "lon": -74.0,
+      "lat": 40.7,
+      "nombre": "New York",
+      "izquierda": true
+     },
+     {
+      "en": "Los",
+      "lon": -118.2,
+      "lat": 34.05,
+      "nombre": "Los Angeles"
+     }
+    ],
+    "flechas": [
+     {
+      "en": "to",
+      "de": [
+       -75.0,
+       40.2
+      ],
+      "a": [
+       -117.2,
+       34.2
+      ],
+      "color": "rojo",
+      "curva": 0.1
+     }
+    ]
+   },
+   {
+    "tipo": "escena",
+    "camara": "general",
+    "en": "Barometers",
+    "decorado": "interior",
+    "actores": [
+     {
+      "q": "sci",
+      "traje": "civil",
+      "x": 840,
+      "mira": 1,
+      "lleva": "reloj",
+      "colores": {
+       "color": "#3a3f4a",
+       "ribete": "#f0e6d8",
+       "sombrero": "ninguno"
+      },
+      "acciones": [
+       {
+        "en": "caught",
+        "hace": "senala",
+        "lado": 1
+       },
+       {
+        "en": "days",
+        "hace": "susto"
+       }
+      ]
+     },
+     {
+      "q": "as",
+      "traje": "civil_mujer",
+      "x": 1080,
+      "mira": -1,
+      "colores": {
+       "color": "#7a3b6b",
+       "ribete": "#f0e6d8"
+      },
+      "acciones": [
+       {
+        "en": "circling",
+        "hace": "piensa"
+       },
+       {
+        "en": "days",
+        "hace": "encoge"
+       }
+      ]
+     }
+    ],
+    "bocadillos": [
+     {
+      "en": "caught",
+      "a": "sci",
+      "texto": "Here it comes again!",
+      "ancho": 270
+     },
+     {
+      "en": "five",
+      "a": "as",
+      "texto": "It's still going?",
+      "ancho": 240
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "five",
+      "texto": "5 DAYS",
+      "x": 960,
+      "y": 380,
+      "tam": 90,
+      "rojo": true
+     }
+    ]
+   },
+   {
+    "tipo": "mapa",
+    "mapa": "ohd-indico",
+    "encuadre": false,
+    "guia": false,
+    "en": "No wonder",
+    "cam": {
+     "lon": 105.0,
+     "lat": -6.5,
+     "grados": 60
+    },
+    "hasta": {
+     "lon": 90.0,
+     "lat": -10.0,
+     "grados": 132
+    },
+    "capas": [
+     {
+      "en": 0,
+      "id": "indonesia",
+      "color": "rojo",
+      "cara": "susto",
+      "cara_en": "loudest",
+      "cara_lugar": [
+       101.0,
+       -1.0
+      ]
+     },
+     {
+      "en": 0,
+      "id": "mauritius",
+      "color": "amarillo"
+     }
+    ],
+    "fuegos": [
+     {
+      "en": 0,
+      "lon": 105.42,
+      "lat": -6.1,
+      "tam": 1.3
+     }
+    ],
+    "rotulos": [
+     {
+      "en": "loudest",
+      "texto": "LOUDEST",
+      "x": 960,
+      "y": 880,
+      "tam": 100,
+      "rojo": true
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa",
+  "https://nautil.us/the-sound-so-loud-that-it-circled-the-earth-four-times-235101/",
+  "https://www.guinnessworldrecords.com/world-records/74129-farthest-distance-from-which-a-volcanic-eruption-has-been-heard",
+  "https://www.discovermagazine.com/the-loudest-sound-ever-heard-198"
+ ],
+ "translation_es": "Este volcán se escuchó a casi 3.000 millas (unos 4.800 km). En agosto de 1883, el Krakatoa explotó entre Java y Sumatra. A unos marineros que estaban a 40 millas (64 km) se les reventaron los tímpanos. En la isla Rodrigues, cerca de Mauricio, la gente creyó que un barco estaba disparando cañonazos. Eso es más lejos que de Nueva York a Los Ángeles. Barómetros de todo el mundo registraron su onda de aire dando vueltas a la Tierra durante cinco días. Con razón le dicen el sonido más fuerte de la historia, porque… este volcán se escuchó a casi 3.000 millas.",
+ "youtube": {
+  "title": "This volcano was heard nearly 3,000 miles away",
+  "description": "When Krakatoa erupted in August 1883, people on Rodrigues Island, nearly 3,000 miles away, thought they heard cannon fire. Barometers worldwide tracked its air wave for five days.",
+  "tags": [
+   "history",
+   "krakatoa",
+   "volcano",
+   "1883",
+   "loudest sound",
+   "indonesia",
+   "java",
+   "sumatra",
+   "rodrigues island",
+   "mauritius",
+   "maps",
+   "animated history",
+   "true story"
+  ],
+  "category": "EDUCATION"
+ }
+}
